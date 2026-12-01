@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ประวัติศาสตร์สากล ส33103 · ห้องเรียนครู</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;800&family=Mitr:wght@400;500;600&display=swap');
+:root{--a:#1f3a5f;--b:#e0b04a;--bg:#fdf6e3;--ink:#1d2433;--line:#e6dcc6}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:Sarabun,"Noto Sans Thai",Tahoma,sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.6;transition:background .4s}
+h1,h2,h3,h4{font-family:Mitr,Sarabun,sans-serif;font-weight:500;line-height:1.3;margin:0 0 .4em}
+button{font:inherit;cursor:pointer}
+.art{width:100%;height:auto;display:block}
+/* ---------- หน้าสารบัญ ---------- */
+.home{max-width:1180px;margin:0 auto;padding:0 18px 60px}
+.cover{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center;background:linear-gradient(135deg,#14263f,#2a4a74 60%,#8a4b14);color:#fff;border-radius:0 0 28px 28px;padding:30px 30px 26px;margin:0 -18px 22px}
+.cover h1{font-size:clamp(30px,5vw,52px);margin:.1em 0}
+.cover .sub{opacity:.9;font-size:17px}
+.cover .who{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.cover .who span{background:#ffffff22;border:1px solid #ffffff44;border-radius:99px;padding:4px 14px;font-size:15px}
+.cover .arts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cover .arts div{background:#ffffff14;border-radius:16px;padding:6px}
+.qnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.qnav a,.qnav button{background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 14px;text-decoration:none;color:var(--ink);font-weight:600}
+.unit{margin:26px 0}
+.unit>.uh{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.unit>.uh .badge{width:64px;height:64px;flex:none;border-radius:18px;padding:6px;background:#fff;border:3px solid var(--uc)}
+.unit>.uh h2{color:var(--uc);font-size:26px;margin:0}
+.unit>.uh small{color:#6b6b6b}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.pcard{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:center;background:#fff;border-radius:18px;padding:12px;text-decoration:none;color:var(--ink);border:2px solid transparent;box-shadow:0 2px 10px #0000000f;transition:transform .15s}
+.pcard:hover{transform:translateY(-3px);border-color:var(--pc)}
+.pcard .th{border-radius:14px;background:var(--pbg);padding:4px}
+.pcard b{font-family:Mitr;font-weight:500;color:var(--pc);font-size:14px}
+.pcard h3{font-size:18px;margin:.1em 0}
+.pcard .g{font-size:14px;color:#6b5a3a}
+.extra{background:#fff;border-radius:18px;padding:18px;margin-top:20px;border:2px dashed var(--line)}
+/* ---------- หน้าคาบ ---------- */
+.lesson{display:flex;flex-direction:column;height:100vh;height:100dvh}
+.lbar{display:flex;align-items:center;gap:10px;padding:8px 14px;background:var(--a);color:#fff}
+.lbar .t{flex:1;font-family:Mitr;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lbar button,.lbar a{background:#ffffff22;color:#fff;border:0;border-radius:10px;padding:6px 12px;text-decoration:none;font-weight:600}
+.dots{display:flex;gap:5px}
+.dots i{width:11px;height:11px;border-radius:50%;background:#ffffff55;cursor:pointer}
+.dots i.on{background:var(--b);transform:scale(1.25)}
+.stage{flex:1;overflow:auto;position:relative}
+.slide{max-width:1180px;margin:0 auto;padding:26px 30px 120px;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.slide h2{font-size:clamp(26px,3.6vw,42px);color:var(--a);border-bottom:5px solid var(--b);display:inline-block;padding-bottom:4px;margin-bottom:18px}
+.two{display:grid;grid-template-columns:1fr 300px;gap:26px;align-items:start}
+.two .side{position:sticky;top:10px}
+.lead{font-size:clamp(20px,2.3vw,26px);font-weight:600;background:#fff;border-left:8px solid var(--b);padding:12px 18px;border-radius:12px;margin-bottom:16px}
+.pts{display:grid;gap:12px}
+.pt{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 1px 6px #0000000d}
+.pt .ic{font-size:34px;text-align:center}
+.pt b{display:block;font-family:Mitr;font-weight:500;font-size:clamp(19px,2vw,24px);color:var(--a)}
+.pt span{font-size:clamp(17px,1.7vw,21px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.cardx{background:#fff;border-radius:18px;padding:16px;border-top:7px solid var(--b);box-shadow:0 2px 8px #0000000f}
+.cardx .ic{font-size:40px}
+.cardx b{display:block;font-family:Mitr;font-weight:500;font-size:clamp(19px,2vw,24px);color:var(--a);margin:4px 0}
+.cardx span{font-size:clamp(16px,1.6vw,20px)}
+.tip{margin-top:18px;background:var(--a);color:#fff;border-radius:14px;padding:12px 18px;font-size:clamp(17px,1.8vw,21px)}
+table.tb{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:16px;overflow:hidden;font-size:clamp(16px,1.7vw,21px);box-shadow:0 2px 8px #0000000f}
+.tb th{background:var(--a);color:#fff;text-align:left;padding:10px 14px;font-family:Mitr;font-weight:500}
+.tb td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top}
+.tb tr:nth-child(even) td{background:#00000006}
+.stepsx{display:grid;gap:10px;counter-reset:n}
+.stepx{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:12px 16px;cursor:pointer;box-shadow:0 1px 6px #0000000d}
+.stepx .n{min-width:52px;height:52px;border-radius:14px;background:var(--b);color:var(--a);display:grid;place-items:center;font-family:Mitr;font-size:22px;padding:0 8px}
+.stepx b{font-family:Mitr;font-weight:500;font-size:clamp(19px,2vw,24px);color:var(--a)}
+.stepx .d{font-size:clamp(16px,1.7vw,20px)}
+.stepx.hide .d{filter:blur(6px);opacity:.5}
+.tl{display:flex;gap:0;margin-top:20px;overflow-x:auto;padding-bottom:6px}
+.tl div{flex:1;min-width:130px;border-top:6px solid var(--a);padding:10px 8px 0;position:relative;text-align:center;font-size:15px}
+.tl div:before{content:"";position:absolute;top:-12px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--b);border:3px solid var(--a)}
+.tl b{display:block;color:var(--a)}
+.hook{display:grid;grid-template-columns:1fr 340px;gap:30px;align-items:center;min-height:60vh}
+.hook .q{font-family:Mitr;font-size:clamp(26px,3.4vw,44px);line-height:1.35;color:var(--ink)}
+.hook .note{margin-top:16px;color:#6b5a3a;font-size:18px}
+.title{display:grid;grid-template-columns:1fr 360px;gap:30px;align-items:center;min-height:68vh}
+.title .k{display:inline-block;background:var(--a);color:#fff;border-radius:99px;padding:4px 16px;font-size:16px}
+.title h1{font-size:clamp(34px,5vw,64px);color:var(--a);margin:.2em 0}
+.title ul{font-size:clamp(18px,1.9vw,22px);background:#fff;border-radius:16px;padding:14px 18px 14px 40px}
+.title .game{display:inline-block;margin-top:10px;background:var(--b);color:var(--a);font-weight:800;border-radius:12px;padding:8px 16px}
+.title .credit{margin-top:16px;color:#6b6b6b;font-size:15px}
+.qlist{display:grid;gap:10px}
+.qitem{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:12px 16px;font-size:clamp(18px,2vw,24px)}
+.qitem .x{flex:1}
+.ans{color:#2e7d5b;font-weight:800}
+.recall{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-bottom:18px}
+.recall div{background:var(--a);color:#fff;border-radius:14px;padding:12px 16px;font-size:clamp(16px,1.7vw,20px)}
+.recall div:before{content:"✔ ";color:var(--b);font-weight:800}
+.gbox{background:#fff;border-radius:20px;padding:18px;box-shadow:0 2px 12px #00000014;margin-top:14px}
+.how{display:grid;gap:6px;margin-bottom:14px}
+.how div{background:#00000008;border-radius:10px;padding:8px 12px;font-size:17px}
+.btn{border:0;border-radius:12px;padding:10px 18px;font-weight:700;background:var(--a);color:#fff;min-height:46px}
+.btn.b{background:var(--b);color:var(--a)}.btn.ghost{background:#fff;color:var(--a);border:2px solid var(--a)}.btn.ok{background:#2e7d5b}.btn.no{background:#b23b3b}
+.btn.sm{padding:6px 12px;min-height:38px;font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input,select,textarea{font:inherit;border:2px solid var(--line);border-radius:10px;padding:8px 10px;min-height:44px;background:#fff}
+.bigq{font-family:Mitr;font-size:clamp(24px,3vw,38px);line-height:1.35;margin:10px 0}
+.reveal{background:#e3f4ea;border-left:8px solid #2e7d5b;border-radius:12px;padding:12px 16px;font-size:clamp(18px,2vw,24px);margin-top:12px}
+.tcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tcards div{background:var(--bg);border:3px solid var(--b);border-radius:16px;padding:14px;font-size:clamp(17px,1.8vw,22px);font-weight:700;text-align:center;min-height:120px;display:flex;flex-direction:column;justify-content:center}
+.tcards small{display:block;color:#b23b3b;font-size:16px}
+.tcards em{font-style:normal;color:#8a7a55;font-size:14px}
+.corners{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.corners div{border-radius:16px;padding:16px;text-align:center;font-family:Mitr;font-size:clamp(17px,2vw,24px);background:#eee}
+.corners div.hit{background:#2e7d5b;color:#fff;transform:scale(1.05)}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.file{background:#f4ead2;border-radius:6px 16px 16px 16px;padding:14px;min-height:150px;cursor:pointer;position:relative;font-size:17px;border:2px solid #c9b07a}
+.file.closed{display:grid;place-items:center;font-family:Mitr;font-size:24px;color:#7a5a20}
+.file .st{margin-top:8px;background:#3b2266;color:#fff;border-radius:8px;padding:4px 8px;font-weight:700;display:inline-block}
+.jgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.jgrid .h{background:var(--a);color:#fff;border-radius:12px;padding:10px;text-align:center;font-family:Mitr;font-size:clamp(15px,1.8vw,20px)}
+.jgrid button{background:var(--b);color:var(--a);border:0;border-radius:12px;padding:18px 4px;font-family:Mitr;font-size:clamp(22px,3vw,34px)}
+.jgrid button.used{background:#ddd;color:#999}
+.hglyph{font-size:clamp(40px,6vw,72px);letter-spacing:6px;text-align:center;background:#f3e3bf;border-radius:20px;padding:18px;border:4px solid #8a5a17}
+.hmap{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;justify-content:center}
+.hmap span{background:#fff;border:2px solid var(--line);border-radius:10px;padding:4px 10px;font-size:20px}
+.teams{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.teams>div{border-radius:16px;padding:14px;color:#fff}
+.teams h3{font-size:24px}
+.roman{font-family:"Times New Roman",serif;font-size:clamp(60px,10vw,120px);text-align:center;color:var(--a);letter-spacing:6px}
+.bank{display:flex;flex-wrap:wrap;gap:8px}
+.bank span{background:#fff;border:2px solid var(--b);border-radius:12px;padding:6px 12px;font-size:clamp(17px,1.8vw,22px);font-weight:600}
+.bank span.called{background:#2e7d5b;color:#fff;border-color:#2e7d5b}
+/* ---------- แถบเครื่องมือ ---------- */
+.dock{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:6px;background:#14263fe8;padding:8px;border-radius:18px;z-index:40;box-shadow:0 6px 24px #0005;backdrop-filter:blur(6px);max-width:calc(100vw - 16px);overflow-x:auto}
+.dock button{background:#ffffff1c;color:#fff;border:0;border-radius:12px;padding:8px 12px;font-weight:700;white-space:nowrap;min-height:44px}
+.dock button.nav{background:var(--b);color:var(--a)}
+.mini{position:fixed;right:12px;top:58px;display:flex;flex-direction:column;gap:4px;z-index:30}
+.mini span{border-radius:10px;padding:2px 10px;color:#fff;font-weight:800;font-size:15px;text-align:right;box-shadow:0 2px 6px #0003}
+.modal{position:fixed;inset:0;background:#0009;z-index:60;display:none;align-items:center;justify-content:center;padding:14px}
+.modal.on{display:flex}
+.mbox{background:#fff;border-radius:22px;width:min(860px,100%);max-height:92vh;overflow:auto;padding:22px;position:relative}
+.mbox h3{color:#1f3a5f;font-size:24px}
+.close{position:absolute;right:12px;top:10px;background:#eee;border:0;border-radius:50%;width:42px;height:42px;font-size:20px}
+.bignum{font-family:Mitr;font-size:clamp(110px,24vw,220px);text-align:center;color:#1f3a5f;line-height:1.05}
+.bignum.spin{color:#c58b1c}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:#eef2f7;border-radius:8px;padding:2px 10px;font-weight:700}
+.chips span.ab{background:#fbe7e7;color:#b23b3b;cursor:pointer}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.gcard{border-radius:16px;padding:12px;color:#fff}
+.gcard h4{margin:0 0 4px;font-size:20px}
+.gcard .s{font-family:Mitr;font-size:46px;line-height:1}
+.gcard .row button{background:#ffffff33;color:#fff;border:0;border-radius:10px;padding:6px 12px;font-weight:800}
+.c1{background:#2f6f9f}.c2{background:#b23b3b}.c3{background:#2e7d5b}.c4{background:#c58b1c}.c5{background:#7a4fa0}.c6{background:#0f7c86}.c7{background:#a3527a}.c8{background:#5b6b2f}
+.timerbig{font-family:Mitr;font-size:clamp(90px,20vw,190px);text-align:center;color:#1f3a5f}
+.timerbig.end{color:#b23b3b;animation:blink .5s infinite alternate}
+@keyframes blink{to{opacity:.4}}
+.ftimer{position:fixed;left:12px;bottom:84px;background:#14263f;color:#fff;font-family:Mitr;font-size:26px;border-radius:14px;padding:4px 14px;z-index:30;display:none}
+.ftimer.on{display:block}.ftimer.end{background:#b23b3b}
+.award{margin-top:12px;padding-top:10px;border-top:2px dashed var(--line)}
+.award b{margin-right:6px}
+.toast{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#2e7d5b;color:#fff;border-radius:12px;padding:8px 18px;font-weight:700;z-index:80;opacity:0;transition:opacity .3s}
+.toast.on{opacity:1}
+.toc{display:grid;gap:6px}
+.toc a{display:block;padding:8px 12px;border-radius:10px;background:#f4f1ea;color:#1d2433;text-decoration:none}
+.toc a.on{background:#1f3a5f;color:#fff}
+@media (max-width:820px){.two,.hook,.title,.cover{grid-template-columns:1fr}.two .side,.hook>div:last-child,.title>div:last-child{max-width:240px;margin:0 auto}.corners{grid-template-columns:1fr 1fr}.slide{padding:18px 16px 120px}.teams{grid-template-columns:1fr}}
+@media print{.dock,.mini,.lbar{display:none}}
+
+.vis{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:start}
+.vbig{background:#fff;border-radius:18px;padding:10px;box-shadow:0 2px 12px #00000014;cursor:zoom-in}
+.vbig.full{position:fixed;inset:10px;z-index:70;display:flex;align-items:center;justify-content:center;cursor:zoom-out}
+.vbig.full .art{max-height:100%;width:auto;max-width:100%}
+.memo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.mcard{background:var(--a);color:#fff;border-radius:18px;padding:18px;cursor:pointer;min-height:150px;display:flex;flex-direction:column;justify-content:center;text-align:center;transition:transform .2s}
+.mcard b{font-family:Mitr;font-weight:500;font-size:clamp(22px,2.4vw,30px)}
+.mcard span{display:none;margin-top:10px;background:#fff;color:var(--a);border-radius:12px;padding:10px;font-size:clamp(18px,2vw,24px);font-weight:700}
+.mcard.open span{display:block}.mcard:not(.open):after{content:"แตะเพื่อเปิด 👆";font-size:15px;opacity:.8;margin-top:8px}
+.side .art{background:#fff;border-radius:16px;padding:6px}
+@media(max-width:820px){.vis{grid-template-columns:1fr}}
+
+</style></head>
+<body>
+<div id="app"></div>
+<div id="mini" class="mini"></div><div id="ftimer" class="ftimer"></div>
+<div id="dock" class="dock" style="display:none"></div>
+<div id="modal" class="modal"><div class="mbox" id="mbox"></div></div>
+<span id="m-score" hidden></span><div id="toast" class="toast"></div>
+<script>
+/* ภาพประกอบ SVG วาดเอง (ไม่ต้องโหลดภาพจากภายนอก) viewBox 0 0 200 160 */
+window.ART = (function () {
+  const S = (inner, bg) => `<svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg" class="art">${bg ? `<rect width="200" height="160" rx="18" fill="${bg}"/>` : ""}${inner}</svg>`;
+  return {
+    hourglass: S(`<circle cx="100" cy="80" r="70" fill="#f3d58a" opacity=".35"/><rect x="62" y="22" width="76" height="10" rx="4" fill="#7a4a1d"/><rect x="62" y="128" width="76" height="10" rx="4" fill="#7a4a1d"/>
+      <path d="M70 32h60c0 28-22 34-22 48s22 20 22 48H70c0-28 22-34 22-48S70 60 70 32z" fill="#fff6dc" stroke="#7a4a1d" stroke-width="4"/>
+      <path d="M78 40h44c-4 14-16 20-22 30-6-10-18-16-22-30z" fill="#e0a83a"/><path d="M80 126c4-14 14-18 20-26 6 8 16 12 20 26z" fill="#e0a83a"/><line x1="100" y1="72" x2="100" y2="104" stroke="#e0a83a" stroke-width="3" stroke-dasharray="3 4"/>`),
+    calendar: S(`<rect x="38" y="30" width="124" height="104" rx="12" fill="#fff" stroke="#0f6c74" stroke-width="5"/><rect x="38" y="30" width="124" height="30" rx="12" fill="#0f6c74"/><rect x="38" y="48" width="124" height="12" fill="#0f6c74"/>
+      <rect x="62" y="20" width="8" height="22" rx="4" fill="#073b40"/><rect x="130" y="20" width="8" height="22" rx="4" fill="#073b40"/>
+      <text x="100" y="54" font-size="16" text-anchor="middle" fill="#fff" font-weight="700">พ.ศ. ค.ศ. ฮ.ศ.</text>
+      <text x="100" y="108" font-size="40" text-anchor="middle" fill="#0f6c74" font-weight="800">2570</text><text x="100" y="126" font-size="12" text-anchor="middle" fill="#6b8e91">= ค.ศ. 2027</text>`),
+    layers: S(`<rect x="20" y="112" width="160" height="26" rx="6" fill="#8a5a2b"/><rect x="20" y="86" width="160" height="26" rx="6" fill="#a8743f"/><rect x="20" y="60" width="160" height="26" rx="6" fill="#c79457"/><rect x="20" y="34" width="160" height="26" rx="6" fill="#e3bd80"/>
+      <path d="M44 128l14-10 10 12z" fill="#3d2a17"/><circle cx="140" cy="100" r="7" fill="#f2d7a8"/><path d="M118 72l22-6 4 10z" fill="#5a3b1c"/><rect x="62" y="44" width="30" height="8" rx="3" fill="#7d4f22"/>
+      <text x="172" y="51" font-size="11" text-anchor="end" fill="#5a3b1c">ใหม่</text><text x="172" y="129" font-size="11" text-anchor="end" fill="#f7e4c4">เก่า</text>`),
+    magnifier: S(`<circle cx="86" cy="72" r="44" fill="#efe6ff" stroke="#3b2266" stroke-width="10"/><rect x="118" y="100" width="18" height="52" rx="8" transform="rotate(-45 127 126)" fill="#3b2266"/>
+      <path d="M64 64h44M64 78h34M64 92h40" stroke="#7a4fa0" stroke-width="5" stroke-linecap="round"/><circle cx="72" cy="56" r="8" fill="#fff" opacity=".7"/>`),
+    rosetta: S(`<path d="M52 18h96l14 30-6 96H44l-6-96z" fill="#5d5f66"/><path d="M58 30h84" stroke="#d7d0c2" stroke-width="3"/>
+      ${[38, 46, 54].map(y => `<path d="M60 ${y}h80" stroke="#cfc6b3" stroke-width="2" stroke-dasharray="4 3"/>`).join("")}
+      ${[72, 80, 88].map(y => `<path d="M58 ${y}h84" stroke="#e6dcc8" stroke-width="2" stroke-dasharray="2 2"/>`).join("")}
+      ${[106, 114, 122, 130].map(y => `<path d="M56 ${y}h88" stroke="#f1ead9" stroke-width="2"/>`).join("")}
+      <text x="150" y="44" font-size="10" fill="#fff">ภาพ</text><text x="150" y="84" font-size="10" fill="#fff">เดโมติก</text><text x="150" y="122" font-size="10" fill="#fff">กรีก</text>`),
+    museum: S(`<path d="M24 56L100 18l76 38z" fill="#9a6b3d"/><rect x="30" y="56" width="140" height="10" fill="#7a4f28"/>
+      ${[42, 72, 102, 132].map(x => `<rect x="${x}" y="68" width="16" height="62" fill="#e9dcc3"/>`).join("")}<rect x="24" y="130" width="152" height="12" fill="#7a4f28"/>
+      <circle cx="100" cy="42" r="8" fill="#f3d58a"/>`),
+    phone: S(`<rect x="62" y="12" width="76" height="136" rx="14" fill="#0e2a3a"/><rect x="68" y="26" width="64" height="104" rx="6" fill="#d9f6ff"/>
+      <rect x="74" y="34" width="52" height="38" rx="4" fill="#9fd8ea"/><path d="M78 68l14-16 10 10 8-6 12 12z" fill="#2c7a96"/>
+      <rect x="74" y="78" width="40" height="6" rx="3" fill="#2c7a96"/><rect x="74" y="90" width="52" height="5" rx="2" fill="#8fbccc"/><rect x="74" y="100" width="46" height="5" rx="2" fill="#8fbccc"/>
+      <circle cx="146" cy="40" r="18" fill="#e74c3c"/><text x="146" y="47" font-size="20" text-anchor="middle" fill="#fff" font-weight="800">?</text><circle cx="100" cy="140" r="4" fill="#d9f6ff"/>`),
+    scales: S(`<rect x="96" y="30" width="8" height="100" fill="#6e4a1f"/><rect x="70" y="128" width="60" height="10" rx="4" fill="#6e4a1f"/><circle cx="100" cy="28" r="7" fill="#d9a441"/>
+      <rect x="38" y="38" width="124" height="6" rx="3" fill="#d9a441"/><path d="M48 44l-16 40M48 44l16 40M152 44l-16 40M152 44l16 40" stroke="#6e4a1f" stroke-width="2"/>
+      <path d="M26 84h44a22 10 0 0 1-44 0z" fill="#d9a441"/><path d="M130 84h44a22 10 0 0 1-44 0z" fill="#d9a441"/>`),
+    ziggurat: S(`<circle cx="150" cy="34" r="16" fill="#f6c453"/><rect x="18" y="122" width="164" height="22" fill="#b5703c"/><rect x="40" y="96" width="120" height="26" fill="#c98549"/><rect x="62" y="72" width="76" height="24" fill="#d99a5c"/><rect x="80" y="52" width="40" height="20" fill="#e8b27a"/>
+      <rect x="94" y="72" width="12" height="72" fill="#9a5a2c"/><path d="M14 150q40-8 86 0t86 0" stroke="#4a8fbf" stroke-width="5" fill="none"/>`),
+    tablet: S(`<rect x="46" y="20" width="108" height="124" rx="16" fill="#c98c57"/><rect x="54" y="28" width="92" height="108" rx="10" fill="#d9a06c"/>
+      ${[42, 58, 74, 90, 106, 122].map((y, i) => [0, 1, 2, 3, 4].map(k => `<path d="M${62 + k * 16 + (i % 2) * 6} ${y}l6-6 0 12z" fill="#7a4a24"/>`).join("")).join("")}`),
+    pyramid: S(`<circle cx="152" cy="36" r="18" fill="#f7c948"/><path d="M8 140h184" stroke="#d7a54b" stroke-width="6"/><path d="M40 140L100 46l60 94z" fill="#e2b45b"/><path d="M100 46l60 94h-34z" fill="#c38f3a"/>
+      <path d="M118 140L150 92l32 48z" fill="#e8c06e"/><path d="M150 92l32 48h-16z" fill="#c9983f"/><path d="M8 150q50-10 100 0t92 0" stroke="#3a86c8" stroke-width="5" fill="none"/>`),
+    eye: S(`<path d="M30 80q70-60 140 0q-70 60-140 0z" fill="#fff6dc" stroke="#1d3c78" stroke-width="7"/><circle cx="100" cy="80" r="22" fill="#1d3c78"/><circle cx="106" cy="74" r="6" fill="#fff"/>
+      <path d="M100 102v34M100 136q-20 6-26-8" stroke="#1d3c78" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M120 100l28 30" stroke="#1d3c78" stroke-width="7" stroke-linecap="round"/><path d="M40 52q60-30 120 0" stroke="#d4a017" stroke-width="7" fill="none"/>`),
+    column: S(`<path d="M30 40L100 14l70 26z" fill="#e9eef5" stroke="#2b5d8a" stroke-width="3"/><rect x="30" y="40" width="140" height="10" fill="#cfdbe8"/>
+      ${[42, 74, 106, 138].map(x => `<rect x="${x}" y="52" width="20" height="78" fill="#f7f9fc" stroke="#2b5d8a" stroke-width="2"/><path d="M${x + 7} 54v74M${x + 13} 54v74" stroke="#cfdbe8" stroke-width="2"/>`).join("")}
+      <rect x="22" y="130" width="156" height="14" fill="#cfdbe8" stroke="#2b5d8a" stroke-width="3"/>`),
+    laurel: S(`<circle cx="100" cy="80" r="40" fill="none" stroke="#2b8a3e" stroke-width="0"/>${Array.from({ length: 9 }, (_, i) => { const a = (200 + i * 15) * Math.PI / 180, x = 100 + 48 * Math.cos(a), y = 84 + 48 * Math.sin(a); return `<ellipse cx="${x}" cy="${y}" rx="12" ry="6" transform="rotate(${200 + i * 15 + 60} ${x} ${y})" fill="#3c9a4c"/><ellipse cx="${200 - x}" cy="${y}" rx="12" ry="6" transform="rotate(${-(200 + i * 15 + 60)} ${200 - x} ${y})" fill="#3c9a4c"/>`; }).join("")}
+      <text x="100" y="96" font-size="38" text-anchor="middle" fill="#c58b1c" font-weight="800">776</text><text x="100" y="114" font-size="11" text-anchor="middle" fill="#5a4a2a">ปีก่อน ค.ศ.</text>`),
+    arch: S(`<rect x="20" y="40" width="160" height="104" fill="#c0392b"/>${[44, 100, 156].map(x => `<path d="M${x - 20} 144v-50a20 20 0 0 1 40 0v50z" fill="#fde9c9"/>`).join("")}
+      <rect x="20" y="40" width="160" height="12" fill="#8e2a20"/><rect x="20" y="22" width="160" height="18" fill="#d4a017"/><text x="100" y="36" font-size="13" text-anchor="middle" fill="#5a1a12" font-weight="800">SPQR</text>`),
+    eagle: S(`<path d="M100 40c-10 0-16 8-16 16 0 6 4 10 8 12l-26 6-40-22 8 22-16-4 22 24 30 2-8 30 20-14 20 14-8-30 30-2 22-24-16 4 8-22-40 22-26-6c4-2 8-6 8-12 0-8-6-16-16-16z" fill="#d4a017"/><circle cx="104" cy="54" r="3" fill="#5a1a12"/>`),
+    wall: S(`<path d="M0 120q40-60 80-40t60-30 60-10v120H0z" fill="#9bbf73"/><path d="M0 116q40-56 80-36t60-30 60-10" stroke="#8a6d4b" stroke-width="14" fill="none"/>
+      ${[[30, 92], [80, 76], [138, 48], [184, 40]].map(([x, y]) => `<rect x="${x - 10}" y="${y - 24}" width="20" height="26" fill="#a5835b"/><rect x="${x - 12}" y="${y - 30}" width="24" height="8" fill="#c0392b"/>`).join("")}`),
+    lantern: S(`<path d="M100 12v16" stroke="#d4a017" stroke-width="4"/><rect x="78" y="26" width="44" height="10" rx="3" fill="#d4a017"/><ellipse cx="100" cy="80" rx="52" ry="46" fill="#d62f2f"/>
+      ${[-30, -12, 12, 30].map(d => `<path d="M${100 + d} 36q${d * 0.7} 44 0 88" stroke="#a51f1f" stroke-width="3" fill="none"/>`).join("")}<rect x="78" y="122" width="44" height="10" rx="3" fill="#d4a017"/><path d="M92 132v20M100 132v24M108 132v20" stroke="#d4a017" stroke-width="3"/>
+      <text x="100" y="92" font-size="30" text-anchor="middle" fill="#ffd76a" font-weight="800">福</text>`),
+    lotus: S(`<path d="M100 130c-30-10-46-40-40-70 20 8 34 30 40 70z" fill="#f48fb1"/><path d="M100 130c30-10 46-40 40-70-20 8-34 30-40 70z" fill="#f48fb1"/><path d="M100 132c-14-26-14-60 0-88 14 28 14 62 0 88z" fill="#ec407a"/>
+      <path d="M100 130c-40 2-66-16-76-36 26-4 54 10 76 36zM100 130c40 2 66-16 76-36-26-4-54 10-76 36z" fill="#f8bbd0"/><path d="M30 140q70 14 140 0" stroke="#0e8a7b" stroke-width="6" fill="none"/>`),
+    stupa: S(`<rect x="30" y="128" width="140" height="14" fill="#b56a1e"/><path d="M48 128a52 52 0 0 1 104 0z" fill="#f0a94b"/><rect x="88" y="62" width="24" height="14" fill="#b56a1e"/><path d="M100 18v44" stroke="#b56a1e" stroke-width="4"/>
+      ${[26, 36, 46].map(y => `<rect x="${86 + (y - 26) / 3}" y="${y}" width="${28 - (y - 26) / 1.5}" height="4" fill="#b56a1e"/>`).join("")}<circle cx="100" cy="104" r="10" fill="#fff3d6"/>`),
+    zero: S(`<circle cx="100" cy="80" r="62" fill="#fff3d6" stroke="#0e8a7b" stroke-width="6"/><text x="100" y="112" font-size="96" text-anchor="middle" fill="#e07a1f" font-weight="800">0</text>`),
+    camel: S(`<circle cx="160" cy="34" r="16" fill="#f7c948"/><path d="M0 140q50-24 100-8t100-6v34H0z" fill="#e5b86a"/>
+      <path d="M40 104q6-30 26-30t20 16q8-22 26-22t22 26l10-20q10-6 16 2l-4 10-8 4-8 26v28h-8v-26h-48v26h-8v-28q-12-4-14-12z" fill="#a0632b"/><circle cx="158" cy="86" r="2" fill="#000"/>
+      <path d="M0 152q60-10 120 0t80-4" stroke="#3a4e8c" stroke-width="4" stroke-dasharray="8 6" fill="none"/>`),
+    compass: S(`<circle cx="100" cy="80" r="58" fill="#fff3d6" stroke="#8a5a17" stroke-width="6"/><path d="M100 30l12 50-12 50-12-50z" fill="#c0392b"/><path d="M100 80l12 0-12 50-12-50z" fill="#3a4e8c"/><circle cx="100" cy="80" r="6" fill="#8a5a17"/>
+      <text x="100" y="20" font-size="14" text-anchor="middle" fill="#8a5a17" font-weight="800">N</text>`),
+    scroll: S(`<rect x="44" y="30" width="112" height="100" fill="#f5e6c4"/><rect x="34" y="22" width="132" height="14" rx="7" fill="#c49a5a"/><rect x="34" y="124" width="132" height="14" rx="7" fill="#c49a5a"/>
+      ${[50, 64, 78, 92, 106].map(y => `<path d="M58 ${y}h84" stroke="#9a7b4f" stroke-width="3" stroke-linecap="round"/>`).join("")}`),
+    trophy: S(`<path d="M64 24h72v30a36 36 0 0 1-72 0z" fill="#f2c14e"/><path d="M64 34H44a20 20 0 0 0 22 30M136 34h20a20 20 0 0 1-22 30" stroke="#f2c14e" stroke-width="7" fill="none"/>
+      <rect x="92" y="88" width="16" height="22" fill="#d9a441"/><rect x="70" y="110" width="60" height="14" rx="4" fill="#8a5a17"/><text x="100" y="62" font-size="22" text-anchor="middle" fill="#8a5a17" font-weight="800">★</text>`),
+  };
+})();
+
+</script><script>
+/* ภาพประกอบเพิ่มเติมสำหรับเว็บนักเรียน (SVG วาดเอง) */
+(function () {
+  const S = (inner, vb = "0 0 320 200") => `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" class="art">${inner}</svg>`;
+  const T = (x, y, t, o = {}) => `<text x="${x}" y="${y}" font-size="${o.s || 12}" text-anchor="${o.a || "middle"}" fill="${o.c || "#2b2b2b"}" font-weight="${o.w || 700}" font-family="Sarabun,Tahoma,sans-serif">${t}</text>`;
+  Object.assign(window.ART, {
+    eraBar: S(`<rect width="320" height="200" rx="16" fill="#fdf6e3"/>
+      ${[["#8a5a2b", "ก่อนประวัติศาสตร์", "ไม่มีตัวอักษร", 10, 70], ["#2f6f9f", "โบราณ", "~3500 ปีก่อน ค.ศ.–476", 80, 70], ["#7a4fa0", "กลาง", "476–1453", 150, 55], ["#2e7d5b", "ใหม่", "1453–1945", 205, 55], ["#c58b1c", "ร่วมสมัย", "1945–ปัจจุบัน", 260, 50]].map(([c, a, b, x, w]) => `<rect x="${x}" y="70" width="${w}" height="46" rx="8" fill="${c}"/>${T(x + w / 2, 92, a, { c: "#fff", s: 11 })}${T(x + w / 2, 108, b, { c: "#fff", s: 8, w: 400 })}`).join("")}
+      <path d="M10 132h300" stroke="#1f3a5f" stroke-width="3" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#1f3a5f"/></marker></defs>
+      ${T(45, 52, "🪨 🦴", { s: 22 })}${T(115, 52, "🏛️ 📜", { s: 22 })}${T(177, 52, "🏰", { s: 22 })}${T(232, 52, "⛵ 🏭", { s: 22 })}${T(285, 52, "🛰️", { s: 22 })}
+      ${T(160, 160, "เส้นแบ่งยุคของโลกตะวันตก", { s: 14, c: "#1f3a5f" })}${T(160, 180, "476 = โรมันตะวันตกล่ม · 1453 = เสียคอนสแตนติโนเปิล · 1945 = จบสงครามโลกครั้งที่ 2", { s: 9, w: 400 })}`),
+    stoneTools: S(`<rect width="320" height="200" rx="16" fill="#f4ead9"/>
+      <path d="M40 120l26-60 22 20 8 44-30 14z" fill="#8f7a62" stroke="#5a4a38" stroke-width="3"/><path d="M50 100l12-8M58 120l14-6" stroke="#5a4a38" stroke-width="2"/>
+      <path d="M128 140c-6-40 10-74 34-84 22 10 34 44 28 84z" fill="#a89a88" stroke="#5a4a38" stroke-width="3"/><path d="M150 70l-8 60M168 72l6 58" stroke="#5a4a38" stroke-width="1.5"/>
+      <path d="M232 70h48l-4 40c-2 14-38 14-40 0z" fill="#6f7f86" stroke="#37474f" stroke-width="3"/><rect x="252" y="110" width="8" height="40" fill="#8a5a2b"/>
+      <ellipse cx="256" cy="84" rx="18" ry="6" fill="#ffffff55"/>
+      ${T(65, 170, "หินกะเทาะหยาบ", { s: 12 })}${T(65, 186, "ยุคหินเก่า", { s: 11, c: "#8a5a2b" })}${T(160, 170, "หินขัดผิวเรียบ", { s: 12 })}${T(160, 186, "ยุคหินใหม่", { s: 11, c: "#8a5a2b" })}${T(256, 170, "ขวานสำริด/เหล็ก", { s: 12 })}${T(256, 186, "ยุคโลหะ", { s: 11, c: "#8a5a2b" })}`),
+    eraClock: S(`<rect width="320" height="200" rx="16" fill="#eef4fb"/>${[["10", "ทศวรรษ", "🔟", "#2f6f9f"], ["100", "ศตวรรษ", "💯", "#7a4fa0"], ["1,000", "สหัสวรรษ", "🏛️", "#c58b1c"]].map(([n, t, e, c], i) => `<circle cx="${60 + i * 100}" cy="90" r="${34 + i * 6}" fill="${c}"/>${T(60 + i * 100, 86, n, { s: 22, c: "#fff" })}${T(60 + i * 100, 104, "ปี", { s: 12, c: "#fff" })}${T(60 + i * 100, 160, e + " " + t, { s: 15 })}`).join("")}`),
+    detective: S(`<rect width="320" height="200" rx="16" fill="#f5f0fb"/>${["❓ ประเด็น", "📚 หลักฐาน", "🔍 วิพากษ์", "💡 ตีความ", "📢 นำเสนอ"].map((t, i) => { const x = 34 + i * 63, y = i % 2 ? 120 : 70; return `<circle cx="${x}" cy="${y}" r="26" fill="${["#3b2266", "#5a3790", "#7a4fa0", "#9b6cc4", "#c9a227"][i]}"/>${T(x, y + 7, String(i + 1), { s: 22, c: "#fff" })}${T(x, y + (i % 2 ? 46 : -34), t, { s: 12 })}${i < 4 ? `<path d="M${x + 24} ${y + (i % 2 ? -8 : 8)}L${x + 40} ${y + (i % 2 ? -30 : 30)}" stroke="#c9a227" stroke-width="3" stroke-dasharray="4 3"/>` : ""}`; }).join("")}`),
+    evidence: S(`<rect width="320" height="200" rx="16" fill="#fbf4ea"/>
+      <rect x="20" y="24" width="135" height="150" rx="14" fill="#fff" stroke="#c58b1c" stroke-width="3"/><rect x="165" y="24" width="135" height="150" rx="14" fill="#fff" stroke="#7a4f28" stroke-width="3"/>
+      ${T(87, 48, "🥇 ชั้นต้น", { s: 15, c: "#c58b1c" })}${T(232, 48, "🥈 ชั้นรอง", { s: 15, c: "#7a4f28" })}
+      ${T(87, 92, "📜 🏺 🦴", { s: 26 })}${T(87, 122, "ผู้อยู่ในเหตุการณ์", { s: 11, w: 400 })}${T(87, 138, "หรือยุคนั้นทำ/บันทึก", { s: 11, w: 400 })}
+      ${T(232, 92, "📘 🎬 📰", { s: 26 })}${T(232, 122, "เขียนภายหลัง", { s: 11, w: 400 })}${T(232, 138, "โดยอาศัยหลักฐานชั้นต้น", { s: 11, w: 400 })}
+      ${T(160, 192, "อีกเกณฑ์: ลายลักษณ์อักษร ✍️ / ไม่เป็นลายลักษณ์อักษร 🏛️", { s: 11 })}`),
+    factcheck: S(`<rect width="320" height="200" rx="16" fill="#eef9fc"/><rect x="40" y="20" width="96" height="160" rx="14" fill="#0e2a3a"/><rect x="46" y="34" width="84" height="124" rx="6" fill="#d9f6ff"/>
+      <rect x="52" y="42" width="72" height="50" rx="4" fill="#9fd8ea"/><path d="M56 88l18-22 12 12 10-8 24 18z" fill="#2c7a96"/>${T(88, 112, "แชร์ด่วน!!", { s: 12, c: "#b23b3b" })}<rect x="54" y="122" width="66" height="5" rx="2" fill="#8fbccc"/><rect x="54" y="134" width="56" height="5" rx="2" fill="#8fbccc"/>
+      <circle cx="210" cy="86" r="44" fill="#fff" stroke="#0e3a52" stroke-width="8"/><rect x="238" y="120" width="14" height="50" rx="7" transform="rotate(-40 245 145)" fill="#0e3a52"/>${T(210, 96, "จริง?", { s: 24, c: "#0e3a52" })}
+      ${T(160, 194, "⏸️ หยุด · 👤 ใคร · 🔀 ข้ามแหล่ง · 🖼️ ต้นฉบับ · 📆 วันที่ · 🤖 AI", { s: 10 })}`),
+    mapMeso: S(`<rect width="320" height="200" rx="16" fill="#f3e6cf"/><path d="M0 0h320v40c-60 10-120-10-180 6S40 40 0 50z" fill="#cfe3f0"/>${T(250, 24, "ทะเลดำ/อานาโตเลีย", { s: 10, w: 400 })}
+      <path d="M260 200c-10-30 10-40 30-60s30-20 30-20v80z" fill="#bcd6ea"/>${T(292, 186, "อ่าวเปอร์เซีย", { s: 9, w: 400 })}
+      <path d="M0 130c20-10 30 0 40 10v60H0z" fill="#bcd6ea"/>${T(22, 186, "เมดิเตอร์เรเนียน", { s: 9, w: 400 })}
+      <path d="M60 140c40-70 120-110 200-60 20 12 30 30 40 60" fill="none" stroke="#9bbf73" stroke-width="34" opacity=".7" stroke-linecap="round"/>
+      <path d="M150 50c10 30 40 50 60 70s40 40 60 60" stroke="#2c7fb8" stroke-width="5" fill="none"/>${T(196, 84, "ไทกริส", { s: 11, c: "#1d5f8a" })}
+      <path d="M110 60c0 30 30 60 60 80s60 30 90 40" stroke="#2c7fb8" stroke-width="5" fill="none"/>${T(140, 120, "ยูเฟรทีส", { s: 11, c: "#1d5f8a" })}
+      <circle cx="232" cy="160" r="6" fill="#b23b3b"/>${T(232, 152, "อูร์", { s: 10 })}<circle cx="192" cy="134" r="6" fill="#b23b3b"/>${T(176, 148, "บาบิโลน", { s: 10 })}<circle cx="196" cy="62" r="6" fill="#b23b3b"/>${T(220, 58, "นีนะเวห์", { s: 10 })}
+      ${T(84, 94, "🌾 ดินแดนรูปพระจันทร์เสี้ยว", { s: 10, c: "#3d6b1f" })}`),
+    mapNile: S(`<rect width="320" height="200" rx="16" fill="#f1d9a0"/><path d="M0 0h320v26H0z" fill="#bcd6ea"/>${T(160, 18, "ทะเลเมดิเตอร์เรเนียน", { s: 11, w: 400 })}
+      <path d="M160 200c4-40-8-80 2-120 4-16-10-30-24-44M162 80c10-16 30-30 36-44M162 80c-2-18 4-34 0-50" stroke="#2c7fb8" stroke-width="6" fill="none"/>
+      <path d="M148 200c4-40-8-80 2-120l24 0c-10 40 2 80-2 120z" fill="#6aa84f" opacity=".55"/>${T(140, 40, "สามเหลี่ยม", { s: 10 })}${T(140, 52, "ปากแม่น้ำ", { s: 10 })}
+      ${T(196, 120, "แม่น้ำไนล์", { s: 13, c: "#1d5f8a" })}${T(70, 120, "🏜️ ทะเลทราย", { s: 13, c: "#8a5a17" })}${T(260, 120, "🏜️ ทะเลทราย", { s: 13, c: "#8a5a17" })}
+      <path d="M120 86l10-16 10 16z" fill="#c38f3a"/>${T(108, 96, "กีซา", { s: 10 })}<circle cx="168" cy="168" r="5" fill="#b23b3b"/>${T(196, 172, "ธีบส์", { s: 10 })}
+      ${T(270, 186, "🟩 = ดินตะกอนอุดม", { s: 10, w: 400 })}`),
+    mapSilk: S(`<rect width="320" height="200" rx="16" fill="#f6ecd7"/><path d="M0 150c40-10 80 0 110 10s80 20 120 6 70-20 90-16v50H0z" fill="#bcd6ea"/>
+      <path d="M30 70C80 40 130 70 170 60s80-30 120-10" stroke="#a0632b" stroke-width="5" stroke-dasharray="10 6" fill="none"/>
+      <path d="M40 120c50 30 110 40 160 34s80-20 100-14" stroke="#2c5aa0" stroke-width="4" stroke-dasharray="4 6" fill="none"/>
+      ${[[30, 70, "🦅 โรม"], [100, 56, "🏛️ อเล็กซานเดรีย"], [150, 62, "🕌 เปอร์เซีย"], [205, 46, "🏔️ ซามาร์คันด์"], [290, 50, "🏯 ฉางอาน"], [190, 150, "🪷 อินเดีย"]].map(([x, y, t]) => `<circle cx="${x}" cy="${y}" r="5" fill="#b23b3b"/>${T(x, y - 10, t, { s: 10 })}`).join("")}
+      ${T(170, 96, "🐫 เส้นทางสายไหม (บก)", { s: 12, c: "#8a4b14" })}${T(120, 186, "⛵ เส้นทางทะเล (ลมมรสุม)", { s: 12, c: "#2c5aa0" })}`),
+    columns3: S(`<rect width="320" height="200" rx="16" fill="#f2f7fd"/>${[["ดอริก", "เรียบง่าย หนักแน่น"], ["ไอโอนิก", "หัวเสาม้วน"], ["คอรินเทียน", "ใบไม้ประดับ"]].map(([n, d], i) => { const x = 60 + i * 100; return `<rect x="${x - 16}" y="50" width="32" height="96" fill="#fff" stroke="#2b5d8a" stroke-width="2"/>${[-8, 0, 8].map(o => `<path d="M${x + o} 52v92" stroke="#cfdbe8" stroke-width="2"/>`).join("")}<rect x="${x - 22}" y="146" width="44" height="8" fill="#cfdbe8" stroke="#2b5d8a"/>` +
+      (i === 0 ? `<rect x="${x - 22}" y="40" width="44" height="10" fill="#cfdbe8" stroke="#2b5d8a"/>` : i === 1 ? `<rect x="${x - 18}" y="42" width="36" height="8" fill="#cfdbe8" stroke="#2b5d8a"/><circle cx="${x - 20}" cy="46" r="7" fill="none" stroke="#2b5d8a" stroke-width="3"/><circle cx="${x + 20}" cy="46" r="7" fill="none" stroke="#2b5d8a" stroke-width="3"/>` : `<path d="M${x - 22} 50q4-20 10-8q4-16 12-2q8-14 12 2q6-12 10 8z" fill="#9fd08a" stroke="#2b5d8a"/>`) + T(x, 172, n, { s: 14, c: "#1f4e8c" }) + T(x, 188, d, { s: 10, w: 400 }); }).join("")}`),
+    athensSparta: S(`<rect width="320" height="200" rx="16" fill="#f2f7fd"/><rect x="0" y="0" width="160" height="200" rx="16" fill="#dbe8f7"/><rect x="160" y="0" width="160" height="200" rx="16" fill="#f7dddd"/>
+      ${T(80, 36, "🏛️ เอเธนส์", { s: 18, c: "#1f4e8c" })}${T(80, 90, "🗳️ 🦉 🎭", { s: 30 })}${T(80, 130, "ประชาธิปไตยทางตรง", { s: 11 })}${T(80, 148, "ปรัชญา ศิลปะ", { s: 11 })}
+      ${T(240, 36, "🛡️ สปาร์ตา", { s: 18, c: "#8e1b1b" })}${T(240, 90, "⚔️ 🏃 🛡️", { s: 30 })}${T(240, 130, "ฝึกทหารตั้งแต่ 7 ขวบ", { s: 11 })}${T(240, 148, "กองทัพบกแกร่งที่สุด", { s: 11 })}${T(160, 186, "VS", { s: 22, c: "#c58b1c" })}`),
+    aqueduct: S(`<rect width="320" height="200" rx="16" fill="#fdf1ec"/><circle cx="270" cy="40" r="18" fill="#f7c948"/><rect x="10" y="50" width="300" height="14" fill="#b5651d"/><path d="M10 50h300" stroke="#2c7fb8" stroke-width="5"/>
+      ${[0, 1, 2, 3, 4, 5].map(i => `<path d="M${14 + i * 50} 64v110h12v-60a14 14 0 0 1 26 0v60h12V64z" fill="#c0703a"/>`).join("")}<rect x="10" y="64" width="300" height="10" fill="#a85a2a"/>
+      ${T(160, 40, "💧 ท่อส่งน้ำโรมัน (อาศัยแรงโน้มถ่วง)", { s: 13, c: "#8e1b1b" })}${T(160, 194, "ซุ้มโค้ง + คอนกรีต = สร้างได้สูงและแข็งแรง", { s: 11, w: 400 })}`),
+    indusCity: S(`<rect width="320" height="200" rx="16" fill="#fff6ea"/>${Array.from({ length: 4 }, (_, r) => Array.from({ length: 6 }, (_, c) => `<rect x="${20 + c * 48}" y="${20 + r * 40}" width="40" height="32" rx="3" fill="#d9884a" stroke="#a85a2a"/>`).join("")).join("")}
+      ${[56, 96, 136].map(y => `<path d="M14 ${y}h292" stroke="#2c7fb8" stroke-width="3" stroke-dasharray="6 4"/>`).join("")}<rect x="164" y="60" width="88" height="72" fill="#6fb3e0" stroke="#1d5f8a" stroke-width="3"/>${T(208, 100, "บ่ออาบน้ำ", { s: 12, c: "#fff" })}
+      ${T(160, 190, "โมเฮนโจดาโร: ถนนตัดเป็นตาราง · ท่อระบายน้ำ (เส้นประสีฟ้า)", { s: 11 })}`),
+    inventions: S(`<rect width="320" height="200" rx="16" fill="#fff4ec"/>${[["📜", "กระดาษ"], ["🖨️", "การพิมพ์"], ["💥", "ดินปืน"], ["🧭", "เข็มทิศ"]].map(([e, t], i) => `<circle cx="${45 + i * 77}" cy="90" r="32" fill="#a51f1f"/>${T(45 + i * 77, 102, e, { s: 30 })}${T(45 + i * 77, 148, t, { s: 14, c: "#a51f1f" })}`).join("")}${T(160, 36, "4 สิ่งประดิษฐ์ของจีนที่เปลี่ยนโลก", { s: 15, c: "#7a1515" })}`),
+    gandhara: S(`<rect width="320" height="200" rx="16" fill="#fbf5e9"/>${T(70, 40, "🏛️ กรีก", { s: 16, c: "#1f4e8c" })}${T(250, 40, "☸️ พุทธ (อินเดีย)", { s: 16, c: "#e07a1f" })}
+      <path d="M100 100h40M180 100h40" stroke="#c58b1c" stroke-width="4" marker-end="url(#a2)"/><defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#c58b1c"/></marker></defs>
+      <circle cx="70" cy="100" r="30" fill="#e9eef5"/>${T(70, 110, "🗿", { s: 28 })}<circle cx="250" cy="100" r="30" fill="#ffe7c2"/>${T(250, 110, "🪷", { s: 28 })}
+      <circle cx="160" cy="100" r="34" fill="#f0a94b"/>${T(160, 112, "🧘", { s: 30 })}${T(160, 160, "ศิลปะคันธาระ", { s: 16, c: "#8a4b14" })}${T(160, 180, "พระพุทธรูปหน้าคล้ายเทพกรีก จีวรเป็นริ้ว ผมหยักศก", { s: 10, w: 400 })}`),
+  });
+})();
+
+</script><script>
+/* แผนภาพอินโฟกราฟิกขนาดใหญ่ (ใช้ทั้งเว็บครูและเว็บนักเรียน) viewBox 600x340 */
+(function () {
+  window.ART = window.ART || {};
+  const F = "Sarabun,Tahoma,sans-serif";
+  const S = inner => `<svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" class="art info">${inner}</svg>`;
+  const T = (x, y, t, s = 14, c = "#1d2433", w = 700, a = "middle") => `<text x="${x}" y="${y}" font-size="${s}" text-anchor="${a}" fill="${c}" font-weight="${w}" font-family="${F}">${t}</text>`;
+  const box = (x, y, w, h, fill, r = 12, st = "") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" ${st}/>`;
+  const arrow = (x1, y1, x2, y2, c = "#c58b1c", id = "m") => `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${c}" stroke-width="4" marker-end="url(#${id})"/>`;
+  const mk = (id, c) => `<defs><marker id="${id}" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M0 0l10 5-10 5z" fill="${c}"/></marker></defs>`;
+
+  Object.assign(window.ART, {
+    /* 1 เส้นจำนวนศตวรรษ */
+    centuryLine: S(`${box(0, 0, 600, 340, "#fdf6e3", 18)}${mk("c1", "#1f3a5f")}${T(300, 34, "เส้นเวลา: นับถอยหลังก่อน ค.ศ. · นับไปข้างหน้าหลัง ค.ศ.", 18, "#1f3a5f")}
+      <path d="M30 170H570" stroke="#1f3a5f" stroke-width="5" marker-end="url(#c1)"/><path d="M570 170H30" stroke="#1f3a5f" stroke-width="5" marker-end="url(#c1)"/>
+      ${[[60, "776", "ก่อน ค.ศ.", "🏅 โอลิมปิก"], [150, "221", "ก่อน ค.ศ.", "🧱 จิ๋นซีรวมจีน"], [250, "1", "ก่อน ค.ศ.", ""], [300, "ค.ศ. 1", "", "ไม่มีปี 0!"], [380, "476", "ค.ศ.", "🏛️ โรมล่ม"], [470, "1453", "ค.ศ.", "🏰 จบสมัยกลาง"], [550, "2027", "ค.ศ.", "📱 ปีนี้"]].map(([x, y, l, e], i) => `<circle cx="${x}" cy="170" r="9" fill="${x < 300 ? "#b23b3b" : "#2e7d5b"}"/>${T(x, i % 2 ? 210 : 145, y, 16)}${T(x, i % 2 ? 228 : 127, l, 11, "#6b6b6b", 400)}${T(x, i % 2 ? 252 : 100, e, 12, "#8a5a17")}`).join("")}
+      ${box(30, 270, 250, 54, "#fbe7e7")}${T(155, 293, "⬅ ก่อน ค.ศ. ตัวเลขยิ่งมาก = ยิ่งเก่า", 13, "#b23b3b")}${T(155, 313, "776 ปีก่อน ค.ศ. เก่ากว่า 221 ปีก่อน ค.ศ.", 11, "#1d2433", 400)}
+      ${box(320, 270, 250, 54, "#e3f4ea")}${T(445, 293, "ศตวรรษ = ปี ÷ 100 แล้วปัดขึ้น ➡", 13, "#2e7d5b")}${T(445, 313, "1453 → 14.53 → ศตวรรษที่ 15", 11, "#1d2433", 400)}`),
+    /* 2 ศูนย์กลางเทียบศักราช */
+    eraHub: S(`${box(0, 0, 600, 340, "#effaf8", 18)}${T(300, 30, "แปลงทุกศักราชเป็น พ.ศ. ก่อน (บวกเลขตามลูกศร)", 18, "#0f6c74")}
+      <circle cx="300" cy="185" r="62" fill="#0f6c74"/>${T(300, 180, "พ.ศ.", 34, "#fff")}${T(300, 206, "จุดกลาง", 13, "#d6f2ef", 400)}
+      ${[["ค.ศ.", "+543", "✝️", 90, 80], ["ฮ.ศ.", "+1122", "☪️", 510, 80], ["ม.ศ.", "+621", "🪨", 70, 200], ["จ.ศ.", "+1181", "📜", 530, 200], ["ร.ศ.", "+2324", "👑", 150, 300], ["ย้อนกลับ", "ลบเลขเดิม", "↩️", 450, 300]].map(([n, v, e, x, y]) => `<path d="M${x} ${y}L${300 + (x - 300) * 0.32} ${185 + (y - 185) * 0.32}" stroke="#f2a541" stroke-width="5" stroke-dasharray="${n === "ย้อนกลับ" ? "6 5" : "0"}"/><circle cx="${x}" cy="${y}" r="40" fill="#fff" stroke="#0f6c74" stroke-width="4"/>${T(x, y - 8, e + " " + n, 15, "#0f6c74")}${T(x, y + 16, v, 17, "#c0661b")}`).join("")}`),
+    /* 3 บันไดยุคก่อนประวัติศาสตร์ */
+    preLadder: S(`${box(0, 0, 600, 340, "#faf3e7", 18)}${T(300, 30, "บันไดพัฒนาการมนุษย์ยุคก่อนประวัติศาสตร์", 18, "#6b4423")}
+      ${[["🪨", "หินเก่า", "หินกะเทาะหยาบ · ล่าสัตว์ เร่ร่อน · อยู่ถ้ำ · ใช้ไฟ", "#8a5a2b"], ["🔪", "หินกลาง", "หินกะเทาะประณีต · เริ่มอยู่เป็นที่", "#a8743f"], ["🌾", "หินใหม่", "หินขัด · เพาะปลูก เลี้ยงสัตว์ · หมู่บ้านถาวร · หม้อดินเผา", "#c79457"], ["🔔", "สำริด", "ทองแดง+ดีบุก · ชุมชนใหญ่ · การค้า", "#b0652a"], ["⚔️", "เหล็ก", "เครื่องมือแข็งแรง · เกษตรและสงครามดีขึ้น", "#5d6b73"]].map(([e, n, d, c], i) => { const x = 20 + i * 114, y = 270 - i * 46; return `${box(x, y, 108, 330 - y, c, 10)}${T(x + 54, y + 30, e, 26)}${T(x + 54, y + 54, n, 15, "#fff")}` + d.split(" · ").map((l, k) => T(x + 54, y + 74 + k * 15, l, 9.5, "#fff", 400)).join(""); }).join("")}
+      ${T(470, 70, "✍️ เมื่อมี “ตัวอักษร”", 14, "#1f3a5f")}${T(470, 90, "→ เข้าสู่สมัยประวัติศาสตร์", 13, "#1f3a5f", 400)}`),
+    /* 4 แบ่งยุคตะวันตก-ตะวันออก */
+    eastWest: S(`${box(0, 0, 600, 340, "#fdf6e3", 18)}${T(300, 30, "แต่ละภูมิภาคแบ่งยุคด้วยเกณฑ์ต่างกัน", 18, "#1f3a5f")}
+      ${T(20, 74, "🏰 ตะวันตก", 15, "#1f3a5f", 700, "start")}${[["โบราณ", 120, 150, "#2f6f9f"], ["กลาง", 270, 110, "#7a4fa0"], ["ใหม่", 380, 110, "#2e7d5b"], ["ร่วมสมัย", 490, 90, "#c58b1c"]].map(([n, x, w, c]) => box(x, 54, w - 4, 34, c, 8) + T(x + w / 2, 77, n, 13, "#fff")).join("")}
+      ${T(20, 144, "🐉 จีน", 15, "#a51f1f", 700, "start")}${["ชาง", "โจว", "ฉิน", "ฮั่น", "สุย", "ถัง", "ซ่ง", "หยวน", "หมิง", "ชิง"].map((n, i) => box(120 + i * 46, 124, 42, 34, i % 2 ? "#d62f2f" : "#a51f1f", 6) + T(141 + i * 46, 147, n, 11, "#fff")).join("")}${T(360, 176, "แบ่งตาม “ราชวงศ์” → เป็นสาธารณรัฐ ค.ศ. 1912", 12, "#a51f1f", 400)}
+      ${T(20, 224, "🪷 อินเดีย", 15, "#0e6b62", 700, "start")}${[["โบราณ (สินธุ–ก่อนมุสลิม)", 120, 200, "#0e8a7b"], ["กลาง (มุสลิม–โมกุล)", 320, 140, "#e07a1f"], ["ใหม่ (อังกฤษ–1947)", 460, 120, "#5b6b2f"]].map(([n, x, w, c]) => box(x, 204, w - 4, 34, c, 8) + T(x + w / 2, 226, n, 11, "#fff")).join("")}
+      ${T(20, 290, "🇹🇭 ไทย", 15, "#1f3a5f", 700, "start")}${["สุโขทัย", "อยุธยา", "ธนบุรี", "รัตนโกสินทร์"].map((n, i) => box(120 + i * 115, 270, 110, 34, ["#b56a1e", "#8a4b14", "#5a3b1c", "#c58b1c"][i], 8) + T(175 + i * 115, 292, n, 12, "#fff")).join("")}${T(360, 326, "แบ่งตาม “ราชธานี”", 12, "#1f3a5f", 400)}`),
+    /* 5 วิพากษ์ภายนอก-ภายใน */
+    critique: S(`${box(0, 0, 600, 340, "#f5f0fb", 18)}${T(300, 32, "วิพากษ์หลักฐาน 2 ชั้น", 20, "#3b2266")}
+      ${box(24, 52, 266, 268, "#fff", 16, 'stroke="#3b2266" stroke-width="3"')}${T(157, 84, "🔍 ภายนอก", 20, "#3b2266")}${T(157, 106, "“ตัวหลักฐาน” ของแท้ไหม?", 14, "#7a4fa0")}
+      ${["👤 ใครทำ / ใครเขียน", "📅 ทำเมื่อไร", "📍 พบที่ไหน", "🧪 วัสดุ ลายมือ ตรงยุคไหม", "✂️ ถูกดัดแปลงหรือไม่"].map((t, i) => T(48, 144 + i * 34, t, 14, "#1d2433", 400, "start")).join("")}
+      ${box(310, 52, 266, 268, "#fff", 16, 'stroke="#c9a227" stroke-width="3"')}${T(443, 84, "🧠 ภายใน", 20, "#8a6d10")}${T(443, 106, "“เนื้อหา” เชื่อได้แค่ไหน?", 14, "#8a6d10")}
+      ${["👀 ผู้เขียนอยู่ในเหตุการณ์ไหม", "💰 มีผลประโยชน์/อคติไหม", "⚖️ ข้อเท็จจริง vs ความเห็น", "🔀 ตรงกับหลักฐานอื่นไหม", "🎯 เขียนเพื่อใคร เพื่ออะไร"].map((t, i) => T(334, 144 + i * 34, t, 14, "#1d2433", 400, "start")).join("")}`),
+    /* 6 แผนผังจำแนกหลักฐาน */
+    evidenceTree: S(`${box(0, 0, 600, 340, "#fbf4ea", 18)}${mk("e1", "#7a4f28")}${box(220, 20, 160, 44, "#7a4f28")}${T(300, 48, "🏺 หลักฐาน", 18, "#fff")}
+      ${arrow(260, 64, 140, 104, "#7a4f28", "e1")}${arrow(340, 64, 460, 104, "#7a4f28", "e1")}
+      ${box(30, 108, 230, 40, "#c58b1c")}${T(145, 134, "แบ่งตามความสำคัญ", 15, "#fff")}${box(340, 108, 230, 40, "#2f6f9f")}${T(455, 134, "แบ่งตามลักษณะ", 15, "#fff")}
+      ${[[30, "🥇 ชั้นต้น", "ร่วมสมัยเหตุการณ์", "จารึก บันทึก ภาพถ่ายจริง"], [150, "🥈 ชั้นรอง", "เขียนภายหลัง", "หนังสือเรียน บทความ สารคดี"], [340, "✍️ ลายลักษณ์", "มีตัวอักษร", "จารึก พงศาวดาร คัมภีร์"], [460, "🏛️ ไม่ลายลักษณ์", "ไม่มีตัวอักษร", "โบราณสถาน เครื่องมือ ภาพเขียน"]].map(([x, a, b, c]) => box(x, 168, 110, 150, "#fff", 12, 'stroke="#d8c7a6" stroke-width="2"') + T(x + 55, 196, a, 14, "#7a4f28") + T(x + 55, 220, b, 11, "#1d2433", 400) + c.split(" ").map((w, k) => T(x + 55, 252 + k * 20, "• " + w, 11, "#6b5a3a", 400)).join("")).join("")}`),
+    /* 7 ลำดับชนชาติเมโสโปเตเมีย */
+    mesoPeoples: S(`${box(0, 0, 600, 340, "#fbefe3", 18)}${T(300, 30, "ใครครองเมโสโปเตเมีย? (เรียงจากเก่า → ใหม่ โดยประมาณ)", 17, "#8a3f12")}
+      <path d="M20 120H580" stroke="#8a3f12" stroke-width="5"/>
+      ${[["🔺", "สุเมเรียน", "คูนิฟอร์ม · ซิกกูแรต · ฐาน 60"], ["⚖️", "บาบิโลน", "กฎหมายฮัมมูราบี"], ["🔨", "ฮิตไทต์", "ถลุงเหล็ก"], ["⚔️", "อัสซีเรีย", "ทัพเหล็ก · หอสมุด"], ["🌿", "คาลเดีย", "สวนลอย · ดาราศาสตร์"], ["🛣️", "เปอร์เซีย", "ถนนหลวง · แคว้น"]].map(([e, n, d], i) => { const x = 60 + i * 96; return `<circle cx="${x}" cy="120" r="30" fill="#fff" stroke="#8a3f12" stroke-width="4"/>${T(x, 130, e, 26)}${T(x, 178, n, 14, "#8a3f12")}` + d.split(" · ").map((l, k) => T(x, 198 + k * 16, l, 10.5, "#1d2433", 400)).join(""); }).join("")}
+      ${box(30, 262, 540, 62, "#fff", 12)}${T(300, 286, "ชนชาติร่วมสมัยรอบ ๆ:  ⛵ ฟินีเซีย = ตัวอักษร 22 ตัว (ต้นแบบ ABC)  ·  ✡️ ฮีบรู = นับถือพระเจ้าองค์เดียว", 12, "#1d2433", 600)}${T(300, 308, "จำ: “สุ บา ฮิต อัส คาล เปอร์” — สุบาฮิต อัสคาลเปอร์", 12, "#c0661b")}`),
+    /* 8 วงจรน้ำไนล์ 3 ฤดู */
+    nileCycle: S(`${box(0, 0, 600, 340, "#fdf4dd", 18)}${mk("n1", "#1d3c78")}${T(300, 30, "วงจรแม่น้ำไนล์ = ปฏิทินของชาวอียิปต์", 18, "#1d3c78")}
+      ${[["🌊", "น้ำท่วม (อาเคต)", "ราวมิ.ย.–ก.ย. · พาตะกอนดินดำมา", 160, 110, "#3a86c8"], ["🌱", "เพาะปลูก (เพเรต)", "ราวต.ค.–ก.พ. · หว่านข้าวสาลี", 440, 110, "#4a9b45"], ["🌾", "เก็บเกี่ยว (เชมู)", "ราวมี.ค.–พ.ค. · เก็บผลผลิต เสียภาษี", 300, 260, "#c38f3a"]].map(([e, n, d, x, y, c]) => `<circle cx="${x}" cy="${y}" r="62" fill="${c}"/>${T(x, y - 14, e, 30)}${T(x, y + 14, n, 13, "#fff")}${T(x, y + 34, d.split(" · ")[0], 10, "#fff", 400)}${T(x, y + 48, d.split(" · ")[1], 9.5, "#fff", 400)}`).join("")}
+      ${arrow(225, 100, 370, 100, "#1d3c78", "n1")}${arrow(420, 170, 360, 225, "#1d3c78", "n1")}${arrow(240, 230, 180, 175, "#1d3c78", "n1")}
+      ${T(300, 186, "→ ปฏิทิน 365 วัน", 14, "#1d3c78")}${T(300, 204, "→ เรขาคณิตรังวัดที่ดิน", 12, "#1d3c78", 400)}`),
+    /* 9 พีระมิดสังคมอียิปต์ */
+    egyptSociety: S(`${box(0, 0, 600, 340, "#fdf4dd", 18)}${T(300, 30, "โครงสร้างสังคมอียิปต์โบราณ", 18, "#1d3c78")}
+      ${[["👑 ฟาโรห์ (กษัตริย์ + เทพเจ้า)", 80, "#d4a017"], ["🙏 นักบวช · ขุนนาง", 140, "#c38f3a"], ["✍️ อาลักษณ์ (คนอ่านเขียนได้) · ทหาร", 200, "#a8743f"], ["🔨 ช่างฝีมือ · พ่อค้า", 250, "#8a5a2b"], ["🌾 ชาวนา · แรงงาน · ทาส (ส่วนใหญ่ของประเทศ)", 300, "#6b4423"]].map(([t, y, c], i) => { const w = 120 + i * 105; return `<path d="M${300 - w / 2} ${y + 22}L${300 - w / 2 + 14} ${y - 26}H${300 + w / 2 - 14}L${300 + w / 2} ${y + 22}z" fill="${c}"/>${T(300, y + 4, t, i ? 13 : 12, "#fff")}`; }).join("")}`),
+    /* 10 โรมัน: จากเมืองสู่จักรวรรดิ */
+    romeSteps: S(`${box(0, 0, 600, 340, "#fdf1ec", 18)}${mk("r1", "#8e1b1b")}${T(300, 30, "โรมัน: ราชอาณาจักร → สาธารณรัฐ → จักรวรรดิ → ล่มสลาย", 17, "#8e1b1b")}
+      ${[["🐺", "ราชอาณาจักร", "753 ปีก่อน ค.ศ.", "ตำนานโรมูลุส–รีมัส"], ["🏛️", "สาธารณรัฐ", "509 ปีก่อน ค.ศ.", "กงสุล 2 คน + สภาซีเนต"], ["🦅", "จักรวรรดิ", "27 ปีก่อน ค.ศ.", "ออกัสตัส · สันติภาพโรมัน"], ["💔", "ตะวันตกล่ม", "ค.ศ. 476", "จบสมัยโบราณ"]].map(([e, n, d, x], i) => { const cx = 75 + i * 150; return `${box(cx - 65, 60, 130, 170, "#fff", 14, 'stroke="#8e1b1b" stroke-width="3"')}${T(cx, 108, e, 38)}${T(cx, 146, n, 16, "#8e1b1b")}${T(cx, 170, d, 12, "#c58b1c")}${T(cx, 200, x, 10.5, "#1d2433", 400)}` + (i < 3 ? arrow(cx + 66, 145, cx + 82, 145, "#8e1b1b", "r1") : ""); }).join("")}
+      ${box(30, 250, 540, 70, "#8e1b1b", 14)}${T(300, 276, "มรดก: 📜 กฎหมายสิบสองโต๊ะ · 🛣️ ถนน · 💧 ท่อส่งน้ำ · 🏟️ ซุ้มโค้ง/คอนกรีต", 13, "#fff", 600)}${T(300, 302, "🔤 ภาษาละติน · 📅 ปฏิทินจูเลียน · ✝️ คริสต์ศาสนา (313 ยอมรับ · 380 ศาสนาประจำจักรวรรดิ)", 12, "#ffe7b0", 400)}`),
+    /* 11 การปกครองสาธารณรัฐโรมัน */
+    romeGov: S(`${box(0, 0, 600, 340, "#fdf1ec", 18)}${mk("g1", "#8e1b1b")}${T(300, 30, "สาธารณรัฐโรมัน: อำนาจถูกแบ่ง ไม่ให้ใครมีอำนาจคนเดียว", 16, "#8e1b1b")}
+      ${box(210, 56, 180, 64, "#8e1b1b")}${T(300, 84, "👥 กงสุล 2 คน", 17, "#fff")}${T(300, 106, "บริหาร · วาระ 1 ปี · ยับยั้งกันได้", 11, "#ffe7b0", 400)}
+      ${box(30, 180, 220, 70, "#d4a017")}${T(140, 208, "🏛️ สภาซีเนต", 17, "#5a1a12")}${T(140, 230, "ขุนนางแพทริเชียน · ให้คำปรึกษา คุมการเงิน", 11, "#5a1a12", 400)}
+      ${box(350, 180, 220, 70, "#2f6f9f")}${T(460, 208, "🗳️ สภาราษฎร", 17, "#fff")}${T(460, 230, "สามัญชนเพลเบียน · ทริบูนคัดค้านได้", 11, "#fff", 400)}
+      ${arrow(200, 180, 250, 124, "#8e1b1b", "g1")}${arrow(400, 180, 350, 124, "#8e1b1b", "g1")}
+      ${box(130, 276, 340, 46, "#fff", 12, 'stroke="#8e1b1b" stroke-width="2"')}${T(300, 304, "📜 กฎหมายสิบสองโต๊ะ: ทุกคนรู้กฎเดียวกัน", 14, "#8e1b1b")}`),
+    /* 12 ราชวงศ์จีน */
+    chinaDyn: S(`${box(0, 0, 600, 340, "#fff4ec", 18)}${T(300, 30, "ราชวงศ์จีนยุคโบราณ: แต่ละราชวงศ์ฝากอะไรไว้?", 18, "#a51f1f")}
+      ${[["🦴", "ชาง", "กระดูกเสี่ยงทาย · สำริด"], ["☯️", "โจว", "อาณัติแห่งสวรรค์ · ขงจื๊อ เล่าจื๊อ"], ["🧱", "ฉิน", "รวมจีน 221 ปีก่อน ค.ศ. · กำแพง · มาตรฐานเดียว"], ["🐫", "ฮั่น", "เส้นทางสายไหม · กระดาษ ค.ศ. 105"], ["📝", "สุย–ถัง", "สอบขุนนาง · ยุคทองศิลปะ"]].map(([e, n, d], i) => { const y = 54 + i * 56; return `${box(30, y, 540, 48, i % 2 ? "#fff" : "#fde3d3", 12)}<circle cx="64" cy="${y + 24}" r="20" fill="#a51f1f"/>${T(64, y + 32, e, 20)}${T(130, y + 31, n, 18, "#a51f1f")}${T(380, y + 30, d, 13, "#1d2433", 400)}`; }).join("")}`),
+    /* 13 ระบบวรรณะ */
+    varna: S(`${box(0, 0, 600, 340, "#fff6ea", 18)}${T(300, 30, "ระบบวรรณะของชาวอารยัน (แบ่งตามกำเนิด)", 18, "#0e6b62")}
+      ${[["🕉️ พราหมณ์", "นักบวช ประกอบพิธี", "#e07a1f"], ["👑 กษัตริย์", "ปกครอง นักรบ", "#c0661b"], ["💰 แพศย์", "พ่อค้า ชาวนา", "#0e8a7b"], ["🔨 ศูทร", "ผู้ใช้แรงงาน", "#0e6b62"]].map(([n, d, c], i) => { const w = 180 + i * 90, y = 56 + i * 62; return `<path d="M${300 - w / 2} ${y + 54}L${300 - w / 2 + 22} ${y}H${300 + w / 2 - 22}L${300 + w / 2} ${y + 54}z" fill="${c}"/>${T(300, y + 26, n, 17, "#fff")}${T(300, y + 45, d, 12, "#fff", 400)}`; }).join("")}
+      ${T(300, 322, "พระพุทธเจ้าทรงสอนว่าคนดีหรือชั่วอยู่ที่การกระทำ ไม่ใช่วรรณะที่เกิดมา", 12, "#0e6b62", 600)}`),
+    /* 14 การแลกเปลี่ยนตะวันออก-ตะวันตก */
+    exchange: S(`${box(0, 0, 600, 340, "#fbf5e9", 18)}${mk("x1", "#2f3e7a")}${mk("x2", "#c0661b")}${T(300, 30, "อะไรเดินทางไปมา ระหว่างตะวันออก ⇄ ตะวันตก", 18, "#2f3e7a")}
+      ${box(20, 50, 170, 270, "#2f3e7a", 16)}${T(105, 82, "🌏 ตะวันออก", 18, "#fff")}${T(105, 104, "จีน · อินเดีย", 13, "#cfd6f0", 400)}
+      ${box(410, 50, 170, 270, "#8e1b1b", 16)}${T(495, 82, "🏛️ ตะวันตก", 18, "#fff")}${T(495, 104, "กรีก · โรมัน", 13, "#f3d0d0", 400)}
+      ${arrow(195, 140, 405, 140, "#2f3e7a", "x1")}${T(300, 132, "🧵 ผ้าไหม 🌶️ เครื่องเทศ 📜 กระดาษ 🧭 เข็มทิศ", 12, "#2f3e7a")}
+      ${arrow(195, 190, 405, 190, "#2f3e7a", "x1")}${T(300, 182, "0️⃣ ตัวเลขฮินดู (ผ่านอาหรับ)", 12, "#2f3e7a")}
+      ${arrow(405, 240, 195, 240, "#c0661b", "x2")}${T(300, 232, "🏺 แก้ว 🪙 เหรียญทอง 🍷 ไวน์ 🐎 ม้า", 12, "#c0661b")}
+      ${arrow(405, 290, 195, 290, "#c0661b", "x2")}${T(300, 282, "🗿 ศิลปะกรีก → ศิลปะคันธาระ", 12, "#c0661b")}
+      ${T(105, 200, "☸️", 40)}${T(105, 240, "พุทธศาสนา", 13, "#fff")}${T(105, 258, "อินเดีย → จีน", 11, "#cfd6f0", 400)}${T(495, 200, "🦠", 40)}${T(495, 240, "โรคระบาด", 13, "#fff")}${T(495, 258, "เดินทางตามการค้า", 11, "#f3d0d0", 400)}`),
+    /* 15 มรดกกรีก */
+    greekLegacy: S(`${box(0, 0, 600, 340, "#f2f7fd", 18)}${T(300, 30, "มรดกกรีกที่เราใช้ทุกวันนี้", 18, "#1f4e8c")}
+      ${[["🗳️", "ประชาธิปไตย", "เลือกตั้ง ลงคะแนน"], ["🦉", "ปรัชญา", "โสเครตีส เพลโต อริสโตเติล"], ["🏛️", "สถาปัตยกรรม", "เสาหน้าอาคารราชการ"], ["🏅", "โอลิมปิก", "เริ่ม 776 ปีก่อน ค.ศ."], ["🩺", "การแพทย์", "คำสาบานฮิปโปเครตีส"], ["📐", "คณิตศาสตร์", "ทฤษฎีบทพีทาโกรัส"], ["🎭", "ละคร", "โศก/สุขนาฏกรรม"], ["📜", "ประวัติศาสตร์", "เฮโรโดตัส บิดาประวัติศาสตร์"]].map(([e, n, d], i) => { const x = 22 + (i % 4) * 142, y = 52 + Math.floor(i / 4) * 140; return `${box(x, y, 132, 128, "#fff", 14, 'stroke="#7fb3e6" stroke-width="2"')}${T(x + 66, y + 46, e, 34)}${T(x + 66, y + 80, n, 15, "#1f4e8c")}${T(x + 66, y + 104, d, 10, "#1d2433", 400)}`; }).join("")}`),
+  });
+})();
+
+</script><script>
+/* เนื้อหาเจาะลึก + แผนภาพใหญ่ + เทคนิคช่วยจำ (ใช้ทั้งเว็บครูและเว็บนักเรียน) */
+window.EXTRA = {
+1: { visual: { h: "ภาพเดียวเข้าใจ: เส้นเวลาก่อน–หลัง ค.ศ.", art: "centuryLine", notes: ["ให้นักเรียนชี้ว่าจุดไหนเก่าที่สุด และอธิบายทำไม", "สังเกต: ไม่มีปี ค.ศ. 0", "ลองหาศตวรรษของ 1453 และ 2027 จากสูตรบนภาพ"] },
+  deep: { h: "รู้ลึกขึ้น: วิธีคิดเรื่องเวลาแบบนักประวัติศาสตร์", pts: [["📏", "เวลาแบบเส้นตรง", "มองเหตุการณ์เรียงต่อกันจากอดีตสู่ปัจจุบัน ใช้อธิบายความเปลี่ยนแปลงและพัฒนาการ"], ["🔁", "ความต่อเนื่อง vs ความเปลี่ยนแปลง", "บางอย่างอยู่มานาน (ภาษา ศาสนา) บางอย่างเปลี่ยนเร็ว (เทคโนโลยี) นักประวัติศาสตร์ดูทั้งสองแบบ"], ["⏮️", "ช่วงเวลาสั้น–ยาว", "เหตุการณ์ (วัน/ปี) · ยุคสมัย (ร้อยปี) · อารยธรรม (พันปี) ใช้หน่วยเวลาต่างกันในการอธิบาย"], ["🌐", "ร่วมสมัย = เกิดในช่วงเดียวกัน", "เช่น ขงจื๊อ (จีน) พระพุทธเจ้า (อินเดีย) และนักปราชญ์กรีกยุคแรก อยู่ในช่วงพุทธกาลใกล้เคียงกัน"]] },
+  memo: { h: "เทคนิคจำ", items: [["ศตวรรษ", "“หารร้อย ปัดขึ้น” → 1453 = 15"], ["ก่อน ค.ศ.", "“ถอยหลังเหมือนนับถอยหลังจรวด” ยิ่งมากยิ่งไกล"], ["หน่วยเวลา", "ทศ = 10 · ศต = 100 · สหัส = 1,000 (สหัส = พัน)"]] } },
+2: { visual: { h: "ภาพเดียวเข้าใจ: ทุกศักราชวิ่งเข้าหา พ.ศ.", art: "eraHub", notes: ["อยากได้ พ.ศ. → บวกตามลูกศร", "อยากได้ศักราชอื่นจาก พ.ศ. → ลบเลขเดิม", "ฮ.ศ. ใช้ค่า +1122 ตามหนังสือเรียน (ค่าประมาณช่วงปัจจุบัน)"] },
+  deep: { h: "รู้ลึกขึ้น: ศักราชในหลักฐานไทย", pts: [["🪨", "จารึกพ่อขุนรามคำแหง", "ระบุ ม.ศ. 1214 → พ.ศ. 1835 (สมัยสุโขทัยใช้มหาศักราช)"], ["📜", "พงศาวดารอยุธยา", "นิยมใช้ จ.ศ. เช่น จ.ศ. 712 → พ.ศ. 1893 ปีสถาปนากรุงศรีอยุธยา"], ["👑", "ร.ศ. ในสมัยรัชกาลที่ 5", "เช่น วิกฤตการณ์ ร.ศ. 112 (พ.ศ. 2436) · ไทยเลิกใช้ ร.ศ. และใช้ พ.ศ. ในสมัยรัชกาลที่ 6"], ["🗓️", "ไทยเปลี่ยนวันขึ้นปีใหม่", "เปลี่ยนเป็น 1 มกราคม ตั้งแต่ พ.ศ. 2484 ทำให้ต้องระวังเมื่อเทียบปีในเอกสารเก่า"]] },
+  memo: { h: "เทคนิคจำตัวเลข", items: [["ค.ศ. +543", "“ห้าสี่สาม” นับถอยหลังเหมือนออกตัววิ่ง"], ["ร.ศ. +2324", "ร.ศ. 1 = ปีตั้งกรุงเทพฯ 2325 → ลบ 1 = 2324"], ["จ.ศ. +1181", "“หนึ่งพันร้อยแปดสิบเอ็ด” จ.ศ. ใช้สมัยอยุธยา"], ["ม.ศ. +621", "ม.ศ. เก่ากว่า → บวกน้อยกว่า จ.ศ."]] } },
+3: { visual: { h: "ภาพเดียวเข้าใจ: บันไดยุคก่อนประวัติศาสตร์", art: "preLadder", notes: ["ทุกขั้นบันได = เทคโนโลยีที่ดีขึ้น", "ยุคหินใหม่สำคัญที่สุด: เปลี่ยนจากหาอาหาร → ผลิตอาหาร", "เมื่อมีตัวอักษร = เข้าสู่สมัยประวัติศาสตร์"] },
+  visual2: { h: "ภาพเดียวเข้าใจ: แต่ละภูมิภาคแบ่งยุคต่างกัน", art: "eastWest", notes: ["ตะวันตกแบ่งตามเหตุการณ์ใหญ่", "จีนแบ่งตามราชวงศ์ · ไทยแบ่งตามราชธานี", "อินเดียแบ่งตามกลุ่มผู้ปกครอง"] },
+  deep: { h: "รู้ลึกขึ้น: หลักฐานยุคก่อนประวัติศาสตร์ในไทย", pts: [["🏺", "บ้านเชียง (อุดรธานี)", "แหล่งมรดกโลก พบภาชนะดินเผาลายเขียนสีแดง และสำริด"], ["🎨", "ภาพเขียนสีผาแต้ม (อุบลราชธานี)", "ภาพคน สัตว์ ปลา เครื่องมือ บอกวิถีชีวิตคนก่อนประวัติศาสตร์"], ["🦴", "ถ้ำผีแมน (แม่ฮ่องสอน)", "พบเครื่องมือหินและเมล็ดพืช สะท้อนการล่าสัตว์–เก็บของป่า"], ["🥁", "กลองมโหระทึก", "เครื่องสำริดที่พบทั่วเอเชียตะวันออกเฉียงใต้ ใช้ในพิธีกรรม"]] },
+  memo: { h: "เทคนิคจำ", items: [["ลำดับยุค", "“เก่า กลาง ใหม่ สำริด เหล็ก” = หิน 3 ขั้น + โลหะ 2 ขั้น"], ["หินเก่า vs หินใหม่", "เก่า = กะเทาะ (หยาบ) · ใหม่ = ขัด (เรียบ) + ปลูกข้าว"], ["เส้นแบ่งตะวันตก", "476 โรมล่ม → 1453 คอนสแตนติโนเปิลแตก → 1945 สงครามจบ"]] } },
+4: { visual: { h: "ภาพเดียวเข้าใจ: เส้นทางนักสืบ 5 ขั้น", art: "detective", notes: ["ขั้น 1–5 ทำตามลำดับ แต่ย้อนกลับไปหาหลักฐานเพิ่มได้เสมอ", "ขั้น 3 วิพากษ์ คือหัวใจที่ทำให้ไม่หลงเชื่อ", "ขั้น 5 ต้องมีอ้างอิง"] },
+  deep: { h: "รู้ลึกขึ้น: ข้อเท็จจริง vs ความคิดเห็น vs การตีความ", pts: [["📌", "ข้อเท็จจริง", "ตรวจสอบได้ด้วยหลักฐาน เช่น “พบศิลาโรเซตตา ค.ศ. 1799”"], ["💬", "ความคิดเห็น", "ความรู้สึก/การตัดสินคุณค่า เช่น “ศิลาโรเซตตาคือสมบัติที่สวยที่สุด”"], ["🔎", "การตีความ", "การอธิบายความหมายจากหลักฐาน ซึ่งอาจต่างกันได้ ต้องมีเหตุผลรองรับ"], ["🧑‍🔬", "นักประวัติศาสตร์ต้องเป็นกลาง", "ระวังอคติของตนเอง ใช้หลักฐานหลายด้าน ยอมรับเมื่อพบหลักฐานใหม่"]] },
+  memo: { h: "เทคนิคจำ 5 ขั้น", items: [["ตั้ง–รวม–วิพากษ์–ตีความ–สรุป", "“ตั้งรวมวิ ตีสรุป”"], ["นึกถึงนักสืบ", "คดี → หาเบาะแส → ตรวจว่าจริงไหม → คิดว่าแปลว่าอะไร → ปิดคดี"], ["ศิลาโรเซตตา", "“3 ภาษา 1 ข้อความ = กุญแจไขอียิปต์”"]] } },
+5: { visual: { h: "ภาพเดียวเข้าใจ: แผนผังจำแนกหลักฐาน", art: "evidenceTree", notes: ["หลักฐาน 1 ชิ้น จำแนกได้ทั้ง 2 เกณฑ์พร้อมกัน", "เช่น ศิลาโรเซตตา = ชั้นต้น + ลายลักษณ์อักษร", "ปิรามิด = ชั้นต้น + ไม่เป็นลายลักษณ์อักษร"] },
+  deep: { h: "รู้ลึกขึ้น: หลักฐานแต่ละแบบมีจุดแข็ง–จุดอ่อน", pts: [["🥇", "ชั้นต้น: จุดแข็ง", "ใกล้ชิดเหตุการณ์ ได้รายละเอียดจริง"], ["⚠️", "ชั้นต้น: จุดอ่อน", "อาจมีอคติของผู้บันทึก เห็นเพียงมุมเดียว"], ["🥈", "ชั้นรอง: จุดแข็ง", "สรุปเป็นระบบ รวบรวมหลายแหล่ง อ่านง่าย"], ["⚠️", "ชั้นรอง: จุดอ่อน", "อาจตีความคลาดเคลื่อน ต้องดูว่าอ้างอิงจากอะไร"], ["🏛️", "หลักฐานไม่เป็นลายลักษณ์อักษร", "บอกวิถีชีวิตได้ดี แต่ต้องอาศัยการตีความของนักโบราณคดี"]] },
+  memo: { h: "เทคนิคจำ", items: [["ชั้นต้น", "“ต้นเรื่อง” = คนที่อยู่ตรงนั้นจริง"], ["ชั้นรอง", "“รองมือ” = เล่าต่อจากหลักฐานอื่น"], ["ลายลักษณ์อักษร", "มี “ตัวหนังสือ” ไหม? มี = ลายลักษณ์"]] } },
+6: { visual: { h: "ภาพเดียวเข้าใจ: วิพากษ์ภายนอก vs ภายใน", art: "critique", notes: ["ภายนอก = ตรวจ “ตัวหลักฐาน”", "ภายใน = ตรวจ “เนื้อหา”", "ใช้ได้ทั้งกับจารึกโบราณและโพสต์ในโซเชียล"] },
+  deep: { h: "รู้ลึกขึ้น: ข้อมูลเท็จมีหลายแบบ", pts: [["🎭", "ข้อมูลบิดเบือน (Disinformation)", "ตั้งใจสร้างข้อมูลเท็จเพื่อหลอก เช่น เพื่อการเมืองหรือผลประโยชน์"], ["🙈", "ข้อมูลผิดพลาด (Misinformation)", "ไม่ได้ตั้งใจ แต่แชร์ต่อโดยไม่ตรวจสอบ"], ["🖼️", "ภาพจริงผิดบริบท", "ภาพเก่า/ต่างสถานที่ นำมาเล่าใหม่ว่าเป็นเหตุการณ์ปัจจุบัน"], ["🤖", "ภาพและคลิปสร้างด้วย AI (Deepfake)", "เหมือนจริงมาก ต้องตรวจต้นทาง ผู้เผยแพร่ และแหล่งอื่นประกอบ"]] },
+  memo: { h: "เทคนิคจำเช็กลิสต์", items: [["6 ข้อ", "“หยุด–ใคร–ข้าม–ต้น–วัน–AI”"], ["ภายนอก/ภายใน", "นอก = กล่อง (ตัวของ) · ใน = ของในกล่อง (เนื้อหา)"], ["ตัดสินผล", "จริง · จริงบางส่วน · ไม่จริง · ยังสรุปไม่ได้"]] } },
+7: { visual: { h: "ภาพเดียวเข้าใจ: แผนที่ดินแดนระหว่างแม่น้ำ", art: "mapMeso", notes: ["ชี้แม่น้ำไทกริสและยูเฟรทีส", "แถบเขียว = ดินแดนรูปพระจันทร์เสี้ยวอันอุดมสมบูรณ์", "เมืองสำคัญ: อูร์ บาบิโลน นีนะเวห์"] },
+  visual2: { h: "ภาพเดียวเข้าใจ: ใครครองเมโสโปเตเมีย", art: "mesoPeoples", notes: ["เรียงจากเก่า → ใหม่", "แต่ละชนชาติฝากมรดกต่างกัน", "ใช้ภาพนี้ปูพื้นก่อนคาบที่ 8"] },
+  deep: { h: "รู้ลึกขึ้น: ชีวิตในนครรัฐสุเมเรียน", pts: [["🏙️", "นครรัฐ", "เช่น อูร์ อูรุก แต่ละเมืองมีเทพประจำเมือง ซิกกูแรตอยู่ใจกลาง"], ["✍️", "อาลักษณ์", "เรียนเขียนคูนิฟอร์มนานหลายปีในโรงเรียนของวิหาร ใช้บันทึกบัญชี ภาษี สัญญา"], ["🌾", "ชลประทาน", "ขุดคลองและคันดินควบคุมน้ำ ต้องมีผู้นำจัดแรงงาน → เกิดการปกครอง"], ["🛒", "การค้า", "ขาดไม้ หิน โลหะ จึงค้ากับดินแดนอื่น แลกด้วยข้าวและผ้า"]] },
+  memo: { h: "เทคนิคจำ", items: [["เมโสโปเตเมีย", "เมโส = กลาง · โปตามอส = แม่น้ำ → “ระหว่างแม่น้ำ”"], ["สุเมเรียน 4 อย่าง", "“ลิ่ม–บันได–หกสิบ–ล้อ” (คูนิฟอร์ม ซิกกูแรต ฐาน 60 ล้อ)"], ["ฮัมมูราบี", "282 มาตรา · ตาต่อตา · โทษตามชนชั้น"]] } },
+8: { visual: { h: "ภาพเดียวเข้าใจ: ชนชาติแห่งตะวันออกกลาง", art: "mesoPeoples", notes: ["ทวนลำดับชนชาติจากคาบก่อน", "เน้น ฟินีเซีย ฮีบรู ที่อยู่รอบ ๆ", "ให้นักเรียนเลือกมรดกที่สำคัญที่สุด 1 อย่าง"] },
+  deep: { h: "รู้ลึกขึ้น: เรื่องเล่าน่าจำของแต่ละชนชาติ", pts: [["⛵", "ฟินีเซีย", "ค้าสีย้อมผ้าสีม่วงจากหอยทะเล ราคาแพงมาก จนสีม่วงเป็นสีของกษัตริย์"], ["📚", "อัสซีเรีย", "หอสมุดอัสซูร์บานิปาลมีแผ่นดินเหนียวหลายหมื่นชิ้น รวมมหากาพย์กิลกาเมช"], ["🌿", "คาลเดีย", "สวนลอยแห่งบาบิโลนเป็นหนึ่งในเจ็ดสิ่งมหัศจรรย์ของโลกยุคโบราณ"], ["🛣️", "เปอร์เซีย", "มีม้าเร็วส่งสารตามถนนหลวงเป็นทอด ๆ คล้ายระบบไปรษณีย์"], ["🔨", "ฮิตไทต์", "ทำสนธิสัญญาสันติภาพกับอียิปต์หลังยุทธการคาเดช เป็นสนธิสัญญาเก่าแก่ที่สุดฉบับหนึ่ง"]] },
+  memo: { h: "เทคนิคจำ", items: [["ลำดับ", "“สุ บา ฮิต อัส คาล เปอร์”"], ["ฟินีเซีย", "“ฟินี = ฟอนต์” ต้นแบบตัวอักษร"], ["ฮีบรู", "“ฮี = หนึ่งเดียว” พระเจ้าองค์เดียว"]] } },
+9: { visual: { h: "ภาพเดียวเข้าใจ: แผนที่แม่น้ำไนล์", art: "mapNile", notes: ["ไนล์ไหลจากใต้ขึ้นเหนือ ลงทะเลเมดิเตอร์เรเนียน", "แถบเขียวแคบ ๆ = พื้นที่เกษตร รอบนอกเป็นทะเลทราย", "กีซาอยู่ใกล้สามเหลี่ยมปากแม่น้ำ"] },
+  visual2: { h: "ภาพเดียวเข้าใจ: วงจร 3 ฤดูของไนล์", art: "nileCycle", notes: ["น้ำท่วม → เพาะปลูก → เก็บเกี่ยว", "จากการสังเกตฤดูกาล → ปฏิทิน 365 วัน", "น้ำท่วมลบเขตที่ดิน → ต้องรังวัดใหม่ → เรขาคณิต"] },
+  deep: { h: "รู้ลึกขึ้น: สังคมและความเชื่ออียิปต์", pts: [["👑", "ฟาโรห์", "ถือเป็นเทพเจ้าบนโลก เป็นเจ้าของที่ดินทั้งหมด"], ["⚖️", "การชั่งหัวใจ", "เชื่อว่าหลังตาย หัวใจจะถูกชั่งกับขนนกแห่งความจริง ถ้าหัวใจเบาจึงได้ไปโลกหน้า"], ["⚱️", "การทำมัมมี่", "นำอวัยวะภายในออก ใช้เกลือเนตรอนทำให้แห้ง พันผ้าลินิน ใช้เวลาราว 70 วัน"], ["🔺", "ปิรามิดคูฟู", "สูงราว 146 เมตรเมื่อสร้างเสร็จ เป็นสิ่งก่อสร้างที่สูงที่สุดในโลกนานหลายพันปี"]], art: "egyptSociety" },
+  memo: { h: "เทคนิคจำ", items: [["ของขวัญจากไนล์", "“ท่วม–ปลูก–เกี่ยว” วนทุกปี"], ["มรดก 5 อย่าง", "“ปฏิทิน ปาปิรุส ปิรามิด ภาพอักษร แพทย์” (5 ป.)"], ["ไฮโรกลิฟิก", "อักษร “ภาพ” · ถอดได้ด้วยศิลาโรเซตตา"]] } },
+10: { visual: { h: "ภาพเดียวเข้าใจ: มรดกกรีก 8 ด้าน", art: "greekLegacy", notes: ["ให้นักเรียนหามรดกที่เห็นในโรงเรียน/ชีวิตประจำวัน", "อาคารราชการไทยหลายแห่งใช้เสาแบบกรีก", "คำว่า democracy มาจาก demos (ประชาชน) + kratos (อำนาจ)"] },
+  visual2: { h: "ภาพเดียวเข้าใจ: เสา 3 แบบ", art: "columns3", notes: ["ดอริก = เรียบ หนัก", "ไอโอนิก = หัวเสาม้วนเหมือนเปลือกหอย", "คอรินเทียน = ใบไม้ประดับ หรูที่สุด"] },
+  deep: { h: "รู้ลึกขึ้น: ปราชญ์กรีก 3 คนที่ต้องรู้", pts: [["❓", "โสเครตีส", "สอนด้วยการตั้งคำถามต่อเนื่องเพื่อหาความจริง (วิธีแบบโสเครตีส)"], ["📖", "เพลโต", "ศิษย์โสเครตีส เขียนหนังสือ “อุตมรัฐ” ตั้งสถาบันอะคาเดมี"], ["🔬", "อริสโตเติล", "ศิษย์เพลโต ศึกษาหลายศาสตร์ตั้งแต่ตรรกะถึงชีววิทยา เป็นอาจารย์ของอเล็กซานเดอร์มหาราช"], ["🏟️", "โอลิมปิกโบราณ", "จัดทุก 4 ปีที่โอลิมเปีย ช่วงแข่งขันมีการพักรบระหว่างนครรัฐ ผู้ชนะได้มงกุฎใบมะกอก"]] },
+  memo: { h: "เทคนิคจำ", items: [["ปราชญ์ 3 รุ่น", "“โส → เพล → อริ” อาจารย์สอนศิษย์ต่อกันเป็นทอด"], ["เสา 3 แบบ", "“ดอ–ไอ–คอ” เรียบ → ม้วน → ใบไม้"], ["เอเธนส์–สปาร์ตา", "เอเธนส์ = สมอง 🧠 · สปาร์ตา = กล้าม 💪"]] } },
+11: { visual: { h: "ภาพเดียวเข้าใจ: เส้นทางของโรม", art: "romeSteps", notes: ["4 ช่วง: ราชอาณาจักร สาธารณรัฐ จักรวรรดิ ล่มสลาย", "ค.ศ. 476 = เส้นแบ่งสมัยโบราณ/สมัยกลาง", "ตะวันออก (ไบแซนไทน์) อยู่ต่อถึง ค.ศ. 1453"] },
+  visual2: { h: "ภาพเดียวเข้าใจ: การปกครองแบบสาธารณรัฐ", art: "romeGov", notes: ["กงสุล 2 คน วาระ 1 ปี = ป้องกันเผด็จการ", "ซีเนต = ขุนนาง · สภาราษฎร = สามัญชน", "แนวคิดถ่วงดุลอำนาจส่งต่อถึงการเมืองปัจจุบัน"] },
+  deep: { h: "รู้ลึกขึ้น: ชีวิตในกรุงโรม", pts: [["🏟️", "โคลอสเซียม", "จุคนดูได้หลายหมื่นคน ชมการต่อสู้ของกลาดิเอเตอร์"], ["🛁", "โรงอาบน้ำสาธารณะ", "เป็นทั้งที่อาบน้ำ ออกกำลังกาย และพบปะสังสรรค์"], ["🍞", "ขนมปังและละครสัตว์", "ผู้ปกครองแจกอาหารและจัดความบันเทิงเพื่อเอาใจประชาชน"], ["📢", "จูเลียส ซีซาร์", "นายพลผู้มีอำนาจ ถูกลอบสังหาร 44 ปีก่อน ค.ศ. ทำให้สาธารณรัฐสั่นคลอนจนเป็นจักรวรรดิ"]] },
+  memo: { h: "เทคนิคจำ", items: [["ลำดับปี", "753 → 509 → 27 → 476 (ตั้ง → สาธารณรัฐ → จักรวรรดิ → ล่ม)"], ["มรดก", "“กฎ–ถนน–ท่อ–โค้ง–ละติน–ปฏิทิน–คริสต์”"], ["ตัวเลขโรมัน", "I V X L C D M = 1 5 10 50 100 500 1000"]] } },
+12: { visual: { h: "ภาพเดียวเข้าใจ: ราชวงศ์จีนยุคโบราณ", art: "chinaDyn", notes: ["เรียงจากเก่า → ใหม่", "แต่ละราชวงศ์มีผลงานเด่นต่างกัน", "การเปลี่ยนราชวงศ์อธิบายด้วยอาณัติแห่งสวรรค์"] },
+  visual2: { h: "ภาพเดียวเข้าใจ: 4 สิ่งประดิษฐ์เปลี่ยนโลก", art: "inventions", notes: ["กระดาษ + การพิมพ์ = ความรู้แพร่เร็ว", "ดินปืน = เปลี่ยนการสงคราม", "เข็มทิศ = นำไปสู่การสำรวจทางทะเล"] },
+  deep: { h: "รู้ลึกขึ้น: แนวคิดที่ครองใจคนจีน", pts: [["👨‍🏫", "ขงจื๊อ", "เน้นความกตัญญู ความสัมพันธ์ 5 คู่ (ผู้ปกครอง–ผู้ใต้ปกครอง พ่อ–ลูก สามี–ภรรยา พี่–น้อง เพื่อน–เพื่อน)"], ["☯️", "เต๋า (เล่าจื๊อ)", "ใช้ชีวิตเรียบง่ายตามธรรมชาติ สมดุลหยิน–หยาง"], ["📜", "นิตินิยม", "ใช้กฎหมายเข้มงวดควบคุมคน ราชวงศ์ฉินนำมาใช้"], ["🌤️", "อาณัติแห่งสวรรค์", "ฮ่องเต้ปกครองเพราะสวรรค์อนุญาต ถ้าปกครองไม่ดี เกิดภัยพิบัติ สวรรค์จะเปลี่ยนผู้ปกครอง"]] },
+  memo: { h: "เทคนิคจำ", items: [["ลำดับราชวงศ์", "ท่องเป็นจังหวะ “ชาง–โจว–ฉิน–ฮั่น” แล้วต่อ “สุย–ถัง”"], ["4 สิ่งประดิษฐ์", "“กระ–พิม–ดิน–ทิศ”"], ["ฮวงโห", "แม่น้ำเหลือง = ดินเหลืองอุดม + ท่วมหนัก"]] } },
+13: { visual: { h: "ภาพเดียวเข้าใจ: ผังเมืองโมเฮนโจดาโร", art: "indusCity", notes: ["ถนนตัดเป็นตาราง = มีการวางแผนเมือง", "ท่อระบายน้ำ = ก้าวหน้ากว่าหลายเมืองในยุคนั้น", "บ่ออาบน้ำใหญ่ อาจใช้ในพิธีกรรม"] },
+  visual2: { h: "ภาพเดียวเข้าใจ: ระบบวรรณะ", art: "varna", notes: ["4 วรรณะ แบ่งตามกำเนิด", "เปลี่ยนวรรณะไม่ได้ในระบบเดิม", "พระพุทธศาสนาเน้นการกระทำ ไม่ใช่กำเนิด"] },
+  deep: { h: "รู้ลึกขึ้น: อินเดียกับดินแดนไทย", pts: [["🙏", "พระพุทธศาสนา", "เข้ามาในสุวรรณภูมิผ่านสมณทูตสมัยพระเจ้าอโศก และผ่านการค้าทางทะเล"], ["🐘", "พราหมณ์–ฮินดู", "พิธีโล้ชิงช้า พระราชพิธีบรมราชาภิเษก รูปพระพิฆเนศ"], ["📚", "รามายณะ → รามเกียรติ์", "ไทยรับมาเป็นวรรณคดีและการแสดงโขน"], ["🗣️", "ภาษาบาลี–สันสกฤต", "คำไทยจำนวนมาก เช่น ศาสนา ธรรมชาติ วิทยาศาสตร์ ราชาศัพท์"]] },
+  memo: { h: "เทคนิคจำ", items: [["4 วรรณะ", "บนลงล่าง “พราหมณ์–กษัตริย์–แพศย์–ศูทร” = สวด–ปกครอง–ค้าขาย–แรงงาน"], ["สินธุ", "“เมืองตาราง ท่อน้ำ บ่ออาบ”"], ["มรดกต่อไทย", "“พุทธ พราหมณ์ ราม บาลี”"]] } },
+14: { visual: { h: "ภาพเดียวเข้าใจ: แผนที่เส้นทางสายไหม", art: "mapSilk", notes: ["เส้นน้ำตาล = ทางบก (คาราวานอูฐ)", "เส้นน้ำเงิน = ทางทะเล (ลมมรสุม)", "เมืองสำคัญ: ฉางอาน ซามาร์คันด์ เปอร์เซีย โรม"] },
+  visual2: { h: "ภาพเดียวเข้าใจ: อะไรเดินทางไปมา", art: "exchange", notes: ["ไม่ได้มีแค่สินค้า แต่มีความคิดและศาสนาด้วย", "ศิลปะคันธาระ = หลักฐานการผสมผสาน", "โรคระบาดก็เดินทางตามเส้นทางการค้า"] },
+  deep: { h: "รู้ลึกขึ้น: บุคคลบนเส้นทางสายไหม", pts: [["🧭", "จางเชียน", "ทูตสมัยราชวงศ์ฮั่น เดินทางไปเอเชียกลาง ถือเป็นผู้บุกเบิกเส้นทางสายไหม"], ["📿", "พระถังซัมจั๋ง (เสวียนจั้ง)", "พระจีนสมัยราชวงศ์ถัง เดินทางไปอินเดียเพื่อนำพระไตรปิฎกกลับจีน"], ["🐎", "อเล็กซานเดอร์มหาราช", "นำวัฒนธรรมกรีกไปถึงเอเชียกลางและอินเดีย"], ["⛵", "พ่อค้าอาหรับ–อินเดีย", "เดินเรือตามลมมรสุม นำศาสนาและวัฒนธรรมมาสู่เอเชียตะวันออกเฉียงใต้"]] },
+  memo: { h: "เทคนิคจำ", items: [["3 ช่องทาง", "“ทัพ–บก–เรือ” (อเล็กซานเดอร์ · สายไหม · ทะเล)"], ["4 สิ่งที่ติดมา", "“ของ–ศาสนา–ความรู้–ศิลปะ” (+ โรค)"], ["คันธาระ", "“กรีก + พุทธ = พระพุทธรูปหน้าฝรั่ง”"]] } },
+};
+
+</script><script>
+/* เนื้อหาการสอน 14 คาบ ประวัติศาสตร์สากล ส33103 ม.6 (อ้างอิงหนังสือเรียน อจท.) */
+window.COURSE = {
+  title: "ประวัติศาสตร์สากล ส33103",
+  teacher: "ครูญาโนทัย คงคาทิพย์",
+  dept: "กลุ่มสาระการเรียนรู้สังคมศึกษา ศาสนาและวัฒนธรรม",
+  school: "โรงเรียนองครักษ์",
+  term: "ภาคเรียนที่ 1 · ชั้นมัธยมศึกษาปีที่ 6",
+  units: [
+    { no: 1, title: "เวลาและยุคสมัยทางประวัติศาสตร์สากล", ind: "ส 4.1 ม.4–6/1", art: "hourglass", c: "#1f3a5f", periods: [1, 2, 3] },
+    { no: 2, title: "การสร้างองค์ความรู้ใหม่ทางประวัติศาสตร์สากล", ind: "ส 4.1 ม.4–6/2", art: "magnifier", c: "#3b2266", periods: [4, 5, 6] },
+    { no: 3, title: "อารยธรรมของโลกยุคโบราณ", ind: "ส 4.2 ม.4–6/1", art: "pyramid", c: "#8a4b14", periods: [7, 8, 9, 10, 11, 12, 13, 14] },
+  ],
+};
+
+window.PERIODS = [
+/* ===================== คาบ 1 ===================== */
+{ no: 1, unit: 1, title: "เวลา ศตวรรษ และการลำดับเหตุการณ์", theme: { a: "#1f3a5f", b: "#e0b04a", bg: "#fdf6e3", art: "hourglass" }, game: "เรียงเวลาให้ทัน (Timeline Rush)",
+  obj: ["อธิบายความสำคัญของเวลาต่อการศึกษาประวัติศาสตร์ได้", "บอกได้ว่าปีหนึ่ง ๆ อยู่ในศตวรรษใด", "ลำดับเหตุการณ์ที่เกิดก่อน ค.ศ. และหลัง ค.ศ. ได้ถูกต้อง"],
+  slides: [
+    { k: "hook", h: "ถ้าหนังสือประวัติศาสตร์ไม่มี “ปี” เลยสักปี…", q: "เราจะรู้ได้อย่างไรว่าอะไรเกิดก่อน อะไรเป็นเหตุ อะไรเป็นผล?", art: "hourglass", note: "ให้คุยกับเพื่อนข้าง ๆ 1 นาที แล้วสุ่มเลขที่ 2–3 คนตอบ" },
+    { k: "content", h: "ทำไมเวลาจึงสำคัญต่อประวัติศาสตร์", lead: "ประวัติศาสตร์ = การศึกษาความเปลี่ยนแปลงของมนุษย์ผ่านกาลเวลา", pts: [
+      ["🧭", "จัดลำดับเหตุการณ์", "รู้ว่าอะไรเกิดก่อน–หลัง เห็นความต่อเนื่องและความเปลี่ยนแปลง"],
+      ["🔗", "อธิบายเหตุและผล", "เหตุต้องเกิดก่อนผลเสมอ ถ้าเรียงผิด การอธิบายก็ผิด"],
+      ["🌏", "เปรียบเทียบข้ามพื้นที่", "ช่วงที่โรมันรุ่งเรือง จีนอยู่ในราชวงศ์ฮั่น เส้นทางสายไหมเชื่อมทั้งสองฝั่ง"],
+      ["⚖️", "เข้าใจบริบท", "มองคนในอดีตตามเงื่อนไขของยุคนั้น ไม่ใช้มาตรฐานวันนี้ตัดสินอย่างเดียว"]], art: "hourglass" },
+    { k: "cards", h: "หน่วยนับเวลาที่ต้องรู้", cards: [["🔟", "ทศวรรษ", "10 ปี เช่น ทศวรรษ 1960 = ค.ศ. 1960–1969"], ["💯", "ศตวรรษ", "100 ปี เช่น คริสต์ศตวรรษที่ 21 = ค.ศ. 2001–2100"], ["🏛️", "สหัสวรรษ", "1,000 ปี เช่น สหัสวรรษที่ 3 เริ่ม ค.ศ. 2001"]],
+      tip: "สูตรลัด: ศตวรรษ = ปี ÷ 100 แล้ว “ปัดขึ้น” → ค.ศ. 1453 ÷ 100 = 14.53 → ศตวรรษที่ 15 · พ.ศ. 2570 → พุทธศตวรรษที่ 26" },
+    { k: "content", h: "ก่อนคริสต์ศักราช นับ “ถอยหลัง”", lead: "ยิ่งตัวเลขมาก ยิ่งเก่า", pts: [
+      ["⬅️", "ก่อน ค.ศ.", "776 ปีก่อน ค.ศ. (โอลิมปิกครั้งแรก) เก่ากว่า 221 ปีก่อน ค.ศ. (จิ๋นซีรวมจีน)"],
+      ["0️⃣", "ไม่มีปี ค.ศ. 0", "ต่อจาก 1 ปีก่อน ค.ศ. คือ ค.ศ. 1 ทันที"],
+      ["🏷️", "สัญลักษณ์ที่พบบ่อย", "BC / BCE = ก่อน ค.ศ. · AD / CE = ค.ศ."]],
+      timeline: [["776 ปีก่อน ค.ศ.", "โอลิมปิกครั้งแรก"], ["221 ปีก่อน ค.ศ.", "จิ๋นซีรวมจีน"], ["ค.ศ. 1", ""], ["ค.ศ. 476", "โรมันตะวันตกล่ม"], ["ค.ศ. 1453", "เสียคอนสแตนติโนเปิล"]] },
+    { k: "quick", h: "ซ้อมมือ: ศตวรรษที่เท่าไร?", qs: [["ค.ศ. 1945", "ศตวรรษที่ 20"], ["ค.ศ. 2001", "ศตวรรษที่ 21"], ["ค.ศ. 1800", "ศตวรรษที่ 18 (1701–1800)"], ["พ.ศ. 2475", "พุทธศตวรรษที่ 25"], ["ค.ศ. 476", "ศตวรรษที่ 5"]] },
+    { k: "game", game: "timeline", h: "🎮 เกม: เรียงเวลาให้ทัน (Timeline Rush)", how: ["ครูกด “แจกการ์ด” แล้วสุ่มเลขที่ออกมาถือการ์ดคนละใบ", "เพื่อนทั้งห้องช่วยสั่งให้ยืนเรียงจาก “เก่า → ใหม่” ภายใน 60 วินาที", "กด “เฉลย” ถ้าเรียงถูกทุกใบ ทั้งห้องได้ 1 ดาว · เล่น 3 รอบ เพิ่มการ์ดทีละรอบ (4 → 6 → 8)"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ประวัติศาสตร์คือความเปลี่ยนแปลงผ่านเวลา", "ศตวรรษ = ปี ÷ 100 ปัดขึ้น", "ก่อน ค.ศ. นับถอยหลัง ไม่มีปี ค.ศ. 0"], qs: ["ค.ศ. 1782 อยู่ในคริสต์ศตวรรษที่เท่าไร", "ทำไมการเรียงลำดับเวลาผิดจึงทำให้อธิบายเหตุผลผิด", "ยกตัวอย่างเหตุการณ์ 1 เรื่องที่เกิดในพุทธศตวรรษที่ 26"] },
+  ] },
+/* ===================== คาบ 2 ===================== */
+{ no: 2, unit: 1, title: "ศักราชและการเทียบศักราช", theme: { a: "#0f6c74", b: "#f2a541", bg: "#effaf8", art: "calendar" }, game: "Escape Room ถอดรหัสศักราช",
+  obj: ["อธิบายที่มาของศักราช ค.ศ. พ.ศ. ฮ.ศ. ม.ศ. จ.ศ. ร.ศ. ได้", "เทียบศักราชได้ถูกต้อง", "นำการเทียบศักราชไปใช้อ่านหลักฐานไทยและสากลได้"],
+  slides: [
+    { k: "hook", h: "วันนี้คือปีอะไร?", q: "ปฏิทินไทยบอก พ.ศ. 2570 · ปฏิทินสากลบอก ค.ศ. 2027 · ปฏิทินอิสลามบอก ฮ.ศ. 1448–1449 แล้วอันไหน “ถูก”?", art: "calendar", note: "เฉลย: ถูกทุกอัน! แค่เริ่มนับจากเหตุการณ์ต่างกัน" },
+    { k: "cards", h: "ศักราชสากลที่ใช้กันมาก", cards: [
+      ["✝️", "คริสต์ศักราช (ค.ศ.)", "นับจากปีที่เชื่อว่าพระเยซูประสูติ ใช้เป็นศักราชสากล"],
+      ["☸️", "พุทธศักราช (พ.ศ.)", "นับจากพระพุทธเจ้าปรินิพพาน · ไทยนับ พ.ศ. 1 เมื่อครบ 1 ปี จึงต่างจากศรีลังกา–เมียนมา 1 ปี"],
+      ["☪️", "ฮิจเราะห์ศักราช (ฮ.ศ.)", "นับจากท่านนบีมุฮัมมัดอพยพจากมักกะฮ์ไปมะดีนะฮ์ ค.ศ. 622 · ใช้จันทรคติ ปีละราว 354 วัน"]] },
+    { k: "cards", h: "ศักราชที่พบในหลักฐานไทย", cards: [
+      ["🪨", "มหาศักราช (ม.ศ.)", "เริ่มในอินเดีย ราว ค.ศ. 78 · พบในจารึกสมัยสุโขทัย"],
+      ["📜", "จุลศักราช (จ.ศ.)", "เริ่มในพม่า · พบในเอกสารอยุธยา–ต้นรัตนโกสินทร์"],
+      ["👑", "รัตนโกสินทรศก (ร.ศ.)", "รัชกาลที่ 5 ทรงตั้ง · ร.ศ. 1 = พ.ศ. 2325 ปีสถาปนากรุงเทพฯ"]] },
+    { k: "table", h: "สูตรเทียบศักราช (แปลงเป็น พ.ศ. ก่อนเสมอ)", head: ["จาก", "เป็น พ.ศ.", "ตัวอย่าง"], rows: [
+      ["ค.ศ.", "+ 543", "ค.ศ. 2027 → พ.ศ. 2570"], ["ม.ศ.", "+ 621", "ม.ศ. 1214 → พ.ศ. 1835"], ["จ.ศ.", "+ 1181", "จ.ศ. 1238 → พ.ศ. 2419"],
+      ["ร.ศ.", "+ 2324", "ร.ศ. 112 → พ.ศ. 2436"], ["ฮ.ศ.", "+ 1122*", "ฮ.ศ. 1448 → พ.ศ. 2570"]],
+      tip: "* ฮ.ศ. เป็นจันทรคติ ผลต่างลดลงเรื่อย ๆ ตามปี ใช้ +1122 ตามหนังสือเรียนสำหรับช่วงปัจจุบัน" },
+    { k: "quick", h: "ซ้อมเทียบศักราช", qs: [["ค.ศ. 1782 = พ.ศ. ?", "พ.ศ. 2325"], ["พ.ศ. 2475 = ค.ศ. ?", "ค.ศ. 1932"], ["ร.ศ. 130 = พ.ศ. ?", "พ.ศ. 2454"], ["จ.ศ. 1181 = พ.ศ. ?", "พ.ศ. 2362"]] },
+    { k: "game", game: "escape", h: "🎮 เกม: Escape Room ถอดรหัสศักราช", how: ["แบ่งกลุ่ม (ใช้ปุ่ม 👥) แต่ละกลุ่มแก้ด่านพร้อมกัน", "ด่านไหนคิดได้ ให้ตัวแทนยกมือบอกคำตอบ ครูพิมพ์ลงช่อง ถ้าถูกจะได้ตัวอักษรรหัส", "กลุ่มแรกที่บอกรหัสลับ 4 ตัวครบได้ 3 คะแนน กลุ่มที่ 2 ได้ 2 คะแนน"],
+      data: [["ด่าน 1 🔒 ค.ศ. 2027 ตรงกับ พ.ศ. ใด", "2570", "R"], ["ด่าน 2 🔒 วิกฤตการณ์ ร.ศ. 112 ตรงกับ พ.ศ. ใด", "2436", "O"], ["ด่าน 3 🔒 จ.ศ. 1238 ตรงกับ พ.ศ. ใด", "2419", "M"], ["ด่าน 4 🔒 ค.ศ. 1453 อยู่ในคริสต์ศตวรรษที่เท่าไร", "15", "E"]] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ทุกศักราชถูกต้อง แต่เริ่มนับต่างกัน", "แปลงเป็น พ.ศ. ก่อน แล้วค่อยแปลงต่อ", "ร.ศ. +2324 · จ.ศ. +1181 · ม.ศ. +621 · ค.ศ. +543"], qs: ["พ.ศ. ที่เธอเกิดตรงกับ ค.ศ. ใด", "ทำไมนักประวัติศาสตร์ไทยต้องเทียบศักราชได้", "ร.ศ. 120 ตรงกับ ค.ศ. ใด"] },
+  ] },
+/* ===================== คาบ 3 ===================== */
+{ no: 3, unit: 1, title: "การแบ่งยุคสมัยทางประวัติศาสตร์", theme: { a: "#6b4423", b: "#e3bd80", bg: "#faf3e7", art: "layers" }, game: "สี่มุมข้ามเวลา (Four Corners)",
+  obj: ["อธิบายเกณฑ์การแบ่งสมัยก่อนประวัติศาสตร์และสมัยประวัติศาสตร์ได้", "จำแนกยุคหิน–ยุคโลหะจากหลักฐานได้", "เปรียบเทียบการแบ่งยุคสมัยของโลกตะวันตกและโลกตะวันออกได้"],
+  slides: [
+    { k: "hook", h: "ขุดเจอสิ่งนี้ใต้ดิน…", q: "ขวานหินผิวเรียบ + หม้อดินเผา + เมล็ดข้าวไหม้ บอกอะไรเราเกี่ยวกับคนกลุ่มนี้ได้บ้าง ทั้งที่เขาไม่ได้เขียนอะไรไว้เลย?", art: "layers", note: "เฉลย: ยุคหินใหม่ เพาะปลูกได้ ตั้งถิ่นฐานถาวร" },
+    { k: "content", h: "เกณฑ์หลัก: การมีตัวอักษร", pts: [
+      ["🦴", "สมัยก่อนประวัติศาสตร์", "ยังไม่มีตัวอักษร ศึกษาจากหลักฐานทางโบราณคดี เช่น เครื่องมือ โครงกระดูก ภาพเขียนสี"],
+      ["✍️", "สมัยประวัติศาสตร์", "มีตัวอักษรบันทึก เริ่มในเมโสโปเตเมียราว 3,500 ปีก่อน ค.ศ. เมื่อชาวสุเมเรียนประดิษฐ์อักษรคูนิฟอร์ม"],
+      ["🌏", "แต่ละภูมิภาคเริ่มไม่พร้อมกัน", "ดินแดนไทยเข้าสู่สมัยประวัติศาสตร์ช้ากว่าเมโสโปเตเมียหลายพันปี"]], art: "tablet" },
+    { k: "steps", h: "สมัยก่อนประวัติศาสตร์ แบ่งตามวัสดุที่ทำเครื่องมือ", steps: [
+      ["🪨 ยุคหินเก่า", "เครื่องมือหินกะเทาะหยาบ ล่าสัตว์ เก็บของป่า เร่ร่อน อยู่ในถ้ำ ใช้ไฟ วาดภาพผนังถ้ำ"],
+      ["🔪 ยุคหินกลาง", "เครื่องมือหินกะเทาะประณีตขึ้น เริ่มอยู่เป็นหลักแหล่งมากขึ้น"],
+      ["🌾 ยุคหินใหม่", "เครื่องมือหินขัด เพาะปลูก เลี้ยงสัตว์ ตั้งถิ่นฐานถาวร ทำเครื่องปั้นดินเผา (การปฏิวัติเกษตรกรรม)"],
+      ["🔔 ยุคสำริด", "ทองแดงผสมดีบุก เครื่องมือ อาวุธ เครื่องประดับ ชุมชนขยายใหญ่ เกิดการค้า"],
+      ["⚔️ ยุคเหล็ก", "เครื่องมือแข็งแรงกว่า ทำการเกษตรและสงครามได้มีประสิทธิภาพขึ้น"]] },
+    { k: "table", h: "สมัยประวัติศาสตร์ของโลกตะวันตก", head: ["สมัย", "ช่วงเวลา", "เหตุการณ์ที่ใช้แบ่ง"], rows: [
+      ["🏛️ สมัยโบราณ", "ราว 3,500 ปีก่อน ค.ศ. – ค.ศ. 476", "เริ่มมีตัวอักษร → จักรวรรดิโรมันตะวันตกล่มสลาย"],
+      ["🏰 สมัยกลาง", "ค.ศ. 476 – 1453", "ระบบฟิวดัล คริสตจักร → ออตโตมันยึดคอนสแตนติโนเปิล"],
+      ["⛵ สมัยใหม่", "ค.ศ. 1453 – 1945", "ฟื้นฟูศิลปวิทยา สำรวจทางทะเล ปฏิวัติ → สงครามโลกครั้งที่ 2 สิ้นสุด"],
+      ["🛰️ สมัยร่วมสมัย", "ค.ศ. 1945 – ปัจจุบัน", "สงครามเย็น โลกาภิวัตน์ ยุคดิจิทัล"]] },
+    { k: "cards", h: "โลกตะวันออกแบ่งยุคต่างไปอย่างไร", cards: [
+      ["🐉", "จีน", "แบ่งตาม “ราชวงศ์” เช่น ชาง โจว ฉิน ฮั่น ถัง ซ่ง หยวน หมิง ชิง จนเป็นสาธารณรัฐ ค.ศ. 1912"],
+      ["🪷", "อินเดีย", "สมัยโบราณ (อารยธรรมสินธุ–ก่อนมุสลิม) · สมัยกลาง (มุสลิมมีอำนาจ ถึงจักรวรรดิโมกุล) · สมัยใหม่ (อังกฤษปกครอง ถึงเอกราช ค.ศ. 1947)"],
+      ["🇹🇭", "ไทย", "นิยมแบ่งตามราชธานี: สุโขทัย อยุธยา ธนบุรี รัตนโกสินทร์"]], tip: "🤔 ชวนคิด: ทำไมจึงใช้การแบ่งแบบยุโรปกับจีนหรือไทยตรง ๆ ไม่ได้" },
+    { k: "game", game: "corners", h: "🎮 เกม: สี่มุมข้ามเวลา (Four Corners)", how: ["ครูติดป้าย 4 มุมห้อง: โบราณ · กลาง · ใหม่ · ร่วมสมัย (หรือให้ชูนิ้ว 1–4 ถ้าไม่สะดวกเดิน)", "ครูเปิดการ์ดเหตุการณ์ นักเรียนเดินไปยืนมุมที่คิดว่าใช่ภายใน 10 วินาที", "กด “เฉลย” แล้วสุ่มเลขที่คนที่ยืนถูกมุมอธิบายเหตุผล ได้ 1 คะแนนต่อคน"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ก่อน/หลังประวัติศาสตร์ แบ่งด้วยการมีตัวอักษร", "หินเก่า → หินกลาง → หินใหม่ → สำริด → เหล็ก", "ตะวันตก: โบราณ (476) กลาง (1453) ใหม่ (1945) ร่วมสมัย"], qs: ["ทำไม ค.ศ. 476 และ ค.ศ. 1453 จึงถูกใช้เป็นเส้นแบ่งยุค", "ยุคหินใหม่สำคัญต่อการเกิดอารยธรรมอย่างไร", "จีนแบ่งยุคสมัยด้วยเกณฑ์ใด"] },
+  ] },
+/* ===================== คาบ 4 ===================== */
+{ no: 4, unit: 2, title: "วิธีการทางประวัติศาสตร์ 5 ขั้น", theme: { a: "#3b2266", b: "#c9a227", bg: "#f5f0fb", art: "magnifier" }, game: "แฟ้มคดีนักสืบ: ศิลาโรเซตตา",
+  obj: ["อธิบายความหมาย ความสำคัญ และประโยชน์ของวิธีการทางประวัติศาสตร์ได้", "ลำดับและอธิบาย 5 ขั้นตอนได้", "ใช้ 5 ขั้นวิเคราะห์กรณีศึกษาได้"],
+  slides: [
+    { k: "hook", h: "สองเรื่องเล่า หนึ่งเหตุการณ์", q: "เพื่อน A: “ห้องเราแพ้กีฬาสีเพราะกรรมการลำเอียง” · เพื่อน B: “ห้องเราแพ้เพราะซ้อมน้อย” · ถ้าเธอเป็นนักประวัติศาสตร์ จะหาความจริงอย่างไร?", art: "magnifier", note: "ให้ตอบ: ต้องหาหลักฐานอะไรบ้าง · สุ่มเลขที่ 3 คน" },
+    { k: "content", h: "วิธีการทางประวัติศาสตร์ คืออะไร", lead: "กระบวนการสืบค้นอดีตอย่างเป็นระบบจากหลักฐาน เพื่อให้ได้ข้อเท็จจริงที่ใกล้เคียงความจริงที่สุด", pts: [
+      ["✅", "ความสำคัญ", "ทำให้ความรู้ทางประวัติศาสตร์น่าเชื่อถือ ตรวจสอบได้ และสร้างความรู้ใหม่ได้"],
+      ["🧠", "ประโยชน์", "ฝึกคิดอย่างมีเหตุผล ไม่เชื่อง่าย แยกข้อเท็จจริงกับความคิดเห็น"],
+      ["📱", "ใช้ในชีวิตจริง", "ตรวจข่าว คลิป และโพสต์ในโซเชียลก่อนเชื่อหรือแชร์"]], art: "scroll", tip: "ประวัติศาสตร์ “เปลี่ยนได้” เพราะเราพบหลักฐานใหม่หรือตีความได้ดีขึ้น ไม่ใช่เพราะอดีตเปลี่ยน" },
+    { k: "steps", h: "5 ขั้นตอนของนักสืบประวัติศาสตร์", num: true, steps: [
+      ["กำหนดหัวข้อ/ประเด็น", "ตั้งคำถามให้ชัด เช่น ทำไม…? อย่างไร…? ใครได้ประโยชน์?"],
+      ["รวบรวมหลักฐาน", "หาทั้งชั้นต้นและชั้นรอง ทั้งลายลักษณ์อักษรและไม่เป็นลายลักษณ์อักษร"],
+      ["วิพากษ์หลักฐาน", "ภายนอก: ของแท้ไหม ใครทำ เมื่อไร · ภายใน: เนื้อหาเชื่อได้แค่ไหน มีอคติไหม"],
+      ["ตีความหลักฐาน", "หาความหมายที่ผู้บันทึกต้องการสื่อ โดยดูบริบทของยุคนั้น"],
+      ["วิเคราะห์ สังเคราะห์ นำเสนอ", "เชื่อมโยงเป็นเหตุและผล สรุปเป็นความรู้ใหม่ นำเสนออย่างเป็นระบบพร้อมอ้างอิง"]] },
+    { k: "content", h: "กรณีศึกษา: ศิลาโรเซตตา", pts: [
+      ["🪨", "คืออะไร", "แผ่นศิลาจารึกสมัยราชวงศ์ปโตเลมี (196 ปีก่อน ค.ศ.) ข้อความเดียวกันเขียน 3 แบบ: ไฮโรกลิฟิก เดโมติก และกรีกโบราณ"],
+      ["⛏️", "พบเมื่อไร", "ค.ศ. 1799 ทหารฝรั่งเศสสมัยนโปเลียนพบใกล้เมืองโรเซตตา (รอชีด) ในอียิปต์ ปัจจุบันอยู่ที่บริติชมิวเซียม"],
+      ["🔑", "ทำไมสำคัญ", "นักวิชาการอ่านภาษากรีกออก จึงใช้เทียบถอดรหัสอักษรอียิปต์ได้ ช็องปอลียงประกาศความสำเร็จ ค.ศ. 1822"]], art: "rosetta" },
+    { k: "game", game: "casefile", h: "🎮 เกม: แฟ้มคดีนักสืบ", how: ["แบ่งกลุ่ม ครูเปิดแฟ้มทีละแฟ้ม (แตะที่แฟ้ม)", "แต่ละกลุ่มเขียนบนกระดาษ/ชูนิ้ว 1–5 ว่าแฟ้มนี้คือขั้นที่เท่าไร", "กด “เฉลยขั้น” กลุ่มที่ตอบถูกได้ 1 คะแนน · แฟ้มสุดท้ายสุ่มคนอธิบายเหตุผล ได้คะแนนพิเศษ"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ประเด็น → หลักฐาน → วิพากษ์ → ตีความ → วิเคราะห์/นำเสนอ", "วิพากษ์ภายนอก = ความแท้ · ภายใน = ความน่าเชื่อ", "ศิลาโรเซตตา = กุญแจไขอักษรอียิปต์"], qs: ["ถ้าจะศึกษาประวัติโรงเรียนองครักษ์ จะใช้ 5 ขั้นอย่างไร", "ขั้นใดสำคัญที่สุดในความเห็นของเธอ เพราะอะไร", "การวิพากษ์ภายนอกกับภายในต่างกันอย่างไร"] },
+  ] },
+/* ===================== คาบ 5 ===================== */
+{ no: 5, unit: 2, title: "หลักฐานทางประวัติศาสตร์สากล", theme: { a: "#7a4f28", b: "#d9a441", bg: "#fbf4ea", art: "museum" }, game: "Jeopardy ห้องเก็บหลักฐาน",
+  obj: ["จำแนกหลักฐานชั้นต้น/ชั้นรอง และลายลักษณ์อักษร/ไม่เป็นลายลักษณ์อักษรได้", "อธิบายความสำคัญของหลักฐานสำคัญของประวัติศาสตร์สากลได้"],
+  slides: [
+    { k: "hook", h: "อีก 1,000 ปีข้างหน้า…", q: "มีคนขุดเจอโทรศัพท์ของเธอ เขาจะ “รู้” อะไรเกี่ยวกับชีวิตคนยุคเราบ้าง และจะ “เข้าใจผิด” อะไรได้บ้าง?", art: "phone", note: "เชื่อมสู่: หลักฐานบอกได้บางส่วน ต้องตีความอย่างระวัง" },
+    { k: "table", h: "ประเภทของหลักฐาน", head: ["แบ่งตาม", "ประเภท", "ตัวอย่าง"], rows: [
+      ["ความใกล้ชิดเหตุการณ์", "🥇 ชั้นต้น (ปฐมภูมิ): ผู้อยู่ในเหตุการณ์/ยุคนั้นสร้างหรือบันทึก", "ประมวลกฎหมายฮัมมูราบี กระดูกเสี่ยงทาย บันทึกของมาร์โค โปโล"],
+      ["", "🥈 ชั้นรอง (ทุติยภูมิ): เขียนภายหลังโดยอาศัยหลักฐานชั้นต้น", "หนังสือเรียน บทความวิชาการ สารคดี"],
+      ["ลักษณะ", "📜 ลายลักษณ์อักษร", "จารึก พงศาวดาร จดหมายเหตุ คัมภีร์"],
+      ["", "🏺 ไม่เป็นลายลักษณ์อักษร", "โบราณสถาน โบราณวัตถุ ภาพเขียน โครงกระดูก"]] },
+    { k: "cards", h: "หลักฐานดังที่ควรรู้จัก", cards: [
+      ["⚖️", "ประมวลกฎหมายฮัมมูราบี", "แท่งหินจารึกกฎหมายของบาบิโลน สะท้อนสังคมและชนชั้น"],
+      ["🦴", "กระดูกเสี่ยงทาย", "ราชวงศ์ชาง จารึกคำถาม–คำทำนาย อักษรจีนยุคแรก"],
+      ["📜", "ม้วนคัมภีร์ทะเลเดดซี", "พบ ค.ศ. 1947 ในถ้ำใกล้ทะเลเดดซี คัมภีร์ศาสนายูดายเก่าแก่"],
+      ["🗿", "ทหารดินเผาจิ๋นซีฮ่องเต้", "หุ่นทหารนับพันในสุสาน สะท้อนอำนาจและเทคโนโลยีราชวงศ์ฉิน"],
+      ["🐂", "ภาพเขียนถ้ำลาสโก", "ฝรั่งเศส ภาพสัตว์ยุคหินเก่า บอกวิถีล่าสัตว์"],
+      ["📘", "Domesday Book", "ค.ศ. 1086 บันทึกสำรวจที่ดินและทรัพย์สินในอังกฤษ"]] },
+    { k: "think", h: "ชั้นต้นเสมอไปไหม?", qs: ["บันทึกของแม่ทัพที่ชนะสงคราม เป็นหลักฐานชั้นต้น แต่เชื่อได้ 100% หรือไม่ เพราะอะไร", "หนังสือเรียนเป็นหลักฐานชั้นรอง แต่ทำไมเรายังเชื่อถือได้", "คลิปที่ถ่ายในเหตุการณ์จริง แต่ตัดต่อ ยังเป็นหลักฐานชั้นต้นไหม"] },
+    { k: "game", game: "jeopardy", h: "🎮 เกม: Jeopardy ห้องเก็บหลักฐาน", how: ["แบ่งกลุ่ม กลุ่มที่ 1 เลือกช่องก่อน แล้ววนตามลำดับกลุ่ม", "ตอบถูกได้คะแนนตามช่อง (100/200/300) ตอบผิด กลุ่มอื่นแย่งตอบได้", "ช่องที่มี ⭐ เป็นคำถามโบนัส คะแนน ×2"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ชั้นต้น = ร่วมสมัยกับเหตุการณ์ · ชั้นรอง = เขียนภายหลัง", "ลายลักษณ์อักษร vs ไม่เป็นลายลักษณ์อักษร", "หลักฐานทุกชิ้นต้องวิพากษ์ก่อนใช้"], qs: ["จำแนก “ปิรามิดแห่งกีซา” ตามทั้ง 2 เกณฑ์", "ยกตัวอย่างหลักฐานชั้นต้นในบ้านของเธอ 1 อย่าง", "ทำไมนักประวัติศาสตร์ต้องใช้หลักฐานหลายชิ้นประกอบกัน"] },
+  ] },
+/* ===================== คาบ 6 ===================== */
+{ no: 6, unit: 2, title: "วิพากษ์หลักฐานในยุคดิจิทัล", theme: { a: "#0e3a52", b: "#18c1d6", bg: "#eef9fc", art: "phone" }, game: "Fact or Fake? จริงหรือแต่ง",
+  obj: ["ใช้การวิพากษ์ภายนอก–ภายในกับข้อมูลออนไลน์ได้", "ตรวจสอบภาพ ข่าว คลิปด้วยเครื่องมือพื้นฐานได้", "วางแผนชิ้นงาน Fact-check Report ได้"],
+  slides: [
+    { k: "hook", h: "ภาพนี้แชร์ไปแล้ว 50,000 ครั้ง", q: "“ภาพถ่ายจริงของนักบินอวกาศเห็นกำแพงเมืองจีนจากดวงจันทร์!” เธอจะเชื่อไหม? ต้องตรวจอะไรก่อน?", art: "phone", note: "เฉลยในเกมท้ายคาบ" },
+    { k: "content", h: "วิพากษ์หลักฐาน 2 ชั้น", pts: [
+      ["🔍", "วิพากษ์ภายนอก (ความแท้)", "ใครทำ ทำเมื่อไร ที่ไหน ต้นฉบับอยู่ไหน ถูกดัดแปลงหรือไม่"],
+      ["🧠", "วิพากษ์ภายใน (ความน่าเชื่อ)", "ผู้บันทึกอยู่ในเหตุการณ์ไหม มีผลประโยชน์หรืออคติไหม ขัดกับหลักฐานอื่นหรือไม่"]], art: "magnifier" },
+    { k: "steps", h: "เช็กลิสต์ 6 ข้อ ก่อนเชื่อ/แชร์", steps: [
+      ["⏸️ หยุดก่อน", "ถ้าข้อมูลทำให้ตกใจหรือโกรธมาก ๆ ยิ่งต้องตรวจ"],
+      ["👤 ใครเผยแพร่", "สถาบัน นักวิชาการ สื่อที่มีชื่อ หรือเพจไม่ระบุตัวตน"],
+      ["🔀 อ่านข้ามแหล่ง", "เปิดแท็บใหม่ ค้นว่าแหล่งอื่นพูดเรื่องเดียวกันว่าอย่างไร (lateral reading)"],
+      ["🖼️ หาต้นฉบับ", "ค้นหาด้วยภาพ (Google Lens) ดูว่าภาพเคยปรากฏที่ไหน เมื่อไร"],
+      ["📆 ตรวจวันที่และบริบท", "ภาพจริงแต่ผิดบริบท ก็เป็นข้อมูลเท็จได้"],
+      ["🤖 ระวังภาพ AI", "ตัวอักษรเพี้ยน มือ/นิ้วผิดรูป แสงเงาแปลก (เป็นสัญญาณให้ตรวจต่อ ไม่ใช่ข้อพิสูจน์)"]] },
+    { k: "cards", h: "ตัดสินผลการตรวจ 4 ระดับ", cards: [["✅", "จริง", "มีหลักฐานน่าเชื่อถือรองรับหลายแหล่ง"], ["🟡", "จริงบางส่วน", "มีส่วนจริงแต่ขาดบริบทหรือเกินจริง"], ["❌", "ไม่จริง", "หลักฐานหักล้างชัดเจน"], ["❔", "ยังสรุปไม่ได้", "หลักฐานยังไม่พอ ต้องรอข้อมูลเพิ่ม"]] },
+    { k: "game", game: "factfake", h: "🎮 เกม: Fact or Fake? จริงหรือแต่ง", how: ["ครูเปิดข้อความทีละข้อ ทุกคนโหวตพร้อมกัน: 👍 จริง / 👎 แต่ง", "สุ่มเลขที่ 1 คนจากแต่ละฝั่งบอกว่า “จะตรวจอย่างไร” ด้วยเช็กลิสต์ 6 ข้อ", "กดเฉลย คนที่ตอบถูกได้คะแนน (โหมดรายบุคคล) หรือกลุ่มที่ตอบถูกมากได้คะแนน"] },
+    { k: "exit", h: "มอบหมายชิ้นงานที่ 2: Fact-check Report", recall: ["เลือกข้อมูลประวัติศาสตร์ที่เป็นไวรัล 1 เรื่อง", "ตรวจด้วย 5 ขั้น + เช็กลิสต์ 6 ข้อ อ้างอิงอย่างน้อย 3 แหล่ง", "นำเสนอเป็นอินโฟกราฟิก 1 หน้า หรือคลิป ≤ 90 วินาที · 5 คะแนน"], qs: ["บอกชื่อเรื่องที่จะตรวจของตนเอง", "แหล่งข้อมูลแรกที่จะใช้คืออะไร เป็นชั้นต้นหรือชั้นรอง", "สัญญาณอะไรที่ทำให้สงสัยว่าเรื่องนี้อาจไม่จริง"] },
+  ] },
+/* ===================== คาบ 7 ===================== */
+{ no: 7, unit: 3, title: "เมโสโปเตเมีย (1): สุเมเรียนและบาบิโลน", theme: { a: "#8a3f12", b: "#e8a25b", bg: "#fbefe3", art: "ziggurat" }, game: "ศาลฮัมมูราบี",
+  obj: ["อธิบายปัจจัยภูมิศาสตร์ที่ทำให้เกิดอารยธรรมเมโสโปเตเมียได้", "อธิบายความเจริญของสุเมเรียนได้", "วิเคราะห์ประมวลกฎหมายฮัมมูราบีเทียบกับปัจจุบันได้"],
+  slides: [
+    { k: "hook", h: "ทำไม 1 นาทีมี 60 วินาที ไม่ใช่ 100?", q: "ระบบเวลาที่เราใช้ทุกวัน มีต้นกำเนิดเมื่อกว่า 4,000 ปีก่อน ในดินแดนระหว่างแม่น้ำ 2 สาย… ทายสิว่าที่ไหน?", art: "ziggurat", note: "เฉลย: ชาวสุเมเรียนใช้ระบบเลขฐาน 60" },
+    { k: "content", h: "ดินแดนระหว่างแม่น้ำ (Mesopotamia)", pts: [
+      ["🌊", "แม่น้ำไทกริส–ยูเฟรทีส", "ปัจจุบันส่วนใหญ่อยู่ในอิรัก ดินตะกอนอุดม อยู่ในเขต “ดินแดนรูปพระจันทร์เสี้ยวอันอุดมสมบูรณ์”"],
+      ["⚠️", "ความท้าทาย", "น้ำท่วมคาดเดายาก ต้องร่วมมือสร้างคันดินและคลอง → เกิดผู้นำและการจัดระเบียบสังคม"],
+      ["🛡️", "ไม่มีปราการธรรมชาติ", "ถูกรุกรานบ่อย หลายชนชาติผลัดกันมีอำนาจ"]], art: "ziggurat" },
+    { k: "cards", h: "สุเมเรียน: ผู้บุกเบิกอารยธรรม", cards: [
+      ["🔺", "อักษรคูนิฟอร์ม", "อักษรรูปลิ่ม กดลงแผ่นดินเหนียว → จุดเริ่มสมัยประวัติศาสตร์"],
+      ["🛕", "ซิกกูแรต", "ศาสนสถานรูปขั้นบันไดกลางนครรัฐ"],
+      ["🕐", "ระบบเลขฐาน 60", "ที่มาของ 60 วินาที 60 นาที วงกลม 360 องศา"],
+      ["☸️", "ล้อ", "ใช้ทำเครื่องปั้นดินเผาและเกวียน"],
+      ["📖", "มหากาพย์กิลกาเมช", "วรรณกรรมเก่าแก่ที่สุดเรื่องหนึ่งของโลก"]], art: "tablet" },
+    { k: "content", h: "บาบิโลเนียและพระเจ้าฮัมมูราบี", pts: [
+      ["👑", "ราว 1,750 ปีก่อน ค.ศ.", "พระเจ้าฮัมมูราบีรวบรวมดินแดน ตั้งศูนย์กลางที่บาบิโลน"],
+      ["⚖️", "ประมวลกฎหมาย 282 มาตรา", "จารึกบนแท่งหิน ตั้งไว้ให้ประชาชนเห็น หลัก “ตาต่อตา ฟันต่อฟัน”"],
+      ["🏷️", "โทษต่างกันตามชนชั้น", "ทำร้ายขุนนาง โทษหนักกว่าทำร้ายสามัญชนหรือทาส"],
+      ["🌟", "ความสำคัญ", "กฎหมายเป็นลายลักษณ์อักษร ทุกคนรู้กติกาเดียวกัน ลดการตัดสินตามอำเภอใจ"]], art: "scales" },
+    { k: "game", game: "court", h: "🎮 เกม: ศาลฮัมมูราบี", how: ["สุ่มเลขที่ 3 คนเป็น “คณะผู้พิพากษาบาบิโลน” ออกมาหน้าห้อง", "ครูอ่านคดี ทั้งห้องโหวตคำตัดสิน ผู้พิพากษาสรุปคำตัดสินสุดท้าย", "กดเฉลยตัวบทจริง แล้วถามห้อง: “กฎหมายไทยวันนี้ตัดสินต่างอย่างไร”"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ไทกริส–ยูเฟรทีส: อุดม แต่น้ำท่วมคาดเดายากและถูกรุกรานบ่อย", "สุเมเรียน: คูนิฟอร์ม ซิกกูแรต ฐาน 60 ล้อ", "ฮัมมูราบี: กฎหมายลายลักษณ์อักษร โทษตามชนชั้น"], qs: ["มรดกของเมโสโปเตเมียที่ยังใช้ถึงวันนี้ 2 อย่าง", "ข้อดีและข้อจำกัดของกฎหมายฮัมมูราบีคืออะไร", "ภูมิศาสตร์ส่งผลต่อการเมืองของเมโสโปเตเมียอย่างไร"] },
+  ] },
+/* ===================== คาบ 8 ===================== */
+{ no: 8, unit: 3, title: "เมโสโปเตเมีย (2): ชนชาติแห่งตะวันออกกลาง", theme: { a: "#1d3c78", b: "#d4a017", bg: "#eef2fb", art: "tablet" }, game: "ฉันคือใคร? (Who Am I?)",
+  obj: ["สรุปความเจริญของอัสซีเรีย คาลเดีย ฮิตไทต์ ฟินีเซีย ฮีบรู เปอร์เซียได้", "วิเคราะห์มรดกของชนชาติเหล่านี้ต่อโลกปัจจุบันได้"],
+  slides: [
+    { k: "hook", h: "ตัวอักษร A B C มาจากไหน?", q: "ตัวอักษรที่เธอใช้พิมพ์ข้อความภาษาอังกฤษทุกวัน มีต้นแบบจากพ่อค้าเดินเรือกลุ่มหนึ่งเมื่อราว 3,000 ปีก่อน… พวกเขาคือใคร?", art: "scroll", note: "เฉลย: ชาวฟินีเซีย" },
+    { k: "cards", h: "ชนชาติแห่งเมโสโปเตเมียและตะวันออกกลาง", cards: [
+      ["⚔️", "อัสซีเรีย", "กองทัพเข้มแข็ง อาวุธเหล็ก รถศึก · หอสมุดพระเจ้าอัสซูร์บานิปาลที่นีนะเวห์ เก็บแผ่นดินเหนียวจำนวนมาก"],
+      ["🌿", "คาลเดีย (บาบิโลนใหม่)", "พระเจ้าเนบูคัดเนซซาร์ที่ 2 · สวนลอยแห่งบาบิโลน · ความรู้ดาราศาสตร์"],
+      ["🔨", "ฮิตไทต์", "ชนชาติแรก ๆ ที่ถลุงเหล็กได้ ทำให้อาวุธและเครื่องมือแข็งแรงขึ้น"],
+      ["⛵", "ฟินีเซีย", "นักเดินเรือค้าขายเมดิเตอร์เรเนียน · อักษร 22 ตัว ต้นแบบอักษรกรีกและโรมัน"],
+      ["✡️", "ฮีบรู", "ศาสนายูดาย นับถือพระเจ้าองค์เดียว รากฐานของศาสนาคริสต์และอิสลาม"],
+      ["🛣️", "เปอร์เซีย", "จักรวรรดิกว้างใหญ่ แบ่งปกครองเป็นแคว้น · ถนนหลวงจากซูซาถึงซาร์ดิส · ใจกว้างต่อวัฒนธรรมผู้ถูกปกครอง"]] },
+    { k: "table", h: "มรดกจากตะวันออกกลางถึงวันนี้", head: ["มรดก", "มาจาก", "พบได้ที่ไหนวันนี้"], rows: [["ตัวอักษร", "ฟินีเซีย", "อักษรละติน (ABC) กรีก"], ["ศาสนาเอกเทวนิยม", "ฮีบรู", "ยูดาย คริสต์ อิสลาม"], ["เหล็ก", "ฮิตไทต์", "เครื่องมือ อาวุธ สิ่งก่อสร้าง"], ["หอสมุด/การเก็บเอกสาร", "อัสซีเรีย", "ห้องสมุด หอจดหมายเหตุ"], ["ระบบถนน/ไปรษณีย์ของรัฐ", "เปอร์เซีย", "เครือข่ายคมนาคมของรัฐ"], ["ดาราศาสตร์", "คาลเดีย", "การแบ่งกลุ่มดาว ปฏิทิน"]] },
+    { k: "game", game: "whoami", h: "🎮 เกม: ฉันคือใคร? (Who Am I?)", how: ["แบ่งกลุ่ม ครูเปิดคำใบ้ทีละข้อ (สูงสุด 3 ข้อ)", "กลุ่มที่ตอบถูกตั้งแต่คำใบ้ที่ 1 ได้ 3 คะแนน · คำใบ้ที่ 2 ได้ 2 · คำใบ้ที่ 3 ได้ 1", "ตอบผิด หมดสิทธิ์ตอบข้อนั้น (กันการเดาสุ่ม)"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["อัสซีเรีย = ทัพ+หอสมุด · คาลเดีย = สวนลอย+ดาราศาสตร์", "ฮิตไทต์ = เหล็ก · ฟินีเซีย = ตัวอักษร", "ฮีบรู = พระเจ้าองค์เดียว · เปอร์เซีย = ถนนหลวง+แคว้น"], qs: ["มรดกชิ้นใดของตะวันออกกลางสำคัญที่สุดต่อโลก เพราะอะไร", "ทำไมเปอร์เซียปกครองดินแดนกว้างใหญ่ได้", "เชื่อมโยงอักษรฟินีเซียกับชีวิตประจำวันของเธอ"] },
+  ] },
+/* ===================== คาบ 9 ===================== */
+{ no: 9, unit: 3, title: "อารยธรรมอียิปต์: ของขวัญจากแม่น้ำไนล์", theme: { a: "#1d3c78", b: "#e2b45b", bg: "#fdf4dd", art: "pyramid" }, game: "ไขรหัสไฮโรกลิฟิก",
+  obj: ["วิเคราะห์ความสัมพันธ์ระหว่างแม่น้ำไนล์กับความเจริญของอียิปต์ได้", "อธิบายความเชื่อ การปกครอง และภูมิปัญญาของอียิปต์ได้", "ระบุมรดกของอียิปต์ที่ส่งต่อถึงปัจจุบันได้"],
+  slides: [
+    { k: "hook", h: "“อียิปต์คือของขวัญจากแม่น้ำไนล์”", q: "เฮโรโดตัส นักประวัติศาสตร์กรีก กล่าวไว้แบบนี้ เธอคิดว่าเขาหมายความว่าอย่างไร?", art: "pyramid", note: "สุ่มเลขที่ 2 คน" },
+    { k: "content", h: "ไนล์: แม่น้ำแห่งชีวิต", pts: [
+      ["🌊", "ท่วมตามฤดูกาล คาดการณ์ได้", "ทิ้งตะกอนดินดำอุดม ปลูกข้าวสาลีได้ผลดี"],
+      ["🏜️", "ทะเลทรายล้อมรอบ", "ปราการธรรมชาติ ป้องกันการรุกราน → อารยธรรมต่อเนื่องกว่า 2,000 ปี"],
+      ["⛵", "เส้นทางคมนาคม", "ล่องเรือขนหินและสินค้าตลอดลำน้ำ"],
+      ["📐", "จุดกำเนิดวิทยาการ", "ต้องคำนวณฤดูน้ำท่วมและรังวัดที่ดินใหม่ทุกปี → ปฏิทิน เรขาคณิต"]], art: "pyramid" },
+    { k: "cards", h: "ฟาโรห์ ศาสนา และชีวิตหลังความตาย", cards: [
+      ["👑", "ฟาโรห์", "เป็นทั้งกษัตริย์และเทพเจ้า มีอำนาจสูงสุด"],
+      ["⚱️", "มัมมี่", "รักษาร่างไว้ให้วิญญาณกลับมาสู่ร่างในโลกหน้า"],
+      ["🔺", "ปิรามิด", "สุสานฟาโรห์ มหาปิรามิดแห่งกีซาของฟาโรห์คูฟู · สฟิงซ์"],
+      ["📜", "คัมภีร์มรณะ", "บทสวดนำทางวิญญาณสู่โลกหลังความตาย"]], art: "eye" },
+    { k: "table", h: "ภูมิปัญญาอียิปต์ → โลกวันนี้", head: ["ภูมิปัญญา", "รายละเอียด", "วันนี้"], rows: [["📅 ปฏิทิน", "สุริยคติ 365 วัน 12 เดือน", "ปฏิทินสากล"], ["📜 กระดาษปาปิรุส", "ทำจากต้นกก", "คำว่า paper"], ["✍️ อักษรไฮโรกลิฟิก", "อักษรภาพ ถอดได้ด้วยศิลาโรเซตตา", "วิชาอียิปต์วิทยา"], ["📐 คณิตศาสตร์", "เรขาคณิต รังวัดที่ดิน", "การสำรวจ วิศวกรรม"], ["🩺 การแพทย์", "ตำราการรักษา การผ่าตัด", "รากฐานการแพทย์"]] },
+    { k: "game", game: "hiero", h: "🎮 เกม: ไขรหัสไฮโรกลิฟิก", how: ["ครูกด “สุ่มคำลับ” ทุกกลุ่มใช้ตารางอักษรถอดรหัสให้ได้ (ตารางแสดงบนจอ)", "กลุ่มแรกที่ตอบถูกได้ 2 คะแนน กลุ่มที่ 2 ได้ 1 คะแนน", "รอบพิเศษ: สุ่มเลขที่ 1 คน เขียนชื่อตนเองเป็นอักษรภาพบนกระดาน ให้เพื่อนถอด"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ไนล์ท่วมคาดการณ์ได้ + ทะเลทรายปกป้อง → อารยธรรมยาวนาน", "ฟาโรห์ = เทพ · ความเชื่อหลังความตาย → มัมมี่ ปิรามิด", "ปฏิทิน 365 วัน ปาปิรุส เรขาคณิต การแพทย์"], qs: ["เปรียบเทียบภูมิศาสตร์อียิปต์กับเมโสโปเตเมีย ส่งผลต่างกันอย่างไร", "ทำไมความเชื่อเรื่องชีวิตหลังความตายทำให้เกิดวิทยาการ", "มอบหมายชิ้นงานที่ 3: จับฉลากอารยธรรมของกลุ่ม (ใช้ปุ่มจับฉลาก)"] },
+  ] },
+/* ===================== คาบ 10 ===================== */
+{ no: 10, unit: 3, title: "อารยธรรมกรีก: นครรัฐและแสงแห่งปัญญา", theme: { a: "#1f4e8c", b: "#7fb3e6", bg: "#f2f7fd", art: "column" }, game: "ศึกเอเธนส์ ปะทะ สปาร์ตา",
+  obj: ["อธิบายอิทธิพลภูมิศาสตร์ต่อการเกิดนครรัฐกรีกได้", "เปรียบเทียบเอเธนส์และสปาร์ตาได้", "วิเคราะห์มรดกกรีกด้านการปกครอง ปรัชญา ศิลปะ และกีฬาได้"],
+  slides: [
+    { k: "hook", h: "ถ้าต้องเกิดใหม่ในกรีกโบราณ…", q: "เธอจะเลือกเกิดเป็นพลเมือง “เอเธนส์” เมืองแห่งปรัชญาและประชาธิปไตย หรือ “สปาร์ตา” เมืองนักรบที่แข็งแกร่งที่สุด?", art: "column", note: "ยกมือโหวตก่อน แล้วจำคำตอบไว้ จะได้ใช้ในเกม" },
+    { k: "content", h: "ภูเขา ทะเล และนครรัฐ (โปลิส)", pts: [
+      ["⛰️", "ภูเขาสลับเกาะ", "แบ่งดินแดนเป็นส่วน ๆ → เกิดนครรัฐอิสระ (โปลิส) แต่ละเมืองมีกฎหมายและการปกครองของตน"],
+      ["⛵", "ทะเลอีเจียน", "ที่ดินเพาะปลูกน้อย จึงหันมาค้าขายทางทะเลและตั้งอาณานิคม"],
+      ["🤝", "ใช้ภาษาและศาสนาร่วมกัน", "มารวมกันในเทศกาลกีฬาโอลิมปิก บูชาเทพซุส"]], art: "column" },
+    { k: "table", h: "เอเธนส์ vs สปาร์ตา", head: ["", "🏛️ เอเธนส์", "🛡️ สปาร์ตา"], rows: [["การปกครอง", "ประชาธิปไตยทางตรง (พลเมืองชายเท่านั้น)", "คณาธิปไตย กษัตริย์ 2 องค์ + สภาผู้อาวุโส"], ["การศึกษา", "ปรัชญา วาทศิลป์ ศิลปะ คณิต พลศึกษา", "ฝึกทหารตั้งแต่อายุ 7 ขวบ"], ["ผู้หญิง", "อยู่ในบ้าน สิทธิน้อย", "แข็งแรง ฝึกกีฬา ดูแลทรัพย์สิน"], ["จุดเด่น", "ศูนย์กลางศิลปวิทยาการ กองทัพเรือ", "กองทัพบกเข้มแข็งที่สุด"]] },
+    { k: "cards", h: "มรดกของกรีก", cards: [
+      ["🗳️", "ประชาธิปไตย", "ต้นแบบการให้พลเมืองมีส่วนร่วมตัดสินใจ"], ["🦉", "ปรัชญา", "โสเครตีส เพลโต อริสโตเติล · วิธีถาม–ตอบหาความจริง"],
+      ["🏛️", "สถาปัตยกรรม", "เสาดอริก ไอโอนิก คอรินเทียน · วิหารพาร์เธนอน"], ["🩺", "วิทยาศาสตร์", "ฮิปโปเครตีส บิดาการแพทย์ · พีทาโกรัส ยูคลิด"],
+      ["🏅", "โอลิมปิก", "เริ่ม 776 ปีก่อน ค.ศ. ที่โอลิมเปีย"], ["📜", "ประวัติศาสตร์", "เฮโรโดตัส “บิดาแห่งประวัติศาสตร์”"], ["🎭", "ละคร", "โศกนาฏกรรมและสุขนาฏกรรม"]], art: "laurel" },
+    { k: "content", h: "สมัยเฮลเลนิสติก", pts: [["🐎", "อเล็กซานเดอร์มหาราช", "แห่งมาซิโดเนีย ขยายอาณาจักรจากกรีก–อียิปต์–เปอร์เซีย ถึงลุ่มแม่น้ำสินธุ"], ["🔀", "วัฒนธรรมผสม", "กรีกผสมตะวันออก ศูนย์กลางที่เมืองอะเล็กซานเดรีย (อียิปต์)"], ["🪷", "ผลต่อเอเชีย", "นำไปสู่ศิลปะคันธาระ (เรียนต่อคาบ 14)"]] },
+    { k: "game", game: "debate", h: "🎮 เกม: ศึกเอเธนส์ ปะทะ สปาร์ตา", how: ["กด “สุ่มแบ่งฝ่าย” ระบบแบ่งเลขที่ที่มาเรียนออกเป็น 2 ทีม", "แต่ละรอบ ครูเปิดหัวข้อ ทีมละ 1 คน (สุ่มเลขที่) พูด 30 วินาทีว่าเมืองของตนดีกว่าอย่างไร ต้องใช้ข้อมูลจริง", "ห้องโหวตทีมที่ให้เหตุผลดีกว่า ได้ 1 คะแนนต่อรอบ · 4 รอบ"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ภูมิศาสตร์ภูเขา–ทะเล → นครรัฐอิสระ + การค้า", "เอเธนส์: ประชาธิปไตยทางตรง ปัญญา · สปาร์ตา: ทหาร", "มรดก: ประชาธิปไตย ปรัชญา เสา 3 แบบ โอลิมปิก"], qs: ["ประชาธิปไตยเอเธนส์ต่างจากประชาธิปไตยไทยอย่างไร", "มรดกกรีกชิ้นใดที่เธอพบในชีวิตประจำวัน", "หลังเกม เธอยังเลือกเมืองเดิมไหม เพราะอะไร"] },
+  ] },
+/* ===================== คาบ 11 ===================== */
+{ no: 11, unit: 3, title: "อารยธรรมโรมัน: จักรวรรดิที่ทุกเส้นทางมุ่งสู่", theme: { a: "#8e1b1b", b: "#d4a017", bg: "#fdf1ec", art: "arch" }, game: "ถอดรหัสตัวเลขโรมัน",
+  obj: ["อธิบายพัฒนาการจากราชอาณาจักร สาธารณรัฐ สู่จักรวรรดิโรมันได้", "วิเคราะห์มรดกโรมันด้านกฎหมาย วิศวกรรม ภาษา และศาสนาได้", "อธิบายความสำคัญของการล่มสลายใน ค.ศ. 476 ได้"],
+  slides: [
+    { k: "hook", h: "ทำไมเดือนกรกฎาคมภาษาอังกฤษชื่อ July?", q: "และทำไมนาฬิกาบางเรือนจึงเขียนเลข XII แทน 12?", art: "eagle", note: "เฉลย: July มาจากจูเลียส ซีซาร์ · August มาจากจักรพรรดิออกัสตัส · XII คือเลขโรมัน" },
+    { k: "steps", h: "จากเมืองเล็กสู่จักรวรรดิ", steps: [
+      ["🐺 ราชอาณาจักร", "ตำนานว่าตั้งกรุงโรม 753 ปีก่อน ค.ศ. ริมแม่น้ำไทเบอร์ คาบสมุทรอิตาลี"],
+      ["🏛️ สาธารณรัฐ (509 ปีก่อน ค.ศ.)", "ขับไล่กษัตริย์ มีกงสุล 2 คน + สภาซีเนต · ชนชั้นแพทริเชียน (ผู้ดี) กับเพลเบียน (สามัญชน)"],
+      ["🦅 จักรวรรดิ (27 ปีก่อน ค.ศ.)", "ออกัสตัสเป็นจักรพรรดิองค์แรก “สันติภาพโรมัน” ราว 200 ปี ดินแดนรอบทะเลเมดิเตอร์เรเนียน"],
+      ["💔 แตกแยกและล่มสลาย", "แบ่งเป็นตะวันตก–ตะวันออก · โรมันตะวันตกล่มสลาย ค.ศ. 476 → จบสมัยโบราณ · ตะวันออก (ไบแซนไทน์) อยู่ถึง ค.ศ. 1453"]] },
+    { k: "cards", h: "มรดกของโรมัน", cards: [
+      ["📜", "กฎหมาย", "กฎหมายสิบสองโต๊ะ (ราว 450 ปีก่อน ค.ศ.) → รากฐานกฎหมายแพ่งหลายประเทศ"], ["🛣️", "ถนน", "เครือข่ายถนนทั่วจักรวรรดิ “ทุกเส้นทางมุ่งสู่โรม”"],
+      ["💧", "ท่อส่งน้ำ", "ส่งน้ำสะอาดเข้าเมืองด้วยแรงโน้มถ่วง"], ["🏟️", "สถาปัตยกรรม", "ซุ้มโค้ง โดม คอนกรีต · โคลอสเซียม วิหารแพนธีออน"],
+      ["🔤", "ภาษาละติน", "ต้นกำเนิดภาษาอิตาลี ฝรั่งเศส สเปน และศัพท์วิทยาศาสตร์ การแพทย์ กฎหมาย"], ["📅", "ปฏิทินจูเลียน", "ของจูเลียส ซีซาร์ ต้นแบบปฏิทินสากล"], ["✝️", "คริสต์ศาสนา", "ได้รับการยอมรับ ค.ศ. 313 เป็นศาสนาประจำจักรวรรดิ ค.ศ. 380"]], art: "arch" },
+    { k: "content", h: "ทำไมจักรวรรดิโรมันตะวันตกล่มสลาย", pts: [["👑", "การเมือง", "แย่งชิงอำนาจ เปลี่ยนจักรพรรดิบ่อย"], ["💰", "เศรษฐกิจ", "ภาษีสูง ค่าเงินตก การค้าซบเซา"], ["🗺️", "ดินแดนกว้างเกินไป", "ป้องกันชายแดนยาก"], ["⚔️", "การรุกรานของชนเผ่าเยอรมัน", "ค.ศ. 476 จักรพรรดิองค์สุดท้ายถูกปลด"]], tip: "สาเหตุมีหลายด้านประกอบกัน นักประวัติศาสตร์จึงยังถกเถียงว่าปัจจัยใดสำคัญที่สุด" },
+    { k: "game", game: "roman", h: "🎮 เกม: ถอดรหัสตัวเลขโรมัน", how: ["I=1 V=5 X=10 L=50 C=100 D=500 M=1000 · ตัวเล็กอยู่หน้าตัวใหญ่ = ลบ (IV = 4)", "ครูกดสุ่มโจทย์ ทุกคนเขียนคำตอบ แล้วสุ่มเลขที่ 1 คนตอบ ถูกได้คะแนน", "รอบสุดท้าย “ปีโรมัน”: แปลงปีสำคัญ เช่น CDLXXVI = ?"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ราชอาณาจักร → สาธารณรัฐ (509 ปีก่อน ค.ศ.) → จักรวรรดิ (27 ปีก่อน ค.ศ.)", "มรดก: กฎหมาย ถนน ท่อส่งน้ำ คอนกรีต ละติน ปฏิทิน คริสต์ศาสนา", "ค.ศ. 476 โรมันตะวันตกล่ม = จบสมัยโบราณ"], qs: ["หาร่องรอยโรมันรอบตัว 3 อย่าง", "มรดกโรมันชิ้นใดสำคัญที่สุด เพราะอะไร", "เปรียบเทียบการปกครองแบบสาธารณรัฐโรมันกับเอเธนส์"] },
+  ] },
+/* ===================== คาบ 12 ===================== */
+{ no: 12, unit: 3, title: "อารยธรรมจีน: ราชวงศ์และสิ่งประดิษฐ์", theme: { a: "#a51f1f", b: "#f2c14e", bg: "#fff4ec", art: "lantern" }, game: "ประมูลสิ่งประดิษฐ์",
+  obj: ["อธิบายปัจจัยทางภูมิศาสตร์ของอารยธรรมจีนได้", "สรุปความเจริญของราชวงศ์สำคัญได้", "วิเคราะห์ผลของสิ่งประดิษฐ์และแนวคิดจีนต่อโลกได้"],
+  slides: [
+    { k: "hook", h: "สมุดที่เธอเขียนอยู่…", q: "ถ้าโลกไม่มี “กระดาษ” ความรู้จะถูกส่งต่อได้อย่างไร? แล้วใครเป็นผู้พัฒนากระดาษ?", art: "lantern", note: "เฉลย: ไซ่หลุน ราชวงศ์ฮั่น ค.ศ. 105" },
+    { k: "content", h: "แม่น้ำฮวงโห: แม่น้ำเหลือง", pts: [["🟡", "ดินเหลืองอุดม", "ตะกอนดินเลส (loess) ทำให้ปลูกข้าวฟ่างได้ดี จุดกำเนิดอารยธรรม"], ["😢", "ความเศร้าโศกของจีน", "น้ำท่วมรุนแรง เปลี่ยนทางน้ำ ต้องมีผู้นำจัดการชลประทาน"], ["🏔️", "ปราการธรรมชาติ", "ทะเลทราย ภูเขา มหาสมุทร → จีนเรียกตนเองว่า “อาณาจักรกลาง”"]], art: "wall" },
+    { k: "steps", h: "ราชวงศ์สำคัญ", steps: [
+      ["🦴 ชาง", "กระดูกเสี่ยงทาย อักษรจีนยุคแรก สำริด"],
+      ["☯️ โจว", "“อาณัติแห่งสวรรค์” · ขงจื๊อ (คุณธรรม ความกตัญญู ลำดับชั้นในสังคม) · เล่าจื๊อ (ลัทธิเต๋า: ใช้ชีวิตตามธรรมชาติ)"],
+      ["🧱 ฉิน", "จิ๋นซีฮ่องเต้รวมจีน 221 ปีก่อน ค.ศ. · มาตรฐานเดียวทั้งอักษร เงิน มาตราชั่งตวงวัด · กำแพงเมืองจีน · ทหารดินเผา"],
+      ["🐫 ฮั่น", "เปิดเส้นทางสายไหม (จางเชียน) · กระดาษ · ใช้ลัทธิขงจื๊อในการปกครอง"],
+      ["📝 สุย–ถัง", "ระบบสอบคัดเลือกขุนนาง (จอหงวน) · ยุคทองของศิลปวัฒนธรรม"]] },
+    { k: "cards", h: "4 สิ่งประดิษฐ์ที่เปลี่ยนโลก", cards: [["📜", "กระดาษ", "ความรู้แพร่ได้กว้างและถูกลง"], ["🖨️", "การพิมพ์", "แม่พิมพ์ไม้ ต่อมาตัวพิมพ์เคลื่อนที่ได้"], ["💥", "ดินปืน", "ดอกไม้ไฟ แล้วกลายเป็นอาวุธ เปลี่ยนการสงคราม"], ["🧭", "เข็มทิศ", "นำทางเดินเรือ → การสำรวจทางทะเลในยุคต่อมา"]], art: "compass" },
+    { k: "game", game: "auction", h: "🎮 เกม: ประมูลสิ่งประดิษฐ์", how: ["ทุกกลุ่มมีงบ 1,000 เหรียญ ครูเปิดสิ่งของทีละชิ้น", "ประมูลด้วยการยกป้าย ใครให้สูงสุดได้ของ (ครูบันทึกในตาราง)", "จบเกม: ทุกกลุ่มอธิบาย “ของที่ได้เปลี่ยนโลกอย่างไร” อธิบายดีได้ชิ้นละ 1 คะแนน + กลุ่มที่เหลือเงินมากที่สุดได้โบนัส"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["ฮวงโห: ดินเหลืองอุดม + น้ำท่วมรุนแรง", "ชาง โจว ฉิน ฮั่น สุย–ถัง", "กระดาษ การพิมพ์ ดินปืน เข็มทิศ · ขงจื๊อ เต๋า"], qs: ["สิ่งประดิษฐ์จีนชิ้นใดเปลี่ยนโลกมากที่สุด เพราะอะไร", "ลัทธิขงจื๊อมีอิทธิพลต่อสังคมไทยอย่างไร", "การรวมมาตรฐานของจิ๋นซีฮ่องเต้มีผลดีอย่างไร"] },
+  ] },
+/* ===================== คาบ 13 ===================== */
+{ no: 13, unit: 3, title: "อารยธรรมอินเดีย: ศาสนา ปัญญา และเลขศูนย์", theme: { a: "#0e6b62", b: "#f08a24", bg: "#fff6ea", art: "lotus" }, game: "บิงโกอินเดีย",
+  obj: ["อธิบายความเจริญของอารยธรรมลุ่มแม่น้ำสินธุได้", "อธิบายศาสนาและแนวคิดที่กำเนิดในอินเดียได้", "วิเคราะห์อิทธิพลของอินเดียต่อโลกและต่อไทยได้"],
+  slides: [
+    { k: "hook", h: "ลองคิดเลขโดยไม่มี 0", q: "ถ้าไม่มีเลขศูนย์ เธอจะเขียน “2570” หรือ “100” อย่างไร? แล้วใครคิดระบบเลขที่มีศูนย์?", art: "zero", note: "เฉลย: อินเดีย แล้วอาหรับนำไปเผยแพร่ในยุโรป" },
+    { k: "content", h: "อารยธรรมลุ่มแม่น้ำสินธุ", pts: [["🏙️", "ฮารัปปาและโมเฮนโจดาโร", "เมืองวางผังเป็นตาราง ถนนตัดเป็นมุมฉาก (ปัจจุบันอยู่ในปากีสถาน)"], ["🚰", "ระบบสุขาภิบาล", "ท่อระบายน้ำ บ่ออาบน้ำสาธารณะขนาดใหญ่ บ้านอิฐเผา"], ["❓", "ปริศนา", "ยังอ่านอักษรสินธุไม่ออก และยังถกเถียงสาเหตุการเสื่อมสลาย"]], art: "stupa" },
+    { k: "cards", h: "ชาวอารยันและศาสนา", cards: [
+      ["📿", "คัมภีร์พระเวท", "วรรณกรรมศาสนาของชาวอารยัน รากฐานศาสนาพราหมณ์–ฮินดู"], ["🪜", "ระบบวรรณะ", "พราหมณ์ กษัตริย์ แพศย์ ศูทร กำหนดหน้าที่ตามกำเนิด"],
+      ["🕉️", "พราหมณ์–ฮินดู", "ตรีมูรติ: พระพรหม พระวิษณุ พระศิวะ"], ["☸️", "พระพุทธศาสนา", "พระพุทธเจ้าทรงสอนเรื่องอริยสัจ 4 ปฏิเสธการแบ่งวรรณะทางจิตวิญญาณ"],
+      ["🦁", "พระเจ้าอโศกมหาราช", "ราชวงศ์โมริยะ ส่งสมณทูตเผยแผ่พระพุทธศาสนา รวมถึงสุวรรณภูมิ"]], art: "lotus" },
+    { k: "table", h: "มรดกอินเดีย → โลก → ไทย", head: ["มรดก", "รายละเอียด", "พบในไทย/โลก"], rows: [["0️⃣ ตัวเลข", "ระบบเลขมีศูนย์และค่าประจำหลัก (ยุคทองราชวงศ์คุปตะ)", "ตัวเลขฮินดู–อารบิกที่ใช้ทั่วโลก"], ["📚 วรรณกรรม", "มหาภารตะ รามายณะ", "รามเกียรติ์ โขน"], ["🗣️ ภาษา", "บาลี–สันสกฤต", "คำไทยจำนวนมาก ชื่อคน ราชาศัพท์"], ["🛕 ศาสนา/ความเชื่อ", "พุทธ พราหมณ์ เทวราชา", "พระพุทธศาสนา พิธีพราหมณ์ในราชสำนัก"]] },
+    { k: "game", game: "bingo", h: "🎮 เกม: บิงโกอินเดีย", how: ["ทุกคนตีตาราง 3×3 ในกระดาษ เลือกคำจาก “คลังคำ” บนจอ 9 คำ เขียนลงช่องตามใจ", "ครูกด “สุ่มคำใบ้” อ่านคำใบ้ นักเรียนคิดเองว่าคือคำใด ถ้ามีในตารางให้กากบาท", "ใครได้ 3 ช่องเรียงกันตะโกน “บิงโก!” ครูตรวจ ถ้าถูกได้ 2 คะแนน (เล่นต่อจนได้ 3 ผู้ชนะ)"] },
+    { k: "exit", h: "สรุปและ Exit Ticket", recall: ["สินธุ: เมืองวางผัง ระบบระบายน้ำ", "อารยัน: พระเวท วรรณะ พราหมณ์–ฮินดู · พระพุทธศาสนา", "เลขศูนย์ รามายณะ บาลี–สันสกฤต → ไทย"], qs: ["อิทธิพลของอินเดียที่เห็นชัดที่สุดในสังคมไทยคืออะไร", "ทำไมโมเฮนโจดาโรจึงถือว่าก้าวหน้า", "เลขศูนย์เดินทางจากอินเดียไปยุโรปได้อย่างไร"] },
+  ] },
+/* ===================== คาบ 14 ===================== */
+{ no: 14, unit: 3, title: "การติดต่อระหว่างโลกตะวันออกกับโลกตะวันตก", theme: { a: "#2f3e7a", b: "#e5b86a", bg: "#fbf5e9", art: "camel" }, game: "กองคาราวานเส้นทางสายไหม",
+  obj: ["อธิบายเส้นทางและรูปแบบการติดต่อระหว่างตะวันออกกับตะวันตกได้", "วิเคราะห์สิ่งที่แลกเปลี่ยนนอกเหนือจากสินค้าได้", "สรุปอิทธิพลของอารยธรรมโบราณต่อโลกปัจจุบันได้"],
+  slides: [
+    { k: "hook", h: "อูฐตัวหนึ่ง แบกอะไรมาบ้าง?", q: "นอกจากผ้าไหมและเครื่องเทศ ยังมีอะไร “ที่มองไม่เห็น” เดินทางไปกับกองคาราวานด้วย?", art: "camel", note: "เฉลย: ศาสนา ความคิด ภาษา ศิลปะ เทคโนโลยี และโรคระบาด" },
+    { k: "cards", h: "3 ช่องทางเชื่อมโลก", cards: [
+      ["🐎", "การขยายอำนาจของอเล็กซานเดอร์มหาราช", "ถึงลุ่มแม่น้ำสินธุ ราว 326 ปีก่อน ค.ศ. → วัฒนธรรมเฮลเลนิสติก"],
+      ["🐫", "เส้นทางสายไหม (ทางบก)", "จากฉางอาน (จีน) ผ่านเอเชียกลาง เปอร์เซีย ถึงเมดิเตอร์เรเนียน เปิดในสมัยราชวงศ์ฮั่น"],
+      ["⛵", "เส้นทางการค้าทางทะเล", "อาศัยลมมรสุม เชื่อมจีน เอเชียตะวันออกเฉียงใต้ อินเดีย อาหรับ แอฟริกาตะวันออก"]], art: "compass" },
+    { k: "table", h: "อะไรเดินทางไปกับเส้นทางเหล่านี้", head: ["จากตะวันออก → ตะวันตก", "จากตะวันตก → ตะวันออก"], rows: [["ผ้าไหม เครื่องเคลือบ (จีน)", "แก้ว เหรียญทอง ไวน์ (โรมัน)"], ["เครื่องเทศ ฝ้าย (อินเดีย)", "ม้า (เอเชียกลาง)"], ["กระดาษ เข็มทิศ ดินปืน", "ศิลปะกรีก → ศิลปะคันธาระ"], ["ตัวเลขฮินดู (ผ่านอาหรับ)", "ศาสนาคริสต์นิกายต่าง ๆ"], ["พระพุทธศาสนา: อินเดีย → เอเชียกลาง → จีน", "โรคระบาดแพร่ไปตามเส้นทางการค้า"]] },
+    { k: "content", h: "ศิลปะคันธาระ: เมื่อกรีกพบพุทธ", pts: [["🗿", "พระพุทธรูปแบบคันธาระ", "แคว้นคันธาระ (ปากีสถาน–อัฟกานิสถานปัจจุบัน) ใบหน้าคล้ายเทพกรีก จีวรเป็นริ้วคล้ายผ้าโรมัน ผมหยักศก"], ["🔀", "ความหมาย", "หลักฐานชัดเจนว่าการติดต่อทำให้วัฒนธรรมผสมผสานกัน และส่งต่อมาถึงศิลปะในเอเชียตะวันออก"]], art: "stupa" },
+    { k: "game", game: "silk", h: "🎮 เกม: กองคาราวานเส้นทางสายไหม", how: ["แบ่งกลุ่ม กด “เริ่มคาราวาน” แต่ละกลุ่มได้เมืองต้นทางและสินค้าเริ่มต้น", "แต่ละรอบ ครูจั่ว “การ์ดเหตุการณ์” (พายุทราย โจรปล้น ตลาดใหญ่ พระภิกษุร่วมเดินทาง…) แล้วกลุ่มตัดสินใจ", "ปลายทาง: กลุ่มสรุปว่า “อะไรติดตัวมากับคาราวานบ้าง” ครบ 4 ด้าน (สินค้า ศาสนา ความรู้ ศิลปะ) ได้คะแนนเต็ม"] },
+    { k: "exit", h: "สรุปหน่วยที่ 3 และ Exit Ticket", recall: ["อเล็กซานเดอร์ → เฮลเลนิสติก → ศิลปะคันธาระ", "เส้นทางสายไหมและทางทะเล แลกทั้งสินค้าและความคิด", "อารยธรรมโบราณเชื่อมโยงกันและส่งต่อถึงโลกวันนี้"], qs: ["อะไรที่เดินทางผ่านเส้นทางสายไหมแล้วสำคัญที่สุดต่อโลก", "ยกตัวอย่างการผสมผสานวัฒนธรรมที่เห็นในไทยวันนี้", "เตรียมนำเสนอพิพิธภัณฑ์อารยธรรมออนไลน์ของกลุ่ม"] },
+  ] },
+];
+
+/* ข้อมูลเกม */
+window.GAMEDATA = {
+  timeline: [["สุเมเรียนประดิษฐ์อักษรคูนิฟอร์ม", -3300, "ราว 3,500–3,000 ปีก่อน ค.ศ."], ["สร้างมหาปิรามิดแห่งกีซา", -2560, "ราว 2,560 ปีก่อน ค.ศ."], ["ประมวลกฎหมายฮัมมูราบี", -1754, "ราว 1,754 ปีก่อน ค.ศ."], ["โอลิมปิกครั้งแรก", -776, "776 ปีก่อน ค.ศ."], ["พระพุทธเจ้าปรินิพพาน (เริ่มนับ พ.ศ.)", -543, "543 ปีก่อน ค.ศ."], ["อเล็กซานเดอร์มหาราชสิ้นพระชนม์", -323, "323 ปีก่อน ค.ศ."], ["จิ๋นซีฮ่องเต้รวมจีน", -221, "221 ปีก่อน ค.ศ."], ["ไซ่หลุนพัฒนากระดาษ", 105, "ค.ศ. 105"], ["จักรวรรดิโรมันตะวันตกล่มสลาย", 476, "ค.ศ. 476"], ["ท่านนบีมุฮัมมัดอพยพ (เริ่ม ฮ.ศ.)", 622, "ค.ศ. 622"], ["เสียกรุงคอนสแตนติโนเปิล", 1453, "ค.ศ. 1453"], ["สถาปนากรุงรัตนโกสินทร์ (ร.ศ. 1)", 1782, "ค.ศ. 1782 / พ.ศ. 2325"], ["สงครามโลกครั้งที่ 2 สิ้นสุด", 1945, "ค.ศ. 1945"], ["มนุษย์ลงเหยียบดวงจันทร์", 1969, "ค.ศ. 1969"]],
+  corners: { labels: ["🏛️ สมัยโบราณ", "🏰 สมัยกลาง", "⛵ สมัยใหม่", "🛰️ สมัยร่วมสมัย"], items: [["สร้างวิหารพาร์เธนอนในเอเธนส์", 0], ["อัศวินและระบบฟิวดัลในยุโรป", 1], ["โคลัมบัสเดินเรือถึงทวีปอเมริกา (ค.ศ. 1492)", 2], ["สงครามเย็นระหว่างสหรัฐฯ กับสหภาพโซเวียต", 3], ["จูเลียส ซีซาร์ปกครองโรม", 0], ["สงครามครูเสด", 1], ["การปฏิวัติอุตสาหกรรมในอังกฤษ", 2], ["อินเทอร์เน็ตและสมาร์ตโฟนแพร่หลาย", 3], ["กฎหมายสิบสองโต๊ะของโรมัน", 0], ["สงครามโลกครั้งที่ 1", 2], ["ก่อตั้งสหประชาชาติ (ค.ศ. 1945)", 3], ["สร้างมหาวิหารแบบโกทิกในยุโรป", 1]] },
+  casefile: [
+    ["📁 แฟ้ม A", "นักวิชาการยุโรปตั้งคำถามว่า “อักษรภาพบนวิหารอียิปต์อ่านอย่างไร และบันทึกเรื่องอะไร”", 0],
+    ["📁 แฟ้ม B", "ค.ศ. 1799 ทหารฝรั่งเศสพบศิลาใกล้เมืองโรเซตตา มีการคัดลอกจารึกส่งให้นักวิชาการหลายประเทศศึกษา", 1],
+    ["📁 แฟ้ม C", "ตรวจสอบว่าศิลาเป็นของแท้สมัยราชวงศ์ปโตเลมี และจารึก 3 แบบเป็นข้อความเดียวกัน จึงใช้เทียบกันได้", 2],
+    ["📁 แฟ้ม D", "ทอมัส ยัง พบว่าวงรีล้อมรอบ (คาร์ทูช) คือพระนามกษัตริย์ ช็องปอลียงใช้ความรู้ภาษาคอปติกถอดเสียงและความหมายของอักษร", 3],
+    ["📁 แฟ้ม E", "ค.ศ. 1822 ช็องปอลียงสรุปและเผยแพร่ผลการถอดรหัส ทำให้อ่านจารึกอียิปต์ได้ เกิดวิชาอียิปต์วิทยา", 4]],
+  steps5: ["1 กำหนดประเด็น", "2 รวบรวมหลักฐาน", "3 วิพากษ์หลักฐาน", "4 ตีความ", "5 วิเคราะห์ สังเคราะห์ นำเสนอ"],
+  jeopardy: { cats: ["🥇 ชั้นต้น/ชั้นรอง", "📜 ลายลักษณ์อักษร?", "🏺 หลักฐานดัง"], q: [
+    [["“บันทึกการเดินทางของมาร์โค โปโล” เป็นหลักฐานชั้นใด", "ชั้นต้น เพราะผู้บันทึกเดินทางและพบเห็นเอง"], ["หนังสือเรียนประวัติศาสตร์ อจท. เป็นหลักฐานชั้นใด", "ชั้นรอง เขียนภายหลังจากหลักฐานอื่น"], ["⭐ สารคดีปี 2020 ที่สัมภาษณ์ผู้รอดชีวิตจากสงครามโลกครั้งที่ 2 มีส่วนใดเป็นชั้นต้น", "คำสัมภาษณ์ของผู้อยู่ในเหตุการณ์เป็นชั้นต้น ส่วนคำบรรยายของผู้ผลิตเป็นชั้นรอง"]],
+    [["ปิรามิดแห่งกีซา เป็นหลักฐานประเภทใด", "ไม่เป็นลายลักษณ์อักษร (โบราณสถาน)"], ["ศิลาโรเซตตา เป็นหลักฐานประเภทใด", "ลายลักษณ์อักษร (จารึก)"], ["⭐ ภาพเขียนในถ้ำลาสโก จัดเป็นประเภทใด และบอกอะไรเรา", "ไม่เป็นลายลักษณ์อักษร บอกวิถีล่าสัตว์ของมนุษย์ยุคหินเก่า"]],
+    [["หลักฐานใดช่วยให้ถอดรหัสไฮโรกลิฟิกได้", "ศิลาโรเซตตา"], ["กระดูกเสี่ยงทายเป็นหลักฐานของราชวงศ์ใด", "ราชวงศ์ชางของจีน"], ["⭐ ม้วนคัมภีร์ทะเลเดดซีค้นพบปีใด และสำคัญอย่างไร", "ค.ศ. 1947 เป็นคัมภีร์ศาสนายูดายเก่าแก่ ช่วยศึกษาประวัติศาสนา"]]] },
+  factfake: [["นักบินอวกาศมองเห็นกำแพงเมืองจีนด้วยตาเปล่าจากดวงจันทร์", false, "ไม่จริง กำแพงแคบเกินกว่าจะมองเห็นจากระยะนั้น นักบินอวกาศยืนยันตรงกัน"], ["คนยุโรปสมัยกลางเกือบทั้งหมดเชื่อว่าโลกแบน", false, "ไม่จริง ผู้มีการศึกษาในสมัยกลางรู้ว่าโลกกลมตั้งแต่สมัยกรีก ความเชื่อนี้แพร่หลายในศตวรรษที่ 19"], ["ชาวไวกิ้งสวมหมวกเหล็กมีเขาออกรบ", false, "ไม่มีหลักฐานทางโบราณคดีรองรับ ภาพนี้มาจากเครื่องแต่งกายละครโอเปราในศตวรรษที่ 19"], ["ระบบ 60 วินาที 60 นาที มีที่มาจากชาวสุเมเรียน", true, "จริง สุเมเรียนใช้ระบบเลขฐาน 60"], ["ปิรามิดสร้างโดยทาสที่ไม่ได้รับอะไรตอบแทนเลย", false, "หลักฐานใหม่ เช่น หมู่บ้านคนงานใกล้กีซา ชี้ว่าแรงงานส่วนใหญ่มีที่พัก อาหาร และการรักษาพยาบาล"], ["ศิลาโรเซตตามีข้อความเดียวกันเขียนด้วยอักษร 3 แบบ", true, "จริง ไฮโรกลิฟิก เดโมติก และกรีกโบราณ"], ["คลิปที่มีเสียงและหน้าตาของบุคคลจริง แปลว่าเป็นคลิปจริงแน่นอน", false, "ไม่จริง ปัจจุบันสร้างคลิปปลอม (deepfake) ได้ ต้องตรวจแหล่งต้นทางเสมอ"], ["นโปเลียนตัวเตี้ยกว่าคนทั่วไปในยุคนั้นมาก", false, "ไม่จริง สูงราว 168–170 ซม. ใกล้เคียงชายฝรั่งเศสทั่วไปในยุคนั้น ความเข้าใจผิดมาจากหน่วยวัดและภาพล้อการเมือง"]],
+  court: [["คดีที่ 1", "ชายคนหนึ่งทำร้ายจนชายอีกคนซึ่งมีฐานะเท่ากันตาบอด", ["ปรับเงิน", "ต้องถูกทำให้ตาบอดเช่นกัน", "ยกฟ้อง"], 1, "มาตรา 196: ทำให้ตาของผู้มีฐานะเท่ากันบอด จะถูกทำให้ตาบอด แต่ถ้าผู้เสียหายเป็นสามัญชน โทษเป็นเพียงการเสียเงิน"], ["คดีที่ 2", "ช่างสร้างบ้านไม่แข็งแรง บ้านถล่มทับเจ้าของบ้านเสียชีวิต", ["ช่างต้องถูกประหาร", "ช่างสร้างบ้านหลังใหม่ให้", "ปรับเงินเล็กน้อย"], 0, "มาตรา 229: ช่างผู้สร้างจะถูกประหารชีวิต"], ["คดีที่ 3", "ลูกชายทำร้ายร่างกายบิดาของตน", ["ตักเตือน", "ถูกตัดมือ", "ถูกเนรเทศ"], 1, "มาตรา 195: บุตรที่ทำร้ายบิดาจะถูกตัดมือ"], ["คดีที่ 4", "ชายคนหนึ่งปล้นทรัพย์และถูกจับได้", ["ถูกประหารชีวิต", "คืนของแล้วจบ", "จำคุก 1 ปี"], 0, "มาตรา 22: ผู้ปล้นทรัพย์ที่ถูกจับได้จะถูกประหารชีวิต"]],
+  whoami: [["ฟินีเซีย", ["ฉันเป็นนักเดินเรือค้าขายในทะเลเมดิเตอร์เรเนียน", "ฉันมีชื่อเสียงเรื่องสีย้อมผ้าสีม่วง", "ตัวอักษร 22 ตัวของฉันคือต้นแบบ ABC"]], ["อัสซีเรีย", ["กองทัพของฉันน่าเกรงขามที่สุดในยุคนั้น", "ฉันใช้รถศึกและอาวุธเหล็ก", "กษัตริย์ของฉันสร้างหอสมุดที่นีนะเวห์"]], ["ฮีบรู", ["ฉันไม่ได้มีชื่อเสียงจากกองทัพหรือสิ่งก่อสร้าง", "คัมภีร์ของฉันคือไบเบิลภาคพันธสัญญาเดิม", "ฉันนับถือพระเจ้าองค์เดียว รากฐานของ 3 ศาสนาใหญ่"]], ["เปอร์เซีย", ["ฉันเป็นจักรวรรดิที่กว้างใหญ่ที่สุดยุคหนึ่ง", "ฉันแบ่งการปกครองเป็นแคว้น และยอมรับวัฒนธรรมผู้ถูกปกครอง", "ถนนหลวงของฉันยาวจากซูซาถึงซาร์ดิส"]], ["คาลเดีย", ["ฉันถูกเรียกว่าบาบิโลนใหม่", "นักบวชของฉันเชี่ยวชาญดาราศาสตร์", "สวนลอยแห่งบาบิโลนคือสิ่งที่ฉันโด่งดังที่สุด"]], ["ฮิตไทต์", ["ฉันอยู่ในดินแดนอานาโตเลีย (ตุรกีปัจจุบัน)", "ฉันรบกับอียิปต์และทำสนธิสัญญาสันติภาพที่เก่าแก่", "ฉันเป็นชนชาติแรก ๆ ที่ถลุงเหล็กได้"]], ["สุเมเรียน", ["ฉันสร้างนครรัฐ เช่น อูร์ และอูรุก", "ศาสนสถานของฉันเป็นขั้นบันไดชื่อซิกกูแรต", "ฉันประดิษฐ์อักษรรูปลิ่มและเลขฐาน 60"]], ["บาบิโลเนีย", ["ศูนย์กลางของฉันคือเมืองริมแม่น้ำยูเฟรทีส", "กษัตริย์ของฉันรวบรวมเมโสโปเตเมียราว 1,750 ปีก่อน ค.ศ.", "ประมวลกฎหมาย 282 มาตราคือผลงานเด่นของฉัน"]]],
+  hiero: { map: { a: "🦅", b: "🦶", c: "🧺", d: "✋", e: "🪶", f: "🐍", g: "🏺", h: "🌀", i: "🪶", j: "🐍", k: "🧺", l: "🦁", m: "🦉", n: "🌊", o: "🪢", p: "🟫", r: "👄", s: "🧣", t: "🍞", u: "🐣", w: "🐣", x: "🧺🧣", y: "🪶🪶", z: "🔒" }, words: ["NILE", "MUMMY", "PHARAOH", "PAPYRUS", "SPHINX", "PYRAMID", "ROSETTA", "TOMB", "KHUFU", "GIZA"] },
+  debate: ["การศึกษาแบบไหนสร้างคนที่ดีกว่า", "การปกครองแบบไหนทำให้เมืองมั่นคงกว่า", "ชีวิตของผู้หญิงในเมืองไหนดีกว่า", "เมืองไหนทิ้งมรดกให้โลกมากกว่า"],
+  auction: [["📜 กระดาษ", "จีน"], ["🖨️ การพิมพ์", "จีน"], ["💥 ดินปืน", "จีน"], ["🧭 เข็มทิศ", "จีน"], ["📝 ระบบสอบคัดเลือกขุนนาง", "จีน"], ["☯️ คำสอนขงจื๊อ", "จีน"], ["🧱 มาตรฐานเดียวของจิ๋นซี (อักษร เงิน ชั่งตวงวัด)", "จีน"], ["🐫 เส้นทางสายไหม", "จีน (ฮั่น)"]],
+  bingo: [["เลขศูนย์", "ระบบตัวเลขที่ชาวอาหรับนำไปเผยแพร่ในยุโรป"], ["โมเฮนโจดาโร", "เมืองวางผังเป็นตารางของลุ่มแม่น้ำสินธุ"], ["ฮารัปปา", "เมืองสำคัญอีกแห่งของอารยธรรมสินธุ ชื่อเดียวกับชื่ออารยธรรม"], ["พระเวท", "คัมภีร์ศาสนาของชาวอารยัน"], ["วรรณะ", "ระบบแบ่งชนชั้นตามกำเนิด 4 กลุ่ม"], ["พระพรหม", "เทพผู้สร้างในตรีมูรติ"], ["พระวิษณุ", "เทพผู้รักษา อวตารเป็นพระราม"], ["พระศิวะ", "เทพผู้ทำลาย ในตรีมูรติ"], ["พระพุทธเจ้า", "ผู้ทรงสอนอริยสัจ 4"], ["พระเจ้าอโศก", "กษัตริย์ราชวงศ์โมริยะ ผู้ส่งสมณทูตเผยแผ่พระพุทธศาสนา"], ["คุปตะ", "ราชวงศ์ยุคทองของศิลปวิทยาการอินเดีย"], ["รามายณะ", "มหากาพย์ต้นเค้าของรามเกียรติ์"], ["มหาภารตะ", "มหากาพย์สงครามระหว่างตระกูลเการพและปาณฑพ"], ["สันสกฤต", "ภาษาโบราณที่ไทยยืมคำมาใช้มาก เช่น ราชาศัพท์"], ["สินธุ", "แม่น้ำต้นกำเนิดอารยธรรมแรกของอินเดีย"], ["อารยัน", "ชนกลุ่มที่อพยพเข้ามา นำระบบวรรณะและพระเวท"]],
+  silk: { cities: ["🏯 ฉางอาน (จีน): ผ้าไหม กระดาษ เครื่องเคลือบ", "🏔️ ซามาร์คันด์ (เอเชียกลาง): ม้า ผลไม้แห้ง", "🕌 เปอร์เซีย: พรม เครื่องเงิน", "🪷 อินเดีย: เครื่องเทศ ฝ้าย ตัวเลข", "🏛️ อเล็กซานเดรีย (อียิปต์–กรีก): ตำราวิชาการ แก้ว", "🦅 โรม: เหรียญทอง ไวน์ แก้ว"],
+    events: [["🌪️ พายุทราย", "หยุด 1 รอบ หรือจ่ายสินค้า 1 อย่างจ้างคนนำทาง"], ["🏴‍☠️ โจรปล้น", "เสียสินค้า 1 อย่าง ยกเว้นกลุ่มที่เคยจ้างทหารคุ้มกัน"], ["🛍️ ตลาดใหญ่ที่ซามาร์คันด์", "แลกสินค้ากับกลุ่มอื่นได้ 1 ครั้ง"], ["🧘 พระภิกษุร่วมเดินทาง", "ได้ “พระพุทธศาสนา” ติดตัวไปเผยแผ่ (+1 ความคิด)"], ["📚 นักปราชญ์ร่วมทาง", "ได้ “ตำราคณิตศาสตร์/ดาราศาสตร์” (+1 ความรู้)"], ["🗿 ช่างปั้นจากคันธาระ", "ได้ “ศิลปะกรีก–พุทธ” (+1 ศิลปะ)"], ["🤒 โรคระบาดในกองคาราวาน", "หยุด 1 รอบ และบันทึกว่าโรคก็เดินทางตามเส้นทางการค้า"], ["🧭 ได้เข็มทิศจากพ่อค้าจีน", "เลือกเส้นทางลัดได้ +1 สินค้า"]] },
+};
+
+</script><script>
+(function () {
+const C = window.COURSE, P = window.PERIODS, G = window.GAMEDATA, ART = window.ART;
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const store = { get(k, d) { try { const v = localStorage.getItem("ys33103-" + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("ys33103-" + k, JSON.stringify(v)); } catch (e) {} } };
+const app = $("#app");
+(function injectExtra() { const E = window.EXTRA || {}; P.forEach(p => { const x = E[p.no]; if (!x || p._x) return; p._x = 1;
+  const add = [{ k: "visual", ...x.visual }]; if (x.visual2) add.push({ k: "visual", ...x.visual2 });
+  add.push({ k: "content", h: x.deep.h, pts: x.deep.pts, art: x.deep.art }); add.push({ k: "memo", ...x.memo });
+  const gi = p.slides.findIndex(s => s.k === "game"); p.slides.splice(gi < 0 ? p.slides.length - 1 : gi, 0, ...add); }); })();
+function toast(t) { const e = $("#toast"); e.textContent = t; e.classList.add("on"); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove("on"), 1400); }
+
+/* ================= สถานะห้องเรียน ================= */
+let classes = store.get("classes", ["ม.6/1"]), cur = store.get("cur", classes[0]);
+let K; // ข้อมูลห้องปัจจุบัน
+function loadClass() { K = store.get("class-" + cur, { n: 40, absent: [], used: [], groups: [], ng: 6, mode: "group", gs: [0, 0, 0, 0, 0, 0, 0, 0], ind: {} }); }
+function saveClass() { store.set("class-" + cur, K); drawMini(); }
+loadClass();
+const present = () => { const a = []; for (let i = 1; i <= K.n; i++) if (!K.absent.includes(i)) a.push(i); return a; };
+let lastPick = null;
+function pickNumber() {
+  let pool = present().filter(n => !K.used.includes(n));
+  if (!pool.length) { K.used = []; pool = present(); toast("สุ่มครบทุกคนแล้ว เริ่มรอบใหม่"); }
+  if (!pool.length) return null;
+  const n = pool[Math.floor(Math.random() * pool.length)]; K.used.push(n); lastPick = n; saveClass(); return n;
+}
+function addScore(target, pts) { // target: {g:i} | {n:num}
+  if (target.g != null) K.gs[target.g] = (K.gs[target.g] || 0) + pts; else if (target.n) K.ind[target.n] = (K.ind[target.n] || 0) + pts;
+  saveClass(); toast((target.g != null ? `กลุ่ม ${target.g + 1}` : `เลขที่ ${target.n}`) + (pts > 0 ? ` +${pts}` : ` ${pts}`)); if ($("#m-score").classList.contains("on")) drawScore();
+}
+function drawMini() {
+  const m = $("#mini"); if (!m) return; if (!location.hash.startsWith("#p")) { m.innerHTML = ""; return; }
+  m.innerHTML = K.mode === "group" ? K.gs.slice(0, K.ng).map((v, i) => `<span class="c${i + 1}">กลุ่ม ${i + 1}: ${v}</span>`).join("")
+    : Object.entries(K.ind).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, v], i) => `<span class="c${i + 1}">${["🥇", "🥈", "🥉"][i]} ${k}: ${v}</span>`).join("");
+}
+/* ปุ่มให้คะแนนในเกม */
+function awardBar(label = "ให้คะแนน", pts = [1]) {
+  const d = document.createElement("div"); d.className = "award";
+  const draw = () => {
+    d.innerHTML = `<b>🏆 ${label}:</b> ` + (K.mode === "group"
+      ? Array.from({ length: K.ng }, (_, i) => pts.map(p => `<button class="btn sm c${i + 1}" data-g="${i}" data-p="${p}">กลุ่ม ${i + 1} +${p}</button>`).join(" ")).join(" ")
+      : `<input type="number" class="an" style="width:90px" placeholder="เลขที่" value="${lastPick || ""}"> ${pts.map(p => `<button class="btn sm ok" data-p="${p}">+${p}</button>`).join(" ")}`);
+  };
+  draw();
+  d.onclick = e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.g != null) addScore({ g: +b.dataset.g }, +b.dataset.p); else addScore({ n: +$(".an", d).value }, +b.dataset.p); };
+  d.refresh = draw; return d;
+}
+/* ปุ่มสุ่มเลขที่ในบรรทัด */
+function inlinePick(btnText = "🎲 สุ่มคนตอบ") {
+  const s = document.createElement("span"); s.className = "row"; s.innerHTML = `<button class="btn sm b">${btnText}</button><b class="pn" style="font-size:24px;color:var(--a)"></b><button class="btn sm ghost ab" style="display:none">ไม่มา → สุ่มใหม่</button>`;
+  const go = () => { const out = $(".pn", s); let k = 0; const iv = setInterval(() => { out.textContent = "เลขที่ " + (1 + Math.floor(Math.random() * K.n)); if (++k > 10) { clearInterval(iv); const n = pickNumber(); out.textContent = n ? "เลขที่ " + n : "ไม่มีคน"; $(".ab", s).style.display = n ? "" : "none"; } }, 55); };
+  $(".b", s).onclick = go;
+  $(".ab", s).onclick = () => { if (lastPick && !K.absent.includes(lastPick)) { K.absent.push(lastPick); K.used = K.used.filter(x => x !== lastPick); saveClass(); toast(`บันทึกเลขที่ ${lastPick} ไม่มา`); } go(); };
+  return s;
+}
+
+/* ================= หน้าสารบัญ ================= */
+function home() {
+  document.body.style.setProperty("--bg", "#f6f1e6"); document.title = C.title + " · ห้องเรียนครู";
+  $("#dock").style.display = "none"; $("#mini").innerHTML = "";
+  app.innerHTML = `<div class="home">
+  <div class="cover"><div><div class="sub">${C.school} · ${C.term}</div><h1>🏛️ ${C.title}</h1><div class="sub">เว็บสำหรับครูใช้สอน 14 คาบ · เลือกหน่วย เลือกคาบ แล้วสอนได้ทันที</div>
+    <div class="who"><span>👩‍🏫 ${C.teacher}</span><span>📚 ${C.dept}</span><span>🗓️ ภาคเรียนที่ 1</span></div></div>
+    <div class="arts">${["hourglass", "magnifier", "ziggurat", "pyramid", "column", "lantern"].map(a => `<div>${ART[a]}</div>`).join("")}</div></div>
+  <div class="qnav"><a href="#u1">⏳ หน่วยที่ 1</a><a href="#u2">🔎 หน่วยที่ 2</a><a href="#u3">🏺 หน่วยที่ 3</a><button data-m="rand">🎲 สุ่มเลขที่</button><button data-m="group">👥 แบ่งกลุ่ม</button><button data-m="score">🏆 คะแนน</button><button data-m="timer">⏱️ จับเวลา</button><button data-m="setup">⚙️ ตั้งค่าห้อง (${esc(cur)})</button></div>
+  ${C.units.map(u => `<section class="unit" id="u${u.no}" style="--uc:${u.c}"><div class="uh"><div class="badge">${ART[u.art]}</div><div><small>หน่วยการเรียนรู้ที่ ${u.no} · ${u.ind} · ${u.periods.length} คาบ</small><h2>${u.title}</h2></div></div>
+    <div class="pgrid">${u.periods.map(no => { const p = P[no - 1]; return `<a class="pcard" href="#p${no}" style="--pc:${p.theme.a};--pbg:${p.theme.bg}"><div class="th">${ART[p.theme.art]}</div><div><b>คาบที่ ${no}</b><h3>${p.title}</h3><div class="g">🎮 ${p.game}</div></div></a>`; }).join("")}</div></section>`).join("")}
+  <div class="extra"><h3>🗂️ คาบที่เหลือของภาคเรียน (ครูบริหารเอง)</h3>
+    <p>เว็บนี้ครอบคลุมเนื้อหาครบ 3 หน่วยใน 14 คาบ คาบที่เหลือใช้สำหรับ: สอบกลางภาค–ปลายภาค · ทำงานกลุ่มชิ้นงานที่ 1–3 · นำเสนอพิพิธภัณฑ์อารยธรรมออนไลน์ · ทบทวนก่อนสอบ (ใช้ “จับฉลาก” แบ่งอารยธรรมให้กลุ่ม และใช้เกมในคาบใดก็ได้ทบทวนซ้ำ)</p>
+    <div class="row"><button class="btn b" data-m="lot">🎟️ จับฉลากอารยธรรมให้กลุ่ม</button></div></div>
+  <p style="text-align:center;color:#8a7f68;margin-top:26px">${C.teacher} · ${C.dept} · ${C.school}</p></div>`;
+  $$("[data-m]", app).forEach(b => b.onclick = () => openModal(b.dataset.m));
+  $$(".qnav a", app).forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.getAttribute("href").slice(1)).scrollIntoView({ behavior: "smooth" }); });
+  window.scrollTo(0, 0);
+}
+
+/* ================= หน้าคาบ ================= */
+let curP = null, si = 0;
+function lesson(no, s) {
+  const p = P[no - 1]; if (!p) return home();
+  if (curP !== p) { curP = p; si = 0; }
+  if (s != null) si = s;
+  const th = p.theme; const root = document.body.style;
+  root.setProperty("--a", th.a); root.setProperty("--b", th.b); root.setProperty("--bg", th.bg);
+  document.title = `คาบที่ ${no} ${p.title}`;
+  const slides = [{ k: "title" }, ...p.slides];
+  si = Math.max(0, Math.min(si, slides.length - 1));
+  $("#dock").style.display = "flex";
+  app.innerHTML = `<div class="lesson"><div class="lbar"><a href="#home">☰ สารบัญ</a><div class="t">คาบที่ ${no} · ${p.title}</div><div class="dots">${slides.map((_, i) => `<i class="${i === si ? "on" : ""}" data-i="${i}" title="สไลด์ ${i + 1}"></i>`).join("")}</div><button data-m="slides">📑 ${si + 1}/${slides.length}</button></div><div class="stage"><div class="slide" id="slide"></div></div></div>`;
+  $$(".dots i", app).forEach(d => d.onclick = () => go(+d.dataset.i));
+  $(".lbar [data-m]", app).onclick = () => openModal("slides");
+  renderSlide(p, slides[si], $("#slide"));
+  drawMini();
+}
+function go(i) { const n = curP.slides.length + 1; if (i < 0 || i >= n) { if (i >= n && curP.no < P.length) location.hash = "#p" + (curP.no + 1); return; } si = i; lesson(curP.no); $(".stage").scrollTop = 0; }
+
+function renderSlide(p, s, el) {
+  const side = a => a ? `<div class="side">${ART[a]}</div>` : "";
+  const u = C.units[p.unit - 1];
+  switch (s.k) {
+    case "title":
+      el.innerHTML = `<div class="title"><div><span class="k">หน่วยที่ ${u.no} ${u.title} · ${u.ind}</span><h1>คาบที่ ${p.no}<br>${p.title}</h1>
+        <h3>🎯 เป้าหมายวันนี้</h3><ul>${p.obj.map(o => `<li>${o}</li>`).join("")}</ul><div class="game">🎮 เกมประจำคาบ: ${p.game}</div>
+        <div class="credit">${C.teacher} · ${C.dept} · ภาคเรียนที่ 1</div></div><div>${ART[p.theme.art]}</div></div>`; break;
+    case "hook":
+      el.innerHTML = `<h2>💭 ${s.h}</h2><div class="hook"><div><div class="q">${s.q}</div><div class="note">👉 ${s.note || ""}</div><div id="ip" style="margin-top:16px"></div></div><div>${ART[s.art]}</div></div>`;
+      $("#ip").append(inlinePick()); break;
+    case "content":
+      el.innerHTML = `<h2>${s.h}</h2><div class="${s.art ? "two" : ""}"><div>${s.lead ? `<div class="lead">${s.lead}</div>` : ""}<div class="pts">${s.pts.map(x => `<div class="pt"><div class="ic">${x[0]}</div><div><b>${x[1]}</b><span>${x[2]}</span></div></div>`).join("")}</div>
+        ${s.timeline ? `<div class="tl">${s.timeline.map(t => `<div><b>${t[0]}</b>${t[1]}</div>`).join("")}</div>` : ""}${s.tip ? `<div class="tip">💡 ${s.tip}</div>` : ""}</div>${side(s.art)}</div>`; break;
+    case "cards":
+      el.innerHTML = `<h2>${s.h}</h2><div class="${s.art ? "two" : ""}"><div><div class="cards">${s.cards.map(c => `<div class="cardx"><div class="ic">${c[0]}</div><b>${c[1]}</b><span>${c[2]}</span></div>`).join("")}</div>${s.tip ? `<div class="tip">💡 ${s.tip}</div>` : ""}</div>${side(s.art)}</div>`; break;
+    case "table":
+      el.innerHTML = `<h2>${s.h}</h2><table class="tb"><tr>${s.head.map(h => `<th>${h}</th>`).join("")}</tr>${s.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</table>${s.tip ? `<div class="tip">💡 ${s.tip}</div>` : ""}`; break;
+    case "steps":
+      el.innerHTML = `<h2>${s.h}</h2><p style="color:#6b6b6b;margin-top:-8px">แตะแต่ละขั้นเพื่อเปิดรายละเอียด (ให้นักเรียนทายก่อนได้) · <button class="btn sm ghost" id="openAll">เปิดทั้งหมด</button></p><div class="stepsx">${s.steps.map((x, i) => `<div class="stepx hide"><div class="n">${s.num ? i + 1 : x[0].split(" ")[0]}</div><div><b>${s.num ? x[0] : x[0].split(" ").slice(1).join(" ")}</b><div class="d">${x[1]}</div></div></div>`).join("")}</div>`;
+      $$(".stepx", el).forEach(x => x.onclick = () => x.classList.toggle("hide")); $("#openAll").onclick = () => $$(".stepx", el).forEach(x => x.classList.remove("hide")); break;
+    case "quick": {
+      el.innerHTML = `<h2>⚡ ${s.h}</h2><p style="margin-top:-8px">สุ่มเลขที่ตอบทีละข้อ แล้วแตะ “เฉลย”</p><div class="qlist">${s.qs.map((q, i) => `<div class="qitem"><span class="x"><b>${i + 1}.</b> ${q[0]} <span class="ans" style="display:none">→ ${q[1]}</span></span><span class="pk"></span><button class="btn sm ghost">เฉลย</button></div>`).join("")}</div>`;
+      $$(".qitem", el).forEach(q => { $(".pk", q).append(inlinePick("🎲")); $(".btn.ghost", q).onclick = () => $(".ans", q).style.display = "inline"; });
+      el.append(awardBar()); break; }
+    case "think":
+      el.innerHTML = `<h2>🤔 ${s.h}</h2><div class="qlist">${s.qs.map((q, i) => `<div class="qitem"><span class="x"><b>${i + 1}.</b> ${q}</span><span class="pk"></span></div>`).join("")}</div>`;
+      $$(".qitem", el).forEach(q => $(".pk", q).append(inlinePick("🎲"))); el.append(awardBar()); break;
+    case "exit":
+      el.innerHTML = `<h2>📝 ${s.h}</h2><div class="recall">${s.recall.map(r => `<div>${r}</div>`).join("")}</div><h3>Exit Ticket (ตอบใน Google Classroom หรือสุ่มตอบปากเปล่า)</h3><div class="qlist">${s.qs.map((q, i) => `<div class="qitem"><span class="x"><b>${i + 1}.</b> ${q}</span><span class="pk"></span></div>`).join("")}</div>
+        <div class="row" style="margin-top:16px">${p.no < P.length ? `<a class="btn b" href="#p${p.no + 1}" style="text-decoration:none">ไปคาบที่ ${p.no + 1} ▶</a>` : ""}<a class="btn ghost" href="#home" style="text-decoration:none">☰ กลับสารบัญ</a></div>`;
+      $$(".qitem", el).forEach(q => $(".pk", q).append(inlinePick("🎲"))); break;
+    case "visual":
+      el.innerHTML = `<h2>🖼️ ${s.h}</h2><div class="vis"><div class="vbig">${ART[s.art] || ""}</div><div class="vnotes"><h3>👀 ชวนสังเกต</h3>${s.notes.map((n, i) => `<div class="qitem"><span class="x"><b>${i + 1}.</b> ${n}</span></div>`).join("")}<div id="vp"></div></div></div>`;
+      $("#vp").append(inlinePick("🎲 สุ่มคนอธิบายภาพ")); $(".vbig", el).onclick = () => $(".vbig", el).classList.toggle("full"); break;
+    case "memo":
+      el.innerHTML = `<h2>🧠 ${s.h}</h2><p style="margin-top:-8px">แตะการ์ดเพื่อเปิดเทคนิคจำ แล้วให้ทั้งห้องท่องตาม</p><div class="memo">${s.items.map(m => `<div class="mcard"><b>${m[0]}</b><span>${m[1]}</span></div>`).join("")}</div>`;
+      $$(".mcard", el).forEach(c => c.onclick = () => c.classList.toggle("open")); break;
+    case "game":
+      el.innerHTML = `<h2>${s.h}</h2><div class="how">${s.how.map((h, i) => `<div><b>${i + 1}.</b> ${h}</div>`).join("")}</div><div class="gbox" id="gb"></div>`;
+      GAMES[s.game]($("#gb"), s); break;
+  }
+}
+
+/* ================= เกม 14 แบบ ================= */
+const GAMES = {
+  timeline(box) {
+    let cards = [];
+    box.innerHTML = `<div class="row"><label>จำนวนการ์ด <select id="tn"><option>4</option><option selected>6</option><option>8</option></select></label><button class="btn b" id="deal">🃏 แจกการ์ด</button><button class="btn" id="ans">✅ เฉลยลำดับ</button><button class="btn ghost" data-m="timer60">⏱️ 60 วิ</button></div><div class="tcards" id="tc" style="margin-top:14px"></div>`;
+    $("#deal", box).onclick = () => { cards = shuffle(G.timeline).slice(0, +$("#tn", box).value); $("#tc", box).innerHTML = cards.map((c, i) => `<div><em>การ์ด ${"ABCDEFGH"[i]}</em>${c[0]}</div>`).join(""); };
+    $("#ans", box).onclick = () => { if (!cards.length) return; $("#tc", box).innerHTML = cards.slice().sort((a, b) => a[1] - b[1]).map((c, i) => `<div><em>ลำดับ ${i + 1} · การ์ด ${"ABCDEFGH"[cards.indexOf(c)]}</em>${c[0]}<small>${c[2]}</small></div>`).join(""); };
+    $("[data-m]", box).onclick = () => startTimer(60);
+    box.append(inlinePick("🎲 สุ่มคนถือการ์ด")); box.append(awardBar("ทั้งห้อง/กลุ่มที่ช่วยได้ดี"));
+  },
+  escape(box, s) {
+    box.innerHTML = s.data.map((d, i) => `<div class="qitem" style="margin-bottom:8px;background:#f6f1e6"><span class="x">${d[0]}</span><input type="text" inputmode="numeric" style="width:110px" data-i="${i}"><b data-r="${i}" style="font-size:28px;width:44px;text-align:center"></b></div>`).join("") +
+      `<div class="row" style="margin-top:8px"><button class="btn ghost" id="hint">💡 เฉลยทุกด่าน</button><button class="btn b" id="t5">⏱️ จับเวลา 5 นาที</button></div><div id="code" class="bigq"></div>`;
+    const chk = () => { let code = "", ok = 0; $$("input", box).forEach(inp => { const d = s.data[+inp.dataset.i], g = inp.value.trim() === d[1]; $(`[data-r="${inp.dataset.i}"]`, box).textContent = inp.value ? (g ? "🔓" + d[2] : "❌") : "🔒"; if (g) { ok++; code += d[2]; } });
+      $("#code", box).innerHTML = ok === 4 ? `🎉 ปลดล็อกครบ! รหัสลับ = <b style="color:var(--a)">${code}</b> — เมืองที่การล่มสลายใน ค.ศ. 476 ทำให้สมัยโบราณสิ้นสุด` : `ปลดล็อกแล้ว ${ok}/4`; };
+    box.oninput = chk; chk();
+    $("#hint", box).onclick = () => { $$("input", box).forEach(inp => inp.value = s.data[+inp.dataset.i][1]); chk(); };
+    $("#t5", box).onclick = () => startTimer(300);
+    box.append(awardBar("กลุ่มที่ปลดล็อกได้", [3, 2, 1]));
+  },
+  corners(box) {
+    const D = G.corners; let order = shuffle(D.items), i = -1;
+    box.innerHTML = `<div class="row"><button class="btn b" id="nx">▶ การ์ดถัดไป</button><button class="btn" id="sh">✅ เฉลยมุม</button><button class="btn ghost" id="t10">⏱️ 10 วิ</button><span id="pos"></span></div><div class="bigq" id="ev">กด “การ์ดถัดไป” เพื่อเริ่ม</div><div class="corners">${D.labels.map((l, j) => `<div data-c="${j}">${j + 1}<br>${l}</div>`).join("")}</div>`;
+    $("#nx", box).onclick = () => { i = (i + 1) % order.length; $("#ev", box).textContent = "📜 " + order[i][0]; $("#pos", box).textContent = `${i + 1}/${order.length}`; $$(".corners div", box).forEach(d => d.classList.remove("hit")); };
+    $("#sh", box).onclick = () => { if (i < 0) return; $$(".corners div", box).forEach(d => d.classList.toggle("hit", +d.dataset.c === order[i][1])); };
+    $("#t10", box).onclick = () => startTimer(10);
+    box.append(inlinePick("🎲 สุ่มคนอธิบาย")); box.append(awardBar());
+  },
+  casefile(box) {
+    box.innerHTML = `<div class="files">${G.casefile.map((f, i) => `<div class="file closed" data-i="${i}">${f[0]}<br><small style="font-size:15px">แตะเพื่อเปิด</small></div>`).join("")}</div><p style="margin-top:12px">ขั้นของวิธีการทางประวัติศาสตร์: ${G.steps5.map(s => `<span class="pill" style="background:#efe6ff;border-radius:8px;padding:2px 8px;margin:2px;display:inline-block">${s}</span>`).join("")}</p>`;
+    $$(".file", box).forEach(f => f.onclick = () => { const d = G.casefile[+f.dataset.i];
+      if (f.classList.contains("closed")) { f.classList.remove("closed"); f.innerHTML = `<b>${d[0]}</b><div>${d[1]}</div><button class="btn sm b" style="margin-top:8px">เฉลยขั้น</button>`; $("button", f).onclick = e => { e.stopPropagation(); e.target.outerHTML = `<div class="st">ขั้นที่ ${G.steps5[d[2]]}</div>`; }; } });
+    box.append(inlinePick("🎲 สุ่มคนอธิบาย")); box.append(awardBar());
+  },
+  jeopardy(box) {
+    const J = G.jeopardy;
+    box.innerHTML = `<div class="jgrid">${J.cats.map(c => `<div class="h">${c}</div>`).join("")}${[0, 1, 2].map(r => [0, 1, 2].map(c => `<button data-c="${c}" data-r="${r}">${(r + 1) * 100}${r === 2 ? "⭐" : ""}</button>`).join("")).join("")}</div><div id="jq"></div>`;
+    $$(".jgrid button", box).forEach(b => b.onclick = () => { const q = J.q[+b.dataset.c][+b.dataset.r], val = (+b.dataset.r + 1) * (b.dataset.r === "2" ? 2 : 1); b.classList.add("used");
+      $("#jq", box).innerHTML = `<div class="bigq">❓ ${q[0]} <small style="color:#c58b1c">(${val} คะแนน)</small></div><button class="btn b" id="jr">เฉลย</button><div id="ja"></div>`;
+      $("#jr", box).onclick = () => $("#ja", box).innerHTML = `<div class="reveal">✔ ${q[1]}</div>`;
+      $("#jq", box).append(awardBar("กลุ่มที่ตอบถูก", [val])); });
+  },
+  factfake(box) {
+    let order = shuffle(G.factfake), i = 0;
+    const draw = () => { const f = order[i]; box.innerHTML = `<div class="row" style="justify-content:space-between"><b>ข้อ ${i + 1}/${order.length}</b><span></span></div><div class="bigq">📣 “${f[0]}”</div>
+      <div class="row"><span style="font-size:40px">👍 จริง &nbsp; 👎 แต่ง</span><button class="btn b" id="rv">เฉลย</button><button class="btn ghost" id="nx">ข้อต่อไป ▶</button></div><div id="ra"></div>`;
+      $("#rv", box).onclick = () => $("#ra", box).innerHTML = `<div class="reveal" style="${f[1] ? "" : "background:#fbe7e7;border-color:#b23b3b"}">${f[1] ? "👍 จริง" : "👎 ไม่จริง / แต่ง"} — ${f[2]}</div>`;
+      $("#nx", box).onclick = () => { i = (i + 1) % order.length; draw(); };
+      box.append(inlinePick("🎲 สุ่มคนบอกวิธีตรวจ")); box.append(awardBar()); };
+    draw();
+  },
+  court(box) {
+    box.innerHTML = `<div class="row" style="margin-bottom:10px"><b>👨‍⚖️ คณะผู้พิพากษา:</b><span id="judges"></span><button class="btn sm b" id="pj">🎲 สุ่ม 3 คน</button></div>` + G.court.map((k, i) => `<div class="gbox" style="background:#fbf3ea"><div class="bigq" style="font-size:clamp(20px,2.4vw,30px)">⚖️ <b>${k[0]}</b> ${k[1]}</div><div class="row">${k[2].map((o, j) => `<button class="btn ghost" data-i="${i}" data-j="${j}">${"กขค"[j]}. ${o}</button>`).join("")}</div><div data-a="${i}"></div></div>`).join("");
+    $("#pj", box).onclick = () => { const a = [pickNumber(), pickNumber(), pickNumber()].filter(Boolean); $("#judges", box).innerHTML = a.map(n => `<b style="font-size:22px;margin:0 6px">เลขที่ ${n}</b>`).join(""); };
+    box.onclick = e => { const b = e.target.closest("[data-j]"); if (!b) return; const k = G.court[+b.dataset.i], ok = +b.dataset.j === k[3];
+      $$(`[data-i="${b.dataset.i}"]`, box).forEach((x, j) => { x.className = "btn " + (j === k[3] ? "ok" : (x === b ? "no" : "ghost")); });
+      $(`[data-a="${b.dataset.i}"]`, box).innerHTML = `<div class="reveal">${ok ? "✔ ตัดสินตรงกับกฎหมายฮัมมูราบี" : "✘ กฎหมายฮัมมูราบีตัดสินต่างออกไป"} — ${k[4]}<br>🇹🇭 คิดต่อ: กฎหมายไทยวันนี้ตัดสินอย่างไร?</div>`; };
+    box.append(awardBar("ผู้พิพากษา/กลุ่มที่ให้เหตุผลดี"));
+  },
+  whoami(box) {
+    let order = shuffle(G.whoami), i = 0, shown = 1;
+    const draw = () => { const w = order[i]; box.innerHTML = `<div class="row" style="justify-content:space-between"><b>ปริศนาที่ ${i + 1}/${order.length}</b><span>คะแนนตอนนี้: <b style="font-size:26px;color:#c58b1c">${4 - shown}</b></span></div>
+      <div class="qlist" style="margin:10px 0">${w[1].map((c, j) => `<div class="qitem" style="${j < shown ? "" : "opacity:.25;filter:blur(4px)"}"><b>คำใบ้ ${j + 1}</b>&nbsp; ${c}</div>`).join("")}</div>
+      <div class="row"><button class="btn b" id="more" ${shown >= 3 ? "disabled" : ""}>➕ เปิดคำใบ้ถัดไป</button><button class="btn" id="ans">ฉันคือ…?</button><button class="btn ghost" id="nx">ปริศนาถัดไป ▶</button></div><div id="wa"></div>`;
+      $("#more", box).onclick = () => { shown = Math.min(3, shown + 1); draw(); };
+      $("#ans", box).onclick = () => $("#wa", box).innerHTML = `<div class="reveal" style="font-size:34px">🎭 ${w[0]}</div>`;
+      $("#nx", box).onclick = () => { i = (i + 1) % order.length; shown = 1; draw(); };
+      box.append(awardBar("กลุ่มที่ทายถูก", [4 - shown])); };
+    draw();
+  },
+  hiero(box) {
+    const H = G.hiero; let w = "";
+    const enc = s => [...s.toLowerCase()].map(c => H.map[c] || c).join(" ");
+    box.innerHTML = `<div class="row"><button class="btn b" id="nw">🎲 สุ่มคำลับ</button><button class="btn" id="sa">✅ เฉลย</button><button class="btn ghost" id="t2">⏱️ 2 นาที</button><input id="own" placeholder="หรือพิมพ์คำเอง (อังกฤษ)" style="width:220px"></div>
+      <div class="hglyph" id="hg" style="margin-top:12px">❓ ❓ ❓</div><div id="ha"></div><h3 style="margin-top:14px">ตารางอักษร (แบบจำลองเพื่อกิจกรรม)</h3><div class="hmap">${Object.entries(H.map).map(([k, v]) => `<span><b>${k.toUpperCase()}</b> ${v}</span>`).join("")}</div>
+      <p style="font-size:15px;color:#6b6b6b">อักษรไฮโรกลิฟิกจริงมีหลายร้อยตัว ทั้งแทนเสียงและความหมาย มักไม่เขียนสระ และชื่อกษัตริย์อยู่ในวงรีคาร์ทูช</p>`;
+    const show = s => { w = s; $("#hg", box).textContent = enc(s); $("#ha", box).innerHTML = ""; };
+    $("#nw", box).onclick = () => show(H.words[Math.floor(Math.random() * H.words.length)]);
+    $("#own", box).oninput = e => show(e.target.value.replace(/[^a-zA-Z]/g, ""));
+    $("#sa", box).onclick = () => { if (w) $("#ha", box).innerHTML = `<div class="reveal" style="font-size:34px;text-align:center">${w.toUpperCase()}</div>`; };
+    $("#t2", box).onclick = () => startTimer(120);
+    box.append(awardBar("กลุ่มที่ถอดได้", [2, 1]));
+  },
+  debate(box) {
+    let teams = null, r = 0;
+    box.innerHTML = `<div class="row"><button class="btn b" id="split">🎲 สุ่มแบ่งฝ่าย</button><button class="btn" id="topic">▶ หัวข้อถัดไป</button><button class="btn ghost" id="t30">⏱️ 30 วิ</button></div><div class="bigq" id="tp">กดสุ่มแบ่งฝ่ายก่อน</div><div class="teams" id="tm"></div><div class="row" style="margin-top:12px"><button class="btn" id="sa">🎤 สุ่มผู้พูดเอเธนส์</button><b id="sa1" style="font-size:24px"></b><button class="btn no" id="ss">🎤 สุ่มผู้พูดสปาร์ตา</button><b id="ss1" style="font-size:24px"></b></div>
+      <div class="row" style="margin-top:12px"><b>โหวตรอบนี้:</b><button class="btn" id="va">🏛️ เอเธนส์ +1</button><button class="btn no" id="vs">🛡️ สปาร์ตา +1</button><span id="sc" style="font-size:26px;font-family:Mitr"></span></div>`;
+    const sc = store.get("debate-" + cur, [0, 0]);
+    const drawSc = () => $("#sc", box).textContent = `เอเธนส์ ${sc[0]} : ${sc[1]} สปาร์ตา`; drawSc();
+    const drawT = () => { if (!teams) return; $("#tm", box).innerHTML = `<div style="background:#1f4e8c"><h3>🏛️ เอเธนส์ (${teams[0].length})</h3>${teams[0].join(", ")}</div><div style="background:#8e1b1b"><h3>🛡️ สปาร์ตา (${teams[1].length})</h3>${teams[1].join(", ")}</div>`; };
+    $("#split", box).onclick = () => { const a = shuffle(present()), h = Math.ceil(a.length / 2); teams = [a.slice(0, h).sort((x, y) => x - y), a.slice(h).sort((x, y) => x - y)]; drawT(); };
+    $("#topic", box).onclick = () => { $("#tp", box).textContent = `รอบที่ ${r % 4 + 1}: ${G.debate[r % 4]}`; r++; };
+    const sp = (t, out) => { if (!teams) return toast("กดสุ่มแบ่งฝ่ายก่อน"); const n = teams[t][Math.floor(Math.random() * teams[t].length)]; lastPick = n; $(out, box).textContent = "เลขที่ " + n; };
+    $("#sa", box).onclick = () => sp(0, "#sa1"); $("#ss", box).onclick = () => sp(1, "#ss1");
+    $("#va", box).onclick = () => { sc[0]++; store.set("debate-" + cur, sc); drawSc(); }; $("#vs", box).onclick = () => { sc[1]++; store.set("debate-" + cur, sc); drawSc(); };
+    $("#t30", box).onclick = () => startTimer(30);
+    const rs = document.createElement("button"); rs.className = "btn sm ghost"; rs.textContent = "ล้างคะแนนโต้วาที"; rs.style.marginTop = "10px"; rs.onclick = () => { sc[0] = sc[1] = 0; store.set("debate-" + cur, sc); drawSc(); }; box.append(rs);
+  },
+  roman(box) {
+    const toR = n => { const m = [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]]; let s = ""; for (const [v, r] of m) while (n >= v) { s += r; n -= v; } return s; };
+    const years = [[476, "โรมันตะวันตกล่มสลาย"], [1453, "เสียกรุงคอนสแตนติโนเปิล"], [313, "โรมยอมรับคริสต์ศาสนา"], [1782, "สถาปนากรุงรัตนโกสินทร์"], [2027, "ปีนี้ (ค.ศ.)"], [622, "เริ่มฮิจเราะห์ศักราช"]];
+    let cur2 = null, lvl = 1;
+    box.innerHTML = `<div class="row"><button class="btn" data-l="1">ง่าย (1–20)</button><button class="btn" data-l="2">กลาง (20–100)</button><button class="btn b" data-l="3">ปีโรมัน</button><button class="btn ghost" data-l="4">กลับด้าน: เลข → โรมัน</button></div>
+      <div class="roman" id="rm">?</div><div id="rh" style="text-align:center;font-size:20px"></div><div class="row" style="justify-content:center"><button class="btn ok" id="ra">✅ เฉลย</button></div><div id="rans" style="text-align:center"></div>
+      <p style="text-align:center;font-size:20px">I=1 · V=5 · X=10 · L=50 · C=100 · D=500 · M=1000 · ตัวเล็กหน้าตัวใหญ่ = ลบ (IV=4, IX=9, XL=40, XC=90, CD=400, CM=900)</p>`;
+    $$("[data-l]", box).forEach(b => b.onclick = () => { lvl = +b.dataset.l; let n, hint = "";
+      if (lvl === 1) n = 1 + Math.floor(Math.random() * 20); else if (lvl === 2) n = 20 + Math.floor(Math.random() * 81); else { const y = years[Math.floor(Math.random() * years.length)]; n = y[0]; hint = "💡 ใบ้: " + y[1]; }
+      if (lvl === 4) n = 1 + Math.floor(Math.random() * 99);
+      cur2 = n; $("#rm", box).textContent = lvl === 4 ? n : toR(n); $("#rh", box).textContent = lvl === 4 ? "เขียนเป็นตัวเลขโรมัน" : hint; $("#rans", box).innerHTML = ""; });
+    $("#ra", box).onclick = () => { if (cur2 == null) return; $("#rans", box).innerHTML = `<div class="reveal" style="display:inline-block;font-size:34px">${lvl === 4 ? toR(cur2) : cur2}</div>`; };
+    box.append(inlinePick()); box.append(awardBar());
+  },
+  auction(box) {
+    const key = "auction-" + cur; let A = store.get(key, null);
+    const reset = () => { A = { money: Array(K.ng).fill(1000), won: Array(K.ng).fill(null).map(() => []), i: -1, order: shuffle(G.auction.map((_, i) => i)) }; store.set(key, A); };
+    if (!A || A.money.length !== K.ng) reset();
+    const draw = () => { const it = A.i >= 0 ? G.auction[A.order[A.i]] : null;
+      box.innerHTML = `<div class="row"><button class="btn b" id="nx">🔨 เปิดของชิ้นถัดไป</button><button class="btn ghost" id="rs">เริ่มประมูลใหม่</button><span>${A.i + 1}/${G.auction.length}</span></div>
+        <div class="bigq" style="text-align:center;font-size:clamp(30px,4vw,52px)">${it ? it[0] : "กดเปิดของชิ้นแรก"}</div>
+        ${it ? `<div class="row" style="justify-content:center"><input type="number" id="bid" placeholder="ราคาที่ชนะ" style="width:150px"> ${Array.from({ length: K.ng }, (_, g) => `<button class="btn sm c${g + 1}" data-w="${g}">กลุ่ม ${g + 1} ชนะ</button>`).join(" ")}</div>` : ""}
+        <div class="ggrid">${A.money.map((m, g) => `<div class="gcard c${g + 1}"><h4>กลุ่ม ${g + 1}</h4><div class="s">💰${m}</div><div style="font-size:15px">${A.won[g].join("<br>") || "-"}</div></div>`).join("")}</div>`;
+      $("#nx", box).onclick = () => { if (A.i < G.auction.length - 1) { A.i++; store.set(key, A); draw(); } };
+      $("#rs", box).onclick = () => { reset(); draw(); };
+      $$("[data-w]", box).forEach(b => b.onclick = () => { const g = +b.dataset.w, bid = +$("#bid", box).value || 0; if (bid > A.money[g]) return toast("เงินไม่พอ!"); A.money[g] -= bid; A.won[g].push(it[0]); store.set(key, A); toast(`กลุ่ม ${g + 1} ได้ ${it[0]}`); draw(); });
+      box.append(awardBar("อธิบายผลต่อโลกได้ดี")); };
+    draw();
+  },
+  bingo(box) {
+    let called = [], cur3 = null; const bank = G.bingo;
+    const draw = () => { box.innerHTML = `<h3>📋 คลังคำ (นักเรียนเลือก 9 คำ เขียนในตาราง 3×3)</h3><div class="bank">${bank.map(b => `<span class="${called.includes(b[0]) ? "called" : ""}">${b[0]}</span>`).join("")}</div>
+      <div class="row" style="margin-top:14px"><button class="btn b" id="cl">🎲 สุ่มคำใบ้</button><button class="btn" id="sh">เฉลยคำ</button><button class="btn ghost" id="rs">เริ่มใหม่</button><span>เรียกแล้ว ${called.length}/${bank.length}</span></div>
+      <div class="bigq" id="clue">${cur3 ? "🔎 " + cur3[1] : "กดสุ่มคำใบ้เพื่อเริ่ม"}</div><div id="ca"></div>`;
+      $("#cl", box).onclick = () => { const left = bank.filter(b => !called.includes(b[0]) && b !== cur3); if (cur3 && !called.includes(cur3[0])) called.push(cur3[0]); if (!left.length) return toast("หมดคำแล้ว"); cur3 = left[Math.floor(Math.random() * left.length)]; draw(); };
+      $("#sh", box).onclick = () => { if (!cur3) return; if (!called.includes(cur3[0])) called.push(cur3[0]); draw(); $("#ca", box).innerHTML = `<div class="reveal" style="font-size:32px">${cur3[0]}</div>`; };
+      $("#rs", box).onclick = () => { called = []; cur3 = null; draw(); };
+      box.append(awardBar("บิงโก!", [2])); };
+    draw();
+  },
+  silk(box) {
+    const S = G.silk; let ev = null;
+    const draw = () => { const asg = store.get("silk-" + cur, null);
+      box.innerHTML = `<div class="row"><button class="btn b" id="st">🐫 เริ่มคาราวาน (สุ่มเมืองให้กลุ่ม)</button><button class="btn" id="ev">🃏 จั่วการ์ดเหตุการณ์</button></div>
+        ${asg ? `<div class="ggrid">${asg.map((c, g) => `<div class="gcard c${g + 1}"><h4>กลุ่ม ${g + 1}</h4><div style="font-size:17px">${c}</div></div>`).join("")}</div>` : ""}
+        <div id="evb">${ev ? `<div class="gbox" style="background:#fbf5e9;text-align:center"><div style="font-size:60px">${ev[0].split(" ")[0]}</div><div class="bigq">${ev[0].split(" ").slice(1).join(" ")}</div><div style="font-size:22px">${ev[1]}</div><div style="margin-top:8px">ใช้กับ: <b style="font-size:24px">กลุ่ม ${ev.g + 1}</b></div></div>` : ""}</div>
+        <div class="tip">🎯 ปลายทาง: แต่ละกลุ่มสรุปสิ่งที่ติดมากับคาราวานให้ครบ 4 ด้าน — 📦 สินค้า · ☸️ ศาสนา · 📚 ความรู้/เทคโนโลยี · 🎨 ศิลปะ</div>`;
+      $("#st", box).onclick = () => { const c = shuffle(S.cities); store.set("silk-" + cur, Array.from({ length: K.ng }, (_, g) => c[g % c.length])); ev = null; draw(); };
+      $("#ev", box).onclick = () => { const e = S.events[Math.floor(Math.random() * S.events.length)]; ev = [...e]; ev.g = Math.floor(Math.random() * K.ng); draw(); };
+      box.append(awardBar("สรุปครบ 4 ด้าน", [1, 2])); };
+    draw();
+  },
+};
+
+/* ================= โมดัลเครื่องมือ ================= */
+const M = $("#modal"), MB = $("#mbox");
+function openModal(kind) {
+  MB.onclick = null; M.classList.add("on"); ["rand", "group", "score", "timer", "setup", "slides", "lot"].forEach(k => M.classList.toggle("m-" + k, k === kind));
+  $("#m-score").classList.toggle("on", kind === "score");
+  ({ rand: drawRand, group: drawGroup, score: drawScore, timer: drawTimer, setup: drawSetup, slides: drawSlides, lot: drawLot, timer60: () => { startTimer(60); closeModal(); } })[kind]();
+}
+function closeModal() { M.classList.remove("on"); $("#m-score").classList.remove("on"); if (location.hash.startsWith("#p")) drawMini(); }
+M.onclick = e => { if (e.target === M) closeModal(); };
+const head = t => `<button class="close" onclick="document.getElementById('modal').click()">✕</button><h3>${t}</h3>`;
+
+function drawRand() {
+  MB.innerHTML = head(`🎲 สุ่มเลขที่ · ห้อง ${esc(cur)}`) + `<div class="row">เลขที่ 1–<input type="number" id="rn" value="${K.n}" style="width:90px"> <span>มาเรียน ${present().length} คน</span></div>
+    <div class="bignum" id="bn">${lastPick || "?"}</div>
+    <div class="row" style="justify-content:center"><button class="btn b" id="go" style="font-size:24px;padding:14px 36px">🎲 สุ่ม</button><button class="btn no" id="ab">🙋 ไม่มา → สุ่มใหม่</button></div>
+    <h4 style="margin-top:16px">สุ่มไปแล้ว (จะไม่ซ้ำจนกว่าจะครบทุกคน)</h4><div class="chips">${K.used.map(n => `<span>${n}</span>`).join("") || "-"}</div>
+    <h4 style="margin-top:12px">ไม่มาเรียนวันนี้ (แตะเพื่อเอาออก)</h4><div class="chips" id="abl">${K.absent.map(n => `<span class="ab" data-n="${n}">${n} ✕</span>`).join("") || "-"}</div>
+    <div class="row" style="margin-top:12px"><input id="addab" placeholder="เพิ่มเลขที่ขาด เช่น 3,17" style="width:200px"><button class="btn sm" id="addb">เพิ่ม</button><button class="btn sm ghost" id="clr">ล้างประวัติสุ่ม</button><button class="btn sm ghost" id="clra">ล้างรายชื่อขาด (วันใหม่)</button></div>`;
+  $("#rn").onchange = e => { K.n = Math.max(1, +e.target.value || 40); saveClass(); drawRand(); };
+  const spin = () => { const bn = $("#bn"); bn.classList.add("spin"); let k = 0; const iv = setInterval(() => { bn.textContent = 1 + Math.floor(Math.random() * K.n); if (++k > 16) { clearInterval(iv); const n = pickNumber(); bn.classList.remove("spin"); drawRand(); $("#bn").textContent = n || "-"; } }, 55); };
+  $("#go").onclick = spin;
+  $("#ab").onclick = () => { if (lastPick && !K.absent.includes(lastPick)) { K.absent.push(lastPick); K.used = K.used.filter(x => x !== lastPick); saveClass(); } spin(); };
+  $$("#abl .ab").forEach(s => s.onclick = () => { K.absent = K.absent.filter(x => x !== +s.dataset.n); saveClass(); drawRand(); });
+  $("#addb").onclick = () => { $("#addab").value.split(/[ ,]+/).map(Number).filter(n => n >= 1 && n <= K.n).forEach(n => { if (!K.absent.includes(n)) K.absent.push(n); }); saveClass(); drawRand(); };
+  $("#clr").onclick = () => { K.used = []; lastPick = null; saveClass(); drawRand(); };
+  $("#clra").onclick = () => { K.absent = []; saveClass(); drawRand(); };
+}
+function drawGroup() {
+  MB.innerHTML = head(`👥 แบ่งกลุ่ม · ห้อง ${esc(cur)}`) + `<div class="row">จำนวนกลุ่ม <select id="ng">${[2, 3, 4, 5, 6, 7, 8].map(n => `<option ${n === K.ng ? "selected" : ""}>${n}</option>`).join("")}</select><button class="btn b" id="mk">🎲 สุ่มแบ่งกลุ่ม (เฉพาะคนที่มา ${present().length} คน)</button></div>
+    <p style="color:#6b6b6b">เลขที่ที่บันทึกว่า “ไม่มา” จะไม่ถูกจัดเข้ากลุ่ม · ผลการแบ่งจะถูกจำไว้สำหรับห้องนี้</p>
+    <div class="ggrid">${K.groups.map((g, i) => `<div class="gcard c${i + 1}"><h4>กลุ่ม ${i + 1} (${g.length} คน)</h4><div style="font-size:20px;font-weight:700">${g.join(", ")}</div></div>`).join("")}</div>`;
+  $("#ng").onchange = e => { K.ng = +e.target.value; saveClass(); };
+  $("#mk").onclick = () => { K.ng = +$("#ng").value; const a = shuffle(present()); K.groups = Array.from({ length: K.ng }, () => []); a.forEach((n, i) => K.groups[i % K.ng].push(n)); K.groups.forEach(g => g.sort((x, y) => x - y)); saveClass(); drawGroup(); };
+}
+function drawScore() {
+  const L = Object.entries(K.ind).sort((a, b) => b[1] - a[1]);
+  MB.innerHTML = head(`🏆 คะแนน · ห้อง ${esc(cur)}`) + `<div class="row"><button class="btn ${K.mode === "group" ? "" : "ghost"}" data-md="group">เล่นเป็นกลุ่ม</button><button class="btn ${K.mode === "ind" ? "" : "ghost"}" data-md="ind">เล่นรายบุคคล</button>
+    ${K.mode === "group" ? `จำนวนกลุ่ม <select id="sng">${[2, 3, 4, 5, 6, 7, 8].map(n => `<option ${n === K.ng ? "selected" : ""}>${n}</option>`).join("")}</select>` : ""}<button class="btn sm no" id="rs">ล้างคะแนน</button></div>
+    ${K.mode === "group" ? `<div class="ggrid">${K.gs.slice(0, K.ng).map((v, i) => `<div class="gcard c${i + 1}"><h4>กลุ่ม ${i + 1}</h4><div class="s">${v}</div><div class="row"><button data-g="${i}" data-p="-1">−1</button><button data-g="${i}" data-p="1">+1</button><button data-g="${i}" data-p="2">+2</button><button data-g="${i}" data-p="5">+5</button></div></div>`).join("")}</div>`
+      : `<div class="row" style="margin-top:12px">เลขที่ <input type="number" id="sn" value="${lastPick || ""}" style="width:90px"><button class="btn ok" data-ip="1">+1</button><button class="btn ok" data-ip="2">+2</button><button class="btn no" data-ip="-1">−1</button></div>
+      <h4 style="margin-top:14px">อันดับ</h4><div class="chips">${L.map(([k, v], i) => `<span style="font-size:18px">${i < 3 ? ["🥇", "🥈", "🥉"][i] : ""} เลขที่ ${k}: ${v}</span>`).join("") || "ยังไม่มีคะแนน"}</div>`}`;
+  MB.onclick = e => { const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.md) { K.mode = b.dataset.md; saveClass(); drawScore(); }
+    if (b.dataset.g != null) addScore({ g: +b.dataset.g }, +b.dataset.p);
+    if (b.dataset.ip) addScore({ n: +$("#sn").value }, +b.dataset.ip);
+    if (b.id === "rs") { if (b.dataset.arm) { K.gs = [0, 0, 0, 0, 0, 0, 0, 0]; K.ind = {}; saveClass(); drawScore(); } else { b.dataset.arm = 1; b.textContent = "แตะอีกครั้งเพื่อยืนยัน"; } } };
+  const s = $("#sng"); if (s) s.onchange = e => { K.ng = +e.target.value; saveClass(); drawScore(); };
+}
+let tLeft = 0, tIv = null;
+function startTimer(sec) { clearInterval(tIv); tLeft = sec; const f = $("#ftimer"); f.classList.add("on"); f.classList.remove("end");
+  const tick = () => { f.textContent = "⏱️ " + fmt(tLeft); if ($("#tb")) $("#tb").textContent = fmt(tLeft); if (tLeft <= 0) { clearInterval(tIv); tIv = null; f.classList.add("end"); if ($("#tb")) $("#tb").classList.add("end"); beep(); setTimeout(() => f.classList.remove("on"), 6000); } tLeft--; };
+  tick(); tIv = setInterval(tick, 1000); }
+const fmt = s => String(Math.floor(Math.max(0, s) / 60)).padStart(2, "0") + ":" + String(Math.max(0, s) % 60).padStart(2, "0");
+function beep() { try { const a = new (window.AudioContext || window.webkitAudioContext)(); [0, .35, .7].forEach(t => { const o = a.createOscillator(); o.frequency.value = 880; o.connect(a.destination); o.start(a.currentTime + t); o.stop(a.currentTime + t + .22); }); } catch (e) {} }
+function drawTimer() {
+  MB.innerHTML = head("⏱️ จับเวลา") + `<div class="row" style="justify-content:center">${[[10, "10 วิ"], [30, "30 วิ"], [60, "1 นาที"], [120, "2 นาที"], [180, "3 นาที"], [300, "5 นาที"], [600, "10 นาที"]].map(t => `<button class="btn ghost" data-t="${t[0]}">${t[1]}</button>`).join("")}</div>
+    <div class="timerbig" id="tb">${fmt(Math.max(0, tLeft))}</div><div class="row" style="justify-content:center"><button class="btn no" id="ts">⏹ หยุด</button></div><p style="text-align:center;color:#6b6b6b">ปิดหน้าต่างนี้ได้ นาฬิกาจะแสดงมุมซ้ายบนต่อ</p>`;
+  $$("[data-t]", MB).forEach(b => b.onclick = () => startTimer(+b.dataset.t));
+  $("#ts").onclick = () => { clearInterval(tIv); tIv = null; $("#ftimer").classList.remove("on"); };
+}
+function drawSetup() {
+  MB.innerHTML = head("⚙️ ตั้งค่าห้องเรียน") + `<p>แต่ละห้องจำค่าแยกกัน: จำนวนนักเรียน คนที่ไม่มา กลุ่ม และคะแนน</p><div class="row">ห้องที่ใช้อยู่ <select id="cs">${classes.map(c => `<option ${c === cur ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></div>
+    <div class="row" style="margin-top:10px"><input id="nc" placeholder="เพิ่มห้อง เช่น ม.6/2"><button class="btn b" id="ac">เพิ่มห้อง</button></div>
+    <div class="row" style="margin-top:10px">จำนวนนักเรียนในห้องนี้ <input type="number" id="cn" value="${K.n}" style="width:90px"></div>
+    <div class="row" style="margin-top:14px"><button class="btn sm no" id="dc">ลบห้องนี้</button></div>`;
+  const sw = c => { cur = c; store.set("cur", cur); loadClass(); lastPick = null; drawSetup(); route(); };
+  $("#cs").onchange = e => sw(e.target.value);
+  $("#ac").onclick = () => { const v = $("#nc").value.trim(); if (!v) return; if (!classes.includes(v)) { classes.push(v); store.set("classes", classes); } sw(v); };
+  $("#cn").onchange = e => { K.n = Math.max(1, +e.target.value || 40); saveClass(); };
+  $("#dc").onclick = e => { if (classes.length < 2) return toast("ต้องมีอย่างน้อย 1 ห้อง"); if (!e.target.dataset.arm) { e.target.dataset.arm = 1; e.target.textContent = "แตะอีกครั้งเพื่อยืนยัน"; return; } classes = classes.filter(c => c !== cur); store.set("classes", classes); sw(classes[0]); };
+}
+function drawSlides() {
+  const sl = [{ h: "หน้าปก + เป้าหมาย" }, ...curP.slides];
+  MB.innerHTML = head(`📑 คาบที่ ${curP.no}: เลือกสไลด์`) + `<div class="toc">${sl.map((s, i) => `<a href="#p${curP.no}" data-i="${i}" class="${i === si ? "on" : ""}">${i + 1}. ${s.h}</a>`).join("")}</div>
+    <h3 style="margin-top:16px">ไปคาบอื่น</h3><div class="toc">${P.map(p => `<a href="#p${p.no}" class="${p === curP ? "on" : ""}">คาบที่ ${p.no} · ${p.title}</a>`).join("")}</div>`;
+  $$("[data-i]", MB).forEach(a => a.onclick = e => { e.preventDefault(); closeModal(); go(+a.dataset.i); });
+  $$(".toc a:not([data-i])", MB).forEach(a => a.onclick = () => closeModal());
+}
+function drawLot() {
+  const items = store.get("lot-items", "เมโสโปเตเมีย\nอียิปต์\nกรีก\nโรมัน\nจีน\nอินเดีย");
+  MB.innerHTML = head("🎟️ จับฉลากหัวข้อให้กลุ่ม") + `<p>ใช้จัดอารยธรรมให้กลุ่มทำชิ้นงานที่ 3 หรือหัวข้อ Jigsaw (แก้รายการได้ บรรทัดละ 1 หัวข้อ)</p><textarea id="li" style="width:100%;min-height:150px">${esc(items)}</textarea>
+    <div class="row" style="margin-top:8px">จำนวนกลุ่ม <input type="number" id="ln" value="${K.ng}" style="width:80px"><button class="btn b" id="lg">🎲 จับฉลาก</button></div><div class="ggrid" id="lo"></div>`;
+  $("#lg").onclick = () => { const v = $("#li").value; store.set("lot-items", v); const it = shuffle(v.split("\n").map(s => s.trim()).filter(Boolean)), n = +$("#ln").value || 6;
+    $("#lo").innerHTML = Array.from({ length: n }, (_, i) => `<div class="gcard c${i % 8 + 1}"><h4>กลุ่ม ${i + 1}</h4><div style="font-family:Mitr;font-size:24px">${esc(it[i % it.length] || "-")}</div></div>`).join(""); };
+}
+
+/* ================= ปุ่มลอยและการนำทาง ================= */
+$("#dock").innerHTML = `<button class="nav" data-d="prev">◀</button><button data-d="rand">🎲 สุ่มเลขที่</button><button data-d="group">👥 กลุ่ม</button><button data-d="score">🏆 คะแนน</button><button data-d="timer">⏱️ เวลา</button><button data-d="setup">⚙️</button><button class="nav" data-d="next">▶</button>`;
+$("#dock").onclick = e => { const b = e.target.closest("button"); if (!b) return; const d = b.dataset.d; if (d === "prev") go(si - 1); else if (d === "next") go(si + 1); else openModal(d); };
+document.addEventListener("keydown", e => { if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return; if (M.classList.contains("on")) { if (e.key === "Escape") closeModal(); return; }
+  if (!curP || !location.hash.startsWith("#p")) return; if (e.key === "ArrowRight" || e.key === "PageDown") go(si + 1); if (e.key === "ArrowLeft" || e.key === "PageUp") go(si - 1); });
+let tx = null; document.addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, { passive: true });
+document.addEventListener("touchend", e => { if (tx == null || !location.hash.startsWith("#p") || M.classList.contains("on")) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 90 && !e.target.closest(".gbox,.tb,.dock,input,textarea")) go(si + (dx < 0 ? 1 : -1)); tx = null; });
+function route() { const h = location.hash; const m = h.match(/^#p(\d+)$/); if (m) { curP = curP && curP.no === +m[1] ? curP : null; lesson(+m[1]); } else { curP = null; home(); if (/^#u\d$/.test(h)) setTimeout(() => { const t = document.getElementById(h.slice(1)); t && t.scrollIntoView(); }, 30); } drawMini(); }
+window.addEventListener("hashchange", route); route();
+})();
+
+</script>
+</body></html>
